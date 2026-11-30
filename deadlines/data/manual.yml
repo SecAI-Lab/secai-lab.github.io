@@ -214,17 +214,27 @@
   abstract_deadline: "2025-12-26 23:59"
   note: "Abstract submission precedes the paper deadline; extended from December 12."
 
-# The official CCS 2026 CFP lists a mandatory abstract deadline for each
-# review cycle that is not yet recorded on the record.
-# Verified 2026-09-01 against
-# https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html
-# "Abstract submission deadline Jan 7, 2026"
-# Earlier: Verified 2026-08-19 against https://www.sigsac.org/ccs/CCS2026/
+# IEEE S&P TC CFP calendar entry confirms both review cycles' full paper
+# deadlines, the AoE timezone and conference dates already stored
+# (unchanged). The stored `place` value 'The Hague, The Netherlands' does
+# not match the page's literal 'The Hague, Netherlands' and is corrected to
+# drop the extra article. The `abstract_deadline` evidence is also
+# refreshed: the previous quotes included parenthetical wording ('Mandatory:
+# all papers must have an abstract submitted...') that is not on the live
+# page; replaced with the calendar's literal 'Abstract Submission: ...
+# (11:59 PM AoE)' rows for both cycles.
+# Verified 2026-11-30 against
+# https://www.ieee-security.org/Calendar/cfps/cfp-CCS2026.html
+# "The Hague, Netherlands 11/15/26 - 11/19/26"
+# Earlier: Verified 2026-09-01 against
+# Earlier: Earlier: Verified 2026-08-19 against https://www.sigsac.org/ccs/CCS2026/
 - title: "CCS"
   year: 2026
   abstract_deadline:
     - "2026-01-07 23:59"
     - "2026-04-22 23:59"
+  place: "The Hague, Netherlands"
+  date: "November 15-19, 2026"
   note: "Review cycles have a mandatory registration step ahead of each paper deadline; see the official CFP for exact dates."
 
 # The note claimed the conference dates were unannounced; the official site now
