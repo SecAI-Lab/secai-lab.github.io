@@ -1,3 +1,13 @@
+- title: "SoK: No Goto, No Cry? The Fairy Tale of Flawless Control-Flow Structuring"
+  link: "https://ieeexplore.ieee.org/abstract/document/11129273"
+  ppt_link: "https://docs.google.com/presentation/d/1r0w7RoeW77rrIBPOXp-I1zHFRfOM4esVbV4zmhiBhY0/edit?usp=sharing"
+  code_link: ""
+  presenter: Susanna
+  conference: EuroS&P
+  date: 2026.11.27
+  pub_year: 2025
+  discussion: ""
+
 - title: "Chasing Shadows: Pitfalls in LLM Security Research"
   link: "https://www.ndss-symposium.org/ndss-paper/chasing-shadows-pitfalls-in-llm-security-research/"
   ppt_link: "https://secai.skku.edu/assets/paper-presentation/byungsoo_1127_chasing_shadows.pdf"
