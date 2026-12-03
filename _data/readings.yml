@@ -6,7 +6,7 @@
   conference: EuroS&P
   date: 2026.11.27
   pub_year: 2025
-  discussion: ""
+  discussion: "(Discussion) This paper examines the challenges of control-flow structuring in decompilers and compares how existing approaches address them. Its main contribution is showing that eliminating goto statements does not necessarily improve code readability, as it can introduce redundant code or overly complex conditions. The paper also discusses the trade-off between generating readable code and maintaining reasonable decompilation time. However, the evaluation relies on metrics such as code length and cyclomatic complexity, which may not accurately reflect how easily human analysts understand the decompiled code. Moreover, the proposed structuring approach is not implemented or experimentally evaluated, leaving its practical effectiveness unclear. Overall, this work suggests that decompiler design should focus more on actual code readability rather than simply eliminating goto statements. (Hyoungjun)"
 
 - title: "Chasing Shadows: Pitfalls in LLM Security Research"
   link: "https://www.ndss-symposium.org/ndss-paper/chasing-shadows-pitfalls-in-llm-security-research/"
