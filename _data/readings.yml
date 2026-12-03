@@ -16,7 +16,7 @@
   conference: NDSS
   date: 2026.11.27
   pub_year: 2026
-  discussion: ""
+  discussion: "(Discussion) This paper identifies nine methodological pitfalls in LLM security research through a review of 72 papers and four empirical case studies. Its main strength is connecting methodological concerns to concrete evidence showing how experimental choices can distort evaluation and undermine reproducibility.     2026-f1749-paper However, the prevalence analysis relies on qualitative judgments, and some labels indicate plausible risks rather than confirmed failures. Therefore, identifying a pitfall should not automatically be interpreted as invalidating a paper’s conclusions.     2026-f1749-paper Moreover, the case studies cover only five of the nine pitfalls and illustrate specific mechanisms rather than establish generalizable effects across models, datasets, and tasks.     2026-f1749-paper Although the recommendations provide useful guidance, risks arising from opaque training data and limited provider transparency cannot be fully resolved through better reporting alone.     2026-f1749-paper Overall, this work offers a valuable foundation for more rigorous LLM security research, but broader empirical validation and task-specific assessments of pitfall severity would help researchers distinguish limitations requiring acknowledgment from failures that materially change their findings. (Woomin)"
 
 - title: "ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents"
   link: "https://proceedings.iclr.cc/paper_files/paper/2026/file/2a48e053db5f0cd57015a33bbc3f794b-Paper-Conference.pdf"
