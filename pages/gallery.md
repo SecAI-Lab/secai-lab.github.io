@@ -9,36 +9,36 @@ main_nav: true
 <div class="gallery-container">
   {% for group in site.data.gallery %}
     <div class="gallery-box" data-index="{{ forloop.index0 }}">
-      <!-- 제목 -->
-      <div style="margin-bottom: 2px;">{{ group.title }}</div>
+      <!-- 대표 이미지 썸네일 -->
+      <div class="thumbnail">
+        <a href="{{ site.url }}{{ site.baseurl }}/images/gallery/{{ group.images[0].filename }}"
+           data-lightbox="group{{ forloop.index }}"
+           data-title="{{ group.title }}<br><small>{{ group.images[0].date }}</small>">
+          <img src="{{ site.url }}{{ site.baseurl }}/images/gallery/{{ group.images[0].filename }}" alt="{{ group.title }}" loading="lazy">
+        </a>
+        {% if group.images.size > 1 %}
+          <span class="photo-count"><i class="bi bi-images"></i> {{ group.images.size }}</span>
+        {% endif %}
+      </div>
 
-      <!-- 날짜 -->
-      {% if group.images[0].date %}
-        <div style="margin-bottom: 8px;">
-          <small style="color: gray;">{{ group.images[0].date }}</small>
-        </div>
-      {% endif %}
+      <!-- 숨겨진 이미지들 -->
+      <div class="hidden-images">
+        {% for image in group.images offset:1 %}
+          <a href="{{ site.url }}{{ site.baseurl }}/images/gallery/{{ image.filename }}"
+             data-lightbox="group{{ forloop.parentloop.index }}"
+             data-title="{{ group.title }}<br><small>{{ image.date }}</small>"></a>
+        {% endfor %}
+      </div>
 
-<!-- 대표 이미지 썸네일 -->
-<div class="thumbnail">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/gallery/{{ group.images[0].filename }}"
-     data-lightbox="group{{ forloop.index }}"
-     data-title="{{ group.title }}<br><small>{{ group.images[0].date }}</small>">
-    <img src="{{ site.url }}{{ site.baseurl }}/images/gallery/{{ group.images[0].filename }}" alt="{{ group.title }}">
-  </a>
-</div>
+      <div class="gallery-info">
+        <!-- 제목 -->
+        <div class="gallery-title">{{ group.title }}{% if group.news %} <a class="news-badge" href="{{ group.news }}" target="_blank" rel="noopener" title="관련 기사 보기"><i class="bi bi-newspaper"></i></a>{% endif %}</div>
 
-<!-- 숨겨진 이미지들 -->
-<div class="hidden-images">
-  {% for image in group.images offset:1 %}
-    <a href="{{ site.url }}{{ site.baseurl }}/images/gallery/{{ image.filename }}"
-       data-lightbox="group{{ forloop.parentloop.index }}"
-       data-title="{{ group.title }}<br><small>{{ image.date }}</small>">
-      <img src="{{ site.url }}{{ site.baseurl }}/images/gallery/{{ image.filename }}" alt="">
-    </a>
-  {% endfor %}
-</div>
-
+        <!-- 날짜 -->
+        {% if group.images[0].date %}
+          <div class="gallery-date">{{ group.images[0].date }}</div>
+        {% endif %}
+      </div>
     </div>
 
 {% endfor %}
@@ -56,7 +56,27 @@ main_nav: true
 
 <!-- Lightbox 추가 -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+<script>
+// Lightbox 스크립트와 jQuery는 footer에서 로드되므로 load 이후에 설정
+window.addEventListener('load', function() {
+  lightbox.option({
+    albumLabel: '%1 / %2',
+    wrapAround: true,
+    fadeDuration: 300,
+    imageFadeDuration: 300,
+    resizeDuration: 300,
+    positionFromTop: 60
+  });
+
+  // 메인 페이지 캐러셀과 같은 화살표 사용
+  ['prev', 'next'].forEach(function(dir) {
+    var link = document.querySelector('#lightbox .lb-' + dir);
+    if (link && !link.querySelector('span')) {
+      link.insertAdjacentHTML('beforeend', '<span class="carousel-control-' + dir + '-icon" aria-hidden="true"></span>');
+    }
+  });
+});
+</script>
 
 <style>
 .pagination-controls {
@@ -220,12 +240,28 @@ main_nav: true
   color: #333;
 }
 
+.news-badge {
+  color: #2f80ed;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.news-badge:hover,
+.news-badge:focus {
+  color: #1a5fc4;
+  text-decoration: none;
+}
+
+.news-badge .bi::before {
+  vertical-align: -0.2em;
+}
+
 .gallery-box {
   display: none;
 }
 
 .gallery-box.visible {
-  display: block;
+  display: flex;
 }
 </style>
 
