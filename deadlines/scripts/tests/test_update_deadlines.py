@@ -253,6 +253,115 @@ class UpstreamDeadlineParsing(unittest.TestCase):
         self.assertTrue(any("secdl parse failed for Bad" in item for item in U.health))
 
 
+class SecdlSurvivesOneBadRecord(unittest.TestCase):
+    """sec-deadlines is one flat file of ~200 hand-edited records. On
+    2026-12-05 a tab after `place:` in a workshop this pipeline does not even
+    track failed the whole parse and took all 15 security venues down."""
+
+    YEAR = U.TODAY.year
+    TARGETS = [{"key": "Good", "sources": {"secdl": "Good"}},
+               {"key": "Other", "sources": {"secdl": "Other"}}]
+
+    def setUp(self):
+        saved = list(U.health), list(U.warnings)
+        U.health.clear()
+        U.warnings.clear()
+
+        def restore():
+            U.health[:], U.warnings[:] = saved
+        self.addCleanup(restore)
+
+    def record(self, name, extra=""):
+        return (f"- name: {name}\n"
+                f"  year: {self.YEAR}\n"
+                f"  deadline: [\"{self.YEAR}-09-01 23:59\"]\n"
+                f"{extra}"
+                f"  tags: [SEC]\n\n")
+
+    def fetch(self, text):
+        with mock.patch.object(U, "http_get", return_value=text):
+            return U.fetch_upstream(self.TARGETS)
+
+    def test_tab_in_an_untracked_record_is_harmless(self):
+        text = (self.record("Good")
+                + self.record("Workshop", "  place: \tFort Collins, CO, USA\n")
+                + self.record("Other"))
+        data, failed, status, any_ok = self.fetch(text)
+        self.assertTrue(any_ok)
+        self.assertEqual(failed["secdl"], set())
+        self.assertEqual(U.health, [])
+        self.assertIn(self.YEAR, data["secdl"]["Good"])
+        self.assertIn(self.YEAR, data["secdl"]["Other"])
+        self.assertIn("secdl: 2/2 targets parsed (3 records fetched)", status)
+
+    def test_tab_in_a_tracked_record_is_read_as_a_space(self):
+        text = (self.record("Good", "  place: \tFort Collins, CO, USA\n")
+                + self.record("Other"))
+        data, failed, _, _ = self.fetch(text)
+        self.assertEqual(failed["secdl"], set())
+        self.assertEqual(U.health, [])
+        self.assertEqual(data["secdl"]["Good"][self.YEAR]["place"],
+                         "Fort Collins, CO, USA")
+
+    def test_unreadable_untracked_record_is_skipped_with_a_warning(self):
+        text = (self.record("Good")
+                + self.record("Workshop", "  comment: [never closed\n")
+                + self.record("Other"))
+        data, failed, status, _ = self.fetch(text)
+        self.assertEqual(failed["secdl"], set())
+        self.assertEqual(U.health, [])
+        self.assertEqual(set(data["secdl"]), {"Good", "Other"})
+        self.assertTrue(any("'Workshop'" in w for w in U.warnings), U.warnings)
+        self.assertIn("secdl: 2/2 targets parsed "
+                      "(2 records fetched, 1 unreadable skipped)", status)
+
+    def test_unreadable_tracked_record_fails_only_that_target(self):
+        text = (self.record("Good", "  comment: [never closed\n")
+                + self.record("Other"))
+        data, failed, _, any_ok = self.fetch(text)
+        self.assertTrue(any_ok)
+        # "failed", not "absent": absent would fall back to a lower-priority
+        # source and overwrite values this source owns.
+        self.assertEqual(failed["secdl"], {"Good"})
+        self.assertNotIn("Good", data["secdl"])
+        self.assertIn(self.YEAR, data["secdl"]["Other"])
+        self.assertTrue(any("secdl parse failed for Good" in h for h in U.health))
+
+    def test_readable_duplicate_does_not_stand_in_for_an_unreadable_record(self):
+        text = (self.record("Good", "  comment: [never closed\n")
+                + self.record("Good")
+                + self.record("Other"))
+        data, failed, _, _ = self.fetch(text)
+        self.assertEqual(failed["secdl"], {"Good"})
+        self.assertNotIn("Good", data["secdl"])
+
+    def test_non_mapping_record_does_not_poison_the_targets(self):
+        text = self.record("Good") + "- just a string\n\n" + self.record("Other")
+        data, failed, _, _ = self.fetch(text)
+        self.assertEqual(failed["secdl"], set())
+        self.assertEqual(U.health, [])
+        self.assertEqual(set(data["secdl"]), {"Good", "Other"})
+
+    def test_a_file_that_is_not_a_record_list_still_fails_the_source(self):
+        for text in ("<html><body>\t502 Bad Gateway: [</body></html>",
+                     "conferences:\n  - name: Good\n",
+                     "- [never closed\n- {also: broken\n"):
+            with self.subTest(text=text):
+                U.health.clear()
+                data, failed, status, any_ok = self.fetch(text)
+                self.assertFalse(any_ok)
+                self.assertEqual(failed["secdl"], {"Good", "Other"})
+                self.assertEqual(data["secdl"], {})
+                self.assertIn("secdl: FAILED", status)
+
+    def test_tabs_inside_a_valid_document_are_left_alone(self):
+        self.assertEqual(U.load_yaml_tolerant('note: "a\tb"\n'), {"note": "a\tb"})
+
+    def test_ccfddl_file_with_a_separator_tab_still_loads(self):
+        self.assertEqual(U.load_yaml_tolerant("- title: X\n  sub:\tSC\n"),
+                         [{"title": "X", "sub": "SC"}])
+
+
 class ManualBigMoveWarning(unittest.TestCase):
     """build_merged skips the 90-day rail whenever manual.yml owns `deadline`,
     so a large override move lands silently at exit 0. It must at least warn."""

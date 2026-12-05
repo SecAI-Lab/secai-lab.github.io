@@ -145,6 +145,76 @@ def http_get(url: str, timeout: int = 30, retries: int = 2) -> str:
     raise RuntimeError(f"{url}: {last}")
 
 
+def load_yaml_tolerant(text: str):
+    """yaml.safe_load, retried with tabs read as spaces.
+
+    YAML allows a tab as separation whitespace (`place:<TAB>Lisbon`) and the
+    upstream sites' own parsers accept it, but PyYAML's scanner rejects it.
+    The retry only happens after a strict parse has failed, so a tab inside a
+    quoted scalar of a document that parses is never rewritten.
+    """
+    try:
+        return yaml.safe_load(text)
+    except yaml.YAMLError:
+        if "\t" not in text:
+            raise
+        return yaml.safe_load(text.replace("\t", " "))
+
+
+SECDL_NAME_RE = re.compile(r"^(?:- | {2})[ \t]*name:[ \t]*(.+?)[ \t]*$", re.M)
+
+
+def parse_secdl(text: str):
+    """sec-deadlines file -> (records, names of the unreadable records; '' when
+    a name could not be recovered).
+
+    The file is one flat list of ~200 hand-edited records of which this
+    pipeline tracks about 15. A syntax slip in any single record used to fail
+    the parse of the whole file and so take every tracked security venue down
+    with it. When the file does not parse as a whole, each record is parsed on
+    its own and only the unreadable ones are dropped. A dropped record costs
+    nothing unless a tracked target points at it, and that target then fails
+    alone (see fetch_upstream) instead of being treated as absent upstream.
+    """
+    records, broken = [], []
+
+    def skip(raw, why):
+        match = SECDL_NAME_RE.search(raw or "")
+        name = clean(match.group(1)).strip("\"'") if match else ""
+        broken.append(name)
+        warn(f"secdl: skipped unreadable upstream record "
+             f"{name or '(unnamed)'!r}: {why}")
+
+    try:
+        loaded = yaml.safe_load(text)
+        if not isinstance(loaded, list):
+            raise RuntimeError("unexpected structure (not a list)")
+        items = [(rec, None) for rec in loaded]
+    except yaml.YAMLError:
+        blocks = split_blocks(text)
+        if not blocks:
+            raise  # not a record list at all (error page, format change)
+        items = []
+        for block in blocks:
+            try:
+                loaded = load_yaml_tolerant(block)
+            except yaml.YAMLError as exc:
+                skip(block, clean(getattr(exc, "problem", None) or exc))
+                continue
+            if isinstance(loaded, list) and len(loaded) == 1:
+                items.append((loaded[0], block))
+            else:
+                skip(block, "not a single list item")
+        if not any(isinstance(rec, dict) for rec, _ in items):
+            raise RuntimeError("no readable records")
+    for rec, raw in items:
+        if isinstance(rec, dict):
+            records.append(rec)
+        else:
+            skip(raw, "not a mapping")
+    return records, broken
+
+
 # --------------------------------------------------------------------- conversion
 
 def norm_dt(value):
@@ -1006,7 +1076,7 @@ def fetch_upstream(targets):
         path = target["sources"]["ccfddl"]
         url = CCFDDL_RAW + urllib.parse.quote(path)
         try:
-            doc = yaml.safe_load(http_get(url))
+            doc = load_yaml_tolerant(http_get(url))
             data["ccfddl"][target["key"]] = convert_ccfddl(doc, target["key"])
             ok += 1
         except Exception as exc:  # noqa: BLE001
@@ -1017,21 +1087,27 @@ def fetch_upstream(targets):
 
     secdl_ok = False
     try:
-        records = yaml.safe_load(http_get(SECDL_RAW))
-        if not isinstance(records, list):
-            raise RuntimeError("unexpected structure (not a list)")
+        records, broken = parse_secdl(http_get(SECDL_RAW))
         secdl_targets = [target for target in targets if "secdl" in target["sources"]]
         parsed = 0
         for target in secdl_targets:
             try:
+                locator = target["sources"]["secdl"]
+                name = locator if isinstance(locator, str) else locator.get("name")
+                if name in broken:
+                    # Never read this as "no upstream record" (which would
+                    # fall back to a lower-priority source) nor let a readable
+                    # duplicate stand in for it.
+                    raise RuntimeError(f"upstream record {name!r} is not readable YAML")
                 data["secdl"][target["key"]] = convert_secdl(
-                    records, target["sources"]["secdl"], target["key"])
+                    records, locator, target["key"])
                 parsed += 1
             except Exception as exc:  # noqa: BLE001 - isolate one bad mapping/record
                 failed["secdl"].add(target["key"])
                 degrade(f"secdl parse failed for {target['key']}: {exc}")
+        skipped = f", {len(broken)} unreadable skipped" if broken else ""
         status.append(f"secdl: {parsed}/{len(secdl_targets)} targets parsed "
-                      f"({len(records)} records fetched)")
+                      f"({len(records)} records fetched{skipped})")
         secdl_ok = True
     except Exception as exc:  # noqa: BLE001
         failed["secdl"] = {t["key"] for t in targets if "secdl" in t["sources"]}
