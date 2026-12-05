@@ -52,6 +52,9 @@
   type: conference
   tier: T1
   link: https://www.sigsac.org/ccs/CCS2027/
+  abstract_deadline:
+    - "2027-01-11 23:59"
+    - "2027-04-12 23:59"
   deadline:
     - "2027-01-15 23:59"
     - "2027-04-19 23:59"
@@ -101,10 +104,15 @@
   full_name: "European Symposium on Research in Computer Security"
   type: conference
   tier: "N/A"
-  link: https://sites.google.com/di.uniroma1.it/esorics2026/
-  place: "TBA"
-  date: "TBA"
-  note: "Official ESORICS 2027 conference page/CFP not publicly available yet; link points to the latest official ESORICS page found."
+  link: https://www.esorics2027.org/call-for/papers
+  deadline:
+    - "2027-01-08 23:59"
+    - "2027-04-20 23:59"
+  timezone: AoE
+  place: "Vienna, Austria"
+  date: "September 13-17, 2027"
+  start: 2027-09-13
+  end: 2027-09-17
 
 - title: "EuroS&P"
   year: 2027
