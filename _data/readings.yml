@@ -6,7 +6,7 @@
   conference: ISSTA
   date: 2026.12.04
   pub_year: 2026
-  discussion: "(Discussion)"
+  discussion: "(Discussion) This paper presents CLASScanner, a framework for recovering C++ classes from binaries using Object Flow Graphs and LLM-based reasoning. It achieves promising results in recovering class attributes and relationships, including inheritance and composition. However, its performance degrades under higher compiler optimization levels, and destructor recovery remains challenging. Moreover, since IDA Pro already provides decompilation and type-recovery capabilities, it would be useful to clarify the additional practical value of CLASScanner over existing functionality. Overall, the approach is promising, but its robustness and advantages over existing reverse-engineering tools require further investigation. (Susanna)"
 
 - title: "SoK: No Goto, No Cry? The Fairy Tale of Flawless Control-Flow Structuring"
   link: "https://ieeexplore.ieee.org/abstract/document/11129273"
