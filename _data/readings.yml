@@ -46,7 +46,7 @@
   conference: S&P
   date: 2026.11.20
   pub_year: 2026
-  discussion: ""
+  discussion: "(Discussion) WebCloak defends against LLM-driven scraping agents by targeting their parse-then-interpret pipeline, combining dynamic structural obfuscation with hidden defensive prompts while keeping pages visually unchanged for users. Focusing on how the agent processes a page is sensible, and LLMCrawlBench is a useful benchmark for evaluating this emerging threat. However, protected images are still fetched over the network and rendered on screen, meaning attackers who log network requests or capture screenshots can bypass both layers, yet neither attack is evaluated. The near-perfect 0% recall may also reflect blind spots in current tools, such as failing to inspect the shadow DOM, rather than true robustness, so a single update to open-source scrapers could neutralize the defense for all attackers at once. Furthermore, the adaptive attacker is never given the client-side restoration script assumed in the threat model, and the injected prompts can be stripped out with simple hidden-element filtering. These hidden prompts, along with the replaced alt text, also risk being read aloud by screen readers and hurting search indexing. Overall, WebCloak is a meaningful first step toward in-page defenses against LLM scrapers, though its practical value depends on holding up against stronger adaptive attackers and accounting for deployment costs beyond visual fidelity. (Minseok)"
   
 - title: "Training a Misaligned Reward Seeker"
   link: "https://alignment.anthropic.com/2026/reward-seeker/"
