@@ -1,3 +1,13 @@
+- title: "TGCM: Topic-Guided Consistency Modeling for One-Step Disentanglement of Interleaved APT Technique Sequences"
+  link: ""
+  ppt_link: "https://docs.google.com/presentation/d/1Cqn4vED4OD-OJbqfs7fVOeEGy58AoJTqyFo2MAOWtvc/edit?usp=sharing"
+  code_link: "https://arxiv.org/html/2606.18651v3"
+  presenter: Garrett
+  conference: arXiv
+  date: 2026.12.04
+  pub_year: 2026
+  discussion:
+
 - title: "CLASScanner: Efficient C++ Class Recovery from Binaries Driven by Object Flow Graphs"
   link: "https://dl.acm.org/doi/abs/10.1145/3832103"
   ppt_link: "https://drive.google.com/file/d/1Jr39xyYjgNl4cHG9wPAe9sw99eu2YKWA/view?usp=drive_link"
