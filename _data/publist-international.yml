@@ -3,11 +3,11 @@
   description: "The time to weaponize disclosed vulnerabilities has collapsed from years to days, while AI-driven pipelines now discover and validate exploitable bugs faster than remediation can respond, making the patch-compile-test-deploy cycle the critical bottleneck. Precise binary patching can narrow this exposure window by repairing only the vulnerable code in a running binary, but it first requires an accurate location in which the vulnerable code resides. Compiler function inlining complicates this task: a vulnerable callee can be absorbed into a larger inliner or fragmented across non-contiguous regions, no longer surviving as an independent function. Existing binary code similarity detection (BCSD) and vulnerability localization approaches operate at function granularity and therefore miss such inlined vulnerabilities. We present PinPoint, a system to be able to localize known vulnerabilities under such function inlining, which is backbone-agnostic over token-based BCSD models. It employs a threshold-gated three-stage cascade using a different window size: whole function, basic block, and tokenized instruction. To this end, we introduce a four-type taxonomy for better localization according to inlining relationships. Our evaluation demonstrates the effectiveness and efficiency of PinPoint on 73 CVEs across nine open-source projects using three BCSD backbones. PinPoint improves Top-1 retrieval from 49.4% to 55.2% for vulnerable inlinees, achieving 94.0% vulnerable-code range localization with a reasonable overhead." 
   authors: Mijin Jeon, Yiyue Zhang and Hyungjoon Koo
   link: 
-    url: 
+    url: https://pinpoint-inlining.vercel.app/
     arXiv: 
     display: In the 42th Annual Computer Security Applications Conference, 2026 (ACSAC '26)
   github: https://github.com/SecAI-Lab/pinpoint
-  slides: 
+  slides: https://secai.skku.edu/assets/slides/ACSAC2026.pdf
   highlight: 1
   news2:
 
