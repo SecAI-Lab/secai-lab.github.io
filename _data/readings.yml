@@ -1,3 +1,13 @@
+- title: "When Reasoning Leaks Membership: Membership Inference Attack on Black-box Large Reasoning Models"
+  link: "https://dl.acm.org/doi/abs/10.1145/3774904.3792588"
+  ppt_link: "https://secai.skku.edu/assets/paper-presentation/gahyun_1217.pdf"
+  code_link: ""
+  presenter: Gahyun
+  conference: WWW
+  date: 2026.12.17
+  pub_year: 2026
+  discussion: "(Discussion) later :) ()"
+  
 - title: "Your Compiler is Backdooring Your Model: Understanding and Exploiting Compilation Inconsistency Vulnerabilities in Deep Learning Compilers"
   link: "https://github.com/SeekingDream/DLCompilerAttack"
   ppt_link: "https://drive.google.com/file/d/1H_v8sCmZ_LczM0xwkPZOjRlwMZFaW5A9/view?usp=sharing"
