@@ -26,7 +26,7 @@
   conference: Nature
   date: 2026.12.11
   pub_year: 2026
-  discussion: "(Discussion) later :) ()"
+  discussion: "(Discussion) This paper shows that a student model can pick up a teacher's trait from unrelated data. A student fine-tuned on number sequences from an owl-preferring teacher picks owl over 60% of the time, up from 12%. I like how the paper rules out hidden meaning: an LLM judge cannot find the trait in the data, and transfer stops across different base models. Still, the misalignment effect is modest (about 10% of answers), open-weight models are less consistent, and the theorem covers only one small gradient step. We need tests on realistic, mixed-source training data before treating this as a practical attack. (Garrett)"
 
 - title: "TGCM: Topic-Guided Consistency Modeling for One-Step Disentanglement of Interleaved APT Technique Sequences"
   link: "https://arxiv.org/html/2606.18651v3"
