@@ -62,7 +62,7 @@
   },
   "retry": {
     "ACNS\t2026": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "citation",
       "fields": [
         "date",
@@ -76,17 +76,14 @@
       "last_seen": "2026-12-07",
       "reason": "unverifiable",
       "fields": [
-        "date",
-        "deadline",
         "link",
         "note",
-        "place",
         "timezone"
       ],
-      "whole_record": true
+      "whole_record": false
     },
     "ACSAC\t2027": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "unverifiable",
       "fields": [],
       "whole_record": true
@@ -101,7 +98,7 @@
       "whole_record": false
     },
     "ASIACCS\t2026": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "citation",
       "fields": [
         "date",
@@ -112,8 +109,8 @@
       "whole_record": false
     },
     "ATC\t2026": {
-      "last_seen": "2026-12-07",
-      "reason": "citation",
+      "last_seen": "2026-12-21",
+      "reason": "unverifiable",
       "fields": [
         "date",
         "deadline",
@@ -124,7 +121,7 @@
       "whole_record": true
     },
     "ATC\t2027": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "citation",
       "fields": [
         "date",
@@ -135,7 +132,7 @@
       "whole_record": true
     },
     "CCS\t2027": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "unverifiable",
       "fields": [
         "note"
@@ -150,16 +147,6 @@
       ],
       "whole_record": false
     },
-    "CODASPY\t2027": {
-      "last_seen": "2026-12-07",
-      "reason": "citation",
-      "fields": [
-        "abstract_deadline",
-        "deadline",
-        "timezone"
-      ],
-      "whole_record": true
-    },
     "DIMVA\t2026": {
       "last_seen": "2026-11-30",
       "reason": "citation",
@@ -169,7 +156,7 @@
       "whole_record": false
     },
     "DSN\t2026": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "citation",
       "fields": [
         "abstract_deadline",
@@ -181,7 +168,7 @@
       "whole_record": false
     },
     "ESORICS\t2026": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "citation",
       "fields": [
         "date",
@@ -196,16 +183,33 @@
       "reason": "citation",
       "fields": [
         "date",
-        "deadline",
         "link",
         "note",
-        "place",
-        "timezone"
+        "place"
       ],
       "whole_record": false
     },
     "EuroS&P\t2026": {
       "last_seen": "2026-12-07",
+      "reason": "citation",
+      "fields": [
+        "abstract_deadline"
+      ],
+      "whole_record": false
+    },
+    "EuroS&P\t2027": {
+      "last_seen": "2026-12-21",
+      "reason": "citation",
+      "fields": [
+        "abstract_deadline",
+        "date",
+        "deadline",
+        "timezone"
+      ],
+      "whole_record": false
+    },
+    "EuroSys\t2027": {
+      "last_seen": "2026-12-21",
       "reason": "citation",
       "fields": [
         "abstract_deadline",
@@ -214,17 +218,8 @@
       ],
       "whole_record": false
     },
-    "EuroS&P\t2027": {
-      "last_seen": "2026-11-30",
-      "reason": "citation",
-      "fields": [
-        "date",
-        "deadline"
-      ],
-      "whole_record": false
-    },
     "FSE\t2026": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "unverifiable",
       "fields": [
         "abstract_deadline",
@@ -237,10 +232,9 @@
       "last_seen": "2026-12-07",
       "reason": "unverifiable",
       "fields": [
-        "note",
-        "timezone"
+        "note"
       ],
-      "whole_record": true
+      "whole_record": false
     },
     "ICSE\t2026": {
       "last_seen": "2026-11-19",
@@ -254,17 +248,16 @@
       "last_seen": "2026-12-07",
       "reason": "citation",
       "fields": [
-        "abstract_deadline",
         "deadline"
       ],
       "whole_record": false
     },
     "IFIP-Sec\t2026": {
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-21",
       "reason": "citation",
       "fields": [
-        "link",
-        "timezone"
+        "date",
+        "link"
       ],
       "whole_record": false
     },
@@ -277,7 +270,7 @@
       "whole_record": false
     },
     "IJCAI\t2026": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "citation",
       "fields": [
         "abstract_deadline",
@@ -289,7 +282,7 @@
       "whole_record": false
     },
     "IJCAI\t2027": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "citation",
       "fields": [
         "abstract_deadline",
@@ -331,8 +324,7 @@
       "reason": "citation",
       "fields": [
         "abstract_deadline",
-        "deadline",
-        "timezone"
+        "deadline"
       ],
       "whole_record": false
     },
@@ -342,13 +334,12 @@
       "fields": [
         "abstract_deadline",
         "deadline",
-        "note",
-        "place"
+        "note"
       ],
       "whole_record": false
     },
     "RAID\t2027": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "unverifiable",
       "fields": [
         "link",
@@ -382,9 +373,15 @@
       ],
       "whole_record": false
     },
+    "SOSP\t2026": {
+      "last_seen": "2026-12-21",
+      "reason": "unverifiable",
+      "fields": [],
+      "whole_record": true
+    },
     "SOSP\t2027": {
-      "last_seen": "2026-12-07",
-      "reason": "citation",
+      "last_seen": "2026-12-21",
+      "reason": "unverifiable",
       "fields": [
         "date",
         "note",
@@ -404,25 +401,12 @@
       "last_seen": "2026-12-07",
       "reason": "citation",
       "fields": [
-        "abstract_deadline",
-        "deadline",
-        "note",
-        "timezone"
-      ],
-      "whole_record": false
-    },
-    "USENIX Security\t2027": {
-      "last_seen": "2026-12-07",
-      "reason": "citation",
-      "fields": [
-        "abstract_deadline",
-        "deadline",
-        "timezone"
+        "note"
       ],
       "whole_record": false
     },
     "WWW\t2026": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "citation",
       "fields": [
         "abstract_deadline",
@@ -434,7 +418,7 @@
       "whole_record": false
     },
     "WWW\t2027": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-21",
       "reason": "citation",
       "fields": [
         "abstract_deadline",
