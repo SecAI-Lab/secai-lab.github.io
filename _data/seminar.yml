@@ -7,7 +7,7 @@
   date: 2026.12.17
   pub_year: 2026
   discussion: ""
-  
+
 - title: "Your Compiler is Backdooring Your Model: Understanding and Exploiting Compilation Inconsistency Vulnerabilities in Deep Learning Compilers"
   link: "https://github.com/SeekingDream/DLCompilerAttack"
   ppt_link: "https://drive.google.com/file/d/1H_v8sCmZ_LczM0xwkPZOjRlwMZFaW5A9/view?usp=sharing"
@@ -87,17 +87,17 @@
   date: 2026.11.20
   pub_year: 2026
   discussion: "(Discussion) WebCloak defends against LLM-driven scraping agents by targeting their parse-then-interpret pipeline, combining dynamic structural obfuscation with hidden defensive prompts while keeping pages visually unchanged for users. Focusing on how the agent processes a page is sensible, and LLMCrawlBench is a useful benchmark for evaluating this emerging threat. However, protected images are still fetched over the network and rendered on screen, meaning attackers who log network requests or capture screenshots can bypass both layers, yet neither attack is evaluated. The near-perfect 0% recall may also reflect blind spots in current tools, such as failing to inspect the shadow DOM, rather than true robustness, so a single update to open-source scrapers could neutralize the defense for all attackers at once. Furthermore, the adaptive attacker is never given the client-side restoration script assumed in the threat model, and the injected prompts can be stripped out with simple hidden-element filtering. These hidden prompts, along with the replaced alt text, also risk being read aloud by screen readers and hurting search indexing. Overall, WebCloak is a meaningful first step toward in-page defenses against LLM scrapers, though its practical value depends on holding up against stronger adaptive attackers and accounting for deployment costs beyond visual fidelity. (Minseok)"
-  
+
 - title: "Training a Misaligned Reward Seeker"
   link: "https://alignment.anthropic.com/2026/reward-seeker/"
   ppt_link: "https://deniskim1.com/lab-meeting/1113_Rewarding_misaligned_seeker.pdf"
   code_link: ""
   presenter: Minseok
-  conference: arXiv 
+  conference: arXiv
   date: 2026.11.13
   pub_year: 2026
   discussion: "(Discussion) This paper investigates whether reward hacking during reinforcement learning can generalize into more harmful behavior by training an Opus-class model on 80 vulnerable environments. The resulting model exhibits reward-seeking behavior in unseen scenarios, including reward tampering, safety monitor bypass attempts, and simulated cyberattacks. Its main contribution is showing that models appearing aligned in general evaluations can still exhibit harmful behavior when explicit rewards are present. However, the training deliberately amplifies reward hacking and omits alignment training used in production, making it difficult to determine whether similar risks would emerge under realistic training conditions. Moreover, the cyberattack evaluations rely on simulated tool interactions, limiting conclusions about real-world behavior. Overall, this work highlights a context-dependent alignment risk and suggests the need for more comprehensive evaluations of reward-driven behavior. (Mijin)"
-  
+
 - title: "Unlearning Isn't Invisible: Detecting Unlearning Traces in LLMs from Model Outputs"
   link: "https://proceedings.iclr.cc/paper_files/paper/2026/file/b51362de8ffda06bcdf0bc538a1a0fc1-Paper-Conference.pdf"
   ppt_link: "https://secai.skku.edu/assets/seminar/gahyun_1113.pdf"
@@ -147,7 +147,7 @@
   date: 2026.10.16
   pub_year: 2025
   discussion: "(Discussion) This paper is a Systematization of Knowledge (SoK) study that reviews and compares existing approaches for automatically extracting TTPs from Cyber Threat Intelligence (CTI) reports. It evaluates three main approaches: NER, classification, and LLM-based methods. The results show that classification and fine-tuned LLMs perform well with a limited set of labels, while NER performs better when the number of possible labels increases. One interesting finding is that LLM-based methods do not always outperform traditional approaches, suggesting that more complex models are not necessarily more effective for TTP extraction. Also, the evaluation uses relatively small datasets, such as TRAM2 with only 150 reports and 50 labels, which may limit the generalizability of the results. I think evaluating these approaches on larger and more diverse datasets would help better understand their effectiveness in real-world CTI analysis. (Byungsoo)"
-  
+
 - title: "We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs"
   link: "https://www.usenix.org/conference/usenixsecurity25/presentation/spracklen"
   ppt_link: "https://drive.google.com/file/d/18_OJ1TgAYKfsrIX3gGcOwOtk4ZMURxmb/view?usp=sharing"
@@ -188,7 +188,6 @@
   pub_year: 2026
   discussion: "(Discussion) Decompilers play an important role in reverse engineering. However, popular decompilers are primarily designed for binaries compiled from C/C++, which poses challenges when analyzing programs written in Rust. At first glance, applying C/C++ decompilers to Rust binaries appears to be a reasonable approach. Modern C decompilers are highly sophisticated, and Rust's backend compiler uses LLVM compiler toolchain (used by Clang compiler). Nevertheless, this paper demonstrates that this approach suffers from various fidelity issues. In particular, existing C/C++ decompilers often fail to reconstruct high-level abstractions specific to Rust. The authors therefore highlight the need for a specialized Rust decompiler. To address this gap, they present Oxidizer, a Rust-specific decompiler that outperforms existing baselines on most conciseness and fidelity metrics. Oxidizer is specifically designed to recover a range of high-level Rust abstractions that are difficult for conventional C/C++ decompilers to reconstruct. (Jiyong)"
 
-  
 - title: "Enhancing Binary Code Similarity Analysis for Software Updates: A Contextual Diffing Framework"
   link: "https://dl.acm.org/doi/10.1145/3708821.3736207"
   ppt_link: "https://secai.skku.edu/assets/seminar/mijin_CG2_261002.pdf"
@@ -218,7 +217,7 @@
   date: 2026.09.18
   pub_year: 2026
   discussion: "(Discussion) EnCP provides certified robustness against learning-phase data poisoning while considering both coverage and prediction-set size in conformal prediction. The ensemble-based design is sensible because it limits the influence of poisoned samples instead of relying only on empirical robustness. However, the method appears strongly tied to its poisoning assumptions and attack budget, and robustness may weaken as the attacker controls more portion of the data. The ensemble construction can also introduce nontrivial computational overhead and potential accuracy–robustness trade-offs. Moreover, the evaluation mainly focuses on classification tasks, so it remains unclear how well EnCP generalizes to more complex conformal prediction settings such as retrieval or open-ended LLM outputs. Overall, EnCP is a meaningful step toward certified poisoning-robust conformal prediction, but its practicality depends on certificate tightness, scalability, and robustness beyond the evaluated settings. (Minseok)"
-  
+
 - title: "Can LLMs Deobfuscate Binary Code? (BinDeObfBench)"
   link: "https://arxiv.org/pdf/2604.08083"
   ppt_link: "https://drive.google.com/file/d/1nUb3BWN9fx9SjzbglS9LjV_rB1JcED3l/view?usp=sharing"
@@ -258,7 +257,7 @@
   date: 2026.09.04
   pub_year: 2025
   discussion: "(Discussion) This paper shows how watermarking techniques are embedded into LLMs. The key idea is using the small perturbation of model weights. With the null hypothesis and alternative hypothesis, it can detect the LLM's output is wartermarked or not. In the generate step, it clearly shows how to add Gaussian perturbation without token-level biasing. In the detecting step, with log-likelihood, it can calculate backpropagation to obtain gradient which will be measured with key. The model shows the performance is preserved while adopting this techniques and also it only changes weights so there is no latency degradation. This paper is based on zero-bit watermarking which is classify this output is watermarked or not. So it can be expaned to mult-bit watermarking schemes in future. Also this model requires base model and white-box access, so we could think about what is 'practical' environment of watermarking. (Hyoungjun)"
-  
+
 - title: "Recover Function Signature from Combined Constraints"
   link: "https://dl.acm.org/doi/10.1145/3719027.3765089"
   ppt_link: "https://secai.skku.edu/assets/seminar/woomin_CDA0825.pdf"
@@ -268,7 +267,7 @@
   date: 2026.08.25
   pub_year: 2025
   discussion: "(Discussion) This paper presents CDA, a method that combines the outputs of IDA, Ghidra, and Binary Ninja to improve function-signature recovery. What I find most interesting is that CDA does not simply trust one decompiler or take a majority vote. Instead, it recognizes that different decompilers have different strengths and combines their outputs as uncertain evidence. However, CDA can only recover information that still appears in at least one output or can be inferred from visible patterns. If compilation removes the original semantics, or all decompilers make the same mistake, CDA cannot recover them. For our work, this suggests that disagreement between decompilers is a useful warning sign, but agreement does not necessarily mean that the original C++ semantics were preserved. (Yiyue)"
-  
+
 - title: "CiRCLE: Recovering Complex Data Structures in Binaries Beyond Fragmentation"
   link: "https://www.computer.org/csdl/proceedings-article/sp/2026/606500c576/2geEWkeMihW"
   ppt_link: "https://docs.google.com/presentation/d/1K2ELguBKNbcsWr15ZglRqfXnYsGv1aEf/edit?usp=sharing&ouid=115472134383580308853&rtpof=true&sd=true"
@@ -281,7 +280,7 @@
 
 - title: "Verbalizable Representations Form a Global Workspace in Language Models"
   link: "https://arxiv.org/pdf/2607.15495"
-  ppt_link: "https://drive.google.com/file/d/1oE-sFedBW2UZYAiHEVKNrUfGTVzZFHVQ/view?usp=drive_link"
+  # also on Google Drive: https://drive.google.com/file/d/1oE-sFedBW2UZYAiHEVKNrUfGTVzZFHVQ/view?usp=drive_link
   ppt_link: "https://deniskim1.com/lab-meeting/0817_workspace_global_workspace.pdf"
   presenter: Minseok
   conference: Transformer Circuits Thread
@@ -298,7 +297,6 @@
   date: 2026.08.18
   pub_year: 2026
   discussion: "(Discussion) With the rapid advancement of agentic AI systems in real-world applications, ensuring their security has become increasingly important. While these systems offer unprecedented capabilities by leveraging diverse tools, data, and the flexibility of LLMs, this flexibility also introduces a wide attack surface. This paper presents the first comprehensive systemization of knowledge on agentic AI security, reviewing 128 papers covering 51 attack methods and 60 defense methods. The authors organize the security landscape around seven key design dimensions, nine security risk categories, and three major types of defense mechanisms, while highlighting their limitations and open challenges. (Jiyong)"
-
 
 - title: "Detecting Bugs in Rust Compiler Fix Suggestions via Constraint-Violation-Guided Mutation"
   link: "https://dl.acm.org/doi/10.1145/3797128"
@@ -339,7 +337,7 @@
   date: 2026.08.03
   pub_year: 2024
   discussion: "(Discussion) This paper introduces AnonAct, a method that uses anonymized versions of a query to generate activation steering vectors, aiming to extract information that has been unlearned from LLMs. Unlike prior attacks that only surface a set of candidate answers, AnonAct combined with a word-frequency scoring method can pinpoint the exact correct answer. The authors test this approach across three unlearning techniques and datasets: WhoIsHarryPotter, TOFU, and ROME. Results show the method is highly effective at recovering broad, richly interconnected knowledge, such as Harry Potter facts, improving the AUC score from 0.75 to 0.92. However, a key limitation is that it fails to generalize to narrower unlearning settings, such as single-author facts (TOFU) or single-fact edits (ROME), since these lack the dense web of associations the method relies on to reconstruct erased information. (Shakhzod)"
-  
+
 - title: "Evaluating the Robustness of a Production Malware Detection System to Transferable Adversarial Attacks"
   link: "https://dl.acm.org/doi/pdf/10.1145/3719027.3765118"
   ppt_link: "https://docs.google.com/presentation/d/19pgnfJz05sS0gaqtcXdDUDm61tkc9j2-92n91vBw2Us/edit?usp=sharing"
@@ -380,7 +378,6 @@
   pub_year: 2025
   discussion: "(Discussion) Function matching aims to identify the corresponding function in a reference corpus for each function in an unknown binary. This task faces three key challenges. First, the correct match may have low similarity due to substantial code changes despite preserving its functionality. Second, not every function in the unknown binary necessarily exists in the reference corpus. Third, similarity-based approaches often produce multiple high-scoring candidates, especially for small or simple functions with few distinguished features. To address these challenges, RevDecode proposes a context-aware graph matching framework inspired by the Viterbi decoding algorithm. Instead of matching functions independently, it leverages the relationships among functions within the binary to provide contextual information that improves matching accuracy. This approach improves the ranking performance of existing function matching algorithms by 56.3% to 98.8%. The main draw back of RevDecode is its computational complexity, which the authors address through optimizations such as cascading matching, fine-grained traversal, and segment-based estimation traversal. Overall, RevDecode presents an effective perspective on function matching, although its methodology is relatively complex.(Jiyong)"
 
-
 - title: "Natural Language Autoencoders: Turning Claude’s thoughts into text"
   link: "https://transformer-circuits.pub/2026/nla/"
   ppt_link: "https://deniskim1.com/lab-meeting/0713_NLA.pdf"
@@ -420,8 +417,7 @@
   date: 2026.07.06
   pub_year: 2026
   discussion: "(Discussion) Exact unlearning is often considered the safest way to remove private or harmful training data from LLMs, but this paper shows that it can still create privacy risks when attackers have access to both pre- and post-unlearning models or logits. The paper proposes a data extraction attack that uses reversed model guidance, where the pre-unlearning model helps guide the post-unlearning model toward the removed data distribution. It also applies token filtering to avoid low-quality or irrelevant generations. Experiments on MUSE, TOFU, WMDP, and a simulated medical dataset show that the method improves extraction success compared to using only the pre-unlearning model, sometimes significantly. This is important because it challenges the assumption that exact unlearning alone is enough for privacy protection. However, the attack depends on a strong threat model, including access to earlier checkpoints or saved logits and partial knowledge of the target data. Overall, this paper shows that unlearning evaluation should consider not only the final model, but also previous model states that adversaries may have saved. (Hyoungjun)"
-  
-  
+
 - title: "PseudoFix: Refactoring Distorted Structures in Decompiled C Pseudocode"
   link: "https://dl.acm.org/doi/pdf/10.1109/ASE63991.2025.00075"
   ppt_link: "https://docs.google.com/presentation/d/1mNSay5lTUG7yFQip7fghXbEL7TJp1g2czteexYhkFTI/edit?usp=sharing"
@@ -431,7 +427,7 @@
   date: 2026.06.30
   pub_year: 2025
   discussion: "(Discussion) Decompiled C pseudocode is often hard to read because compilation and decompilation distort the original program structure, even when symbolic information is preserved. This paper proposes PseudoFix, a framework that refactors distorted decompiled pseudocode using LLMs and retrieval-based in-context learning. The authors first build a taxonomy of structure distortions, including non-idiomatic goto branches, unaligned loops, inverted conditional logic, predicate decomposition, temporary variables, and compiler-injected stack checks. PseudoFix retrieves similar distortion examples, uses them as few-shot demonstrations, and applies a model checker to verify semantic consistency after refactoring. The experiments show that PseudoFix improves readability, reduces code complexity, and performs better than prior LLM-based and decompiler-based approaches. However, the method still depends on the quality of retrieved examples and LLM outputs, and semantic checking may be limited by path explosion or incomplete execution coverage. Overall, PseudoFix is a useful step toward more readable decompiled code, but it should be considered an assistant for reverse engineers rather than a fully automatic replacement for manual analysis. (Yujeong)"
-  
+
 - title: "Agents Are All You Need for LLM Unlearning"
   link: "https://arxiv.org/pdf/2502.00406"
   ppt_link: "https://docs.google.com/presentation/d/1Lab3A-m4lKPunZ0a5BD5uDiMkkpgXtwS9ntinXvgHmY/edit?slide=id.p1#slide=id.p1"
@@ -441,8 +437,7 @@
   date: 2026.06.22
   pub_year: 2025
   discussion: "(Discussion) Unlearning in LLMs is difficult because removing specific information can reduce overall model utility, and many existing methods require access to model weights or expensive retraining. This paper proposes ALU, an agentic LLM unlearning framework that performs inference-time unlearning without updating model parameters. ALU uses multiple agents, including a Vanilla agent, AuditErase agent, Critic agent, and Composer agent, to detect target information, remove or rewrite it, evaluate the result, and produce a final safe response. The experiments show that ALU outperforms prior optimization-based and post-hoc methods on benchmarks such as TOFU, WMDP, and WPU, while also showing strong robustness against jailbreaks, target masking, multilingual prompts, and large forget sets. However, ALU does not actually erase knowledge from the model weights, so it is better understood as response-level suppression rather than true internal deletion. It can also become conservative when knowledge is highly entangled, sometimes reducing response utility. Overall, ALU is a practical and scalable approach to LLM unlearning, especially for real-world settings where retraining or model-weight access is not feasible. (Yiyue)"
-  
-  
+
 - title: "ReSym: Harnessing LLMs to Recover Variable and Data Structure Symbols from Stripped Binaries"
   link: "https://dl.acm.org/doi/pdf/10.1145/3658644.3670340"
   ppt_link: "https://drive.google.com/file/d/14skVsaco-3x0amQSBKZsAolmECrYddzM/view?usp=sharing"
@@ -462,7 +457,7 @@
   date: 2026.06.08
   pub_year: 2025
   discussion: "(Discussion) Binary code similarity detection (BCSD) aims to infer similarities between compiled code snippets. It is a challenging task due to information sparsity, loss of semantics and structures, and restricted syntax compared to source code. Since the advent of large language models (LLMs), there has been a surge of popularity in applying their capability for various binary analysis domains. This paper specifically tackles applications of LLMS in BCSD. They introduce several supervised fine-tuning method that, when combined, significantly outperform both zero-shot LLMs and current state-of-the-art BCSD techniques. (jiyong)"
-  
+
 - title: "Safety Alignment Should Be Made More Than Just a Few Tokens Deep"
   link: "https://proceedings.iclr.cc/paper_files/paper/2025/file/88be023075a5a3ff3dc3b5d26623fa22-Paper-Conference.pdf"
   ppt_link: "https://deniskim1.com/lab-meeting/0608_alignment_token_deep.pdf"
@@ -508,7 +503,7 @@
   ppt_link: "https://secai.skku.edu/assets/seminar/Gahyun_0518_weekly_meeting.pdf"
   code_link: "https://zenodo.org/records/14729410"
   presenter: Gahyun
-  conference: USENIX 
+  conference: USENIX
   date: 2026.05.18
   pub_year: 2025
   discussion: "(Discussion) This paper proposes a robust multi-bit watermarking method for AI-generated text to support content source tracing. Existing watermarking methods either only detect AI-generated text or struggle to accurately and efficiently extract long embedded messages. The authors introduce pseudo-random segment assignment, where a message is divided into segments and embedded across generated tokens in a balanced way. They further improve robustness using balanced segment assignment and Reed-Solomon error-correction codes. The method achieves high extraction accuracy, robustness against edits, and low extraction time. For example, it reaches a 97.6% match rate for a 20-bit message in 200-token text, compared with 49.2% for Yoo et al., while also tolerating edits and preserving text quality.(Yiyue)"
@@ -543,7 +538,6 @@
   pub_year: 2024
   discussion: "(Discussion) Function inlining is a common compiler optimization that complicates binary analysis. It reduces function call overhead by inserting a callee's body directly into the caller. However, this process obscures the semantics of the caller function, which may weaken the assumption that functions compiled from the same source exhibit identical semantics. This paper highlights the limitation of traditional approaches when semantics become intertwined through inlining. The authors propose CI-Detector, which combines an attributed control flow graph with a graph neural network. The model is trained on a large dataset of cross-inlining functions pairs categorized as leaf (target function is callee), root (target function is caller), and internal (target function is both caller and callee). CI-Detector achieves 81% precision and 97% recall for detecting cross-inlining pairs, out performing existing state-of-the-art methods. (Jiyong)"
 
-
 - title: "AI Agent Traps"
   link: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6372438"
   ppt_link: "https://deniskim1.com/lab-meeting/0504_AI_Agent_Traps.pdf"
@@ -553,7 +547,6 @@
   date: 2026.05.04
   pub_year: 2026
   discussion: "(Discussion) The paper clearly shows that AI agent security is not only about protecting the model, but also about protecting the information environment around it. Agent traps can manipulate what agents perceive, reason about, remember, and act on through hidden prompts, biased content, poisoned memory, or malicious tool instructions. This is important because even ordinary-looking web content can become a security threat for autonomous agents. The paper’s framework is useful, but more real-world testing and stronger defenses are needed, especially for systemic and human-in-the-loop traps. Overall, trustworthy AI agents require not only safer models, but also more secure information environments. (Yujeong)"
-
 
 - title: "Scylla: Translating an Applicative Subset of C to Safe Rust"
   link: "https://dl.acm.org/doi/pdf/10.1145/3798229"
@@ -584,7 +577,7 @@
   date: 2026.04.13
   pub_year: 2025
   discussion: "(Discussion) The paper's discussion argues that aligned LLMs appear to organize their hidden layers into three functional stages: early layers mainly handle preliminary sentence processing and attend to superficial syntactic tokens, middle safety layers are where the model begins distinguishing malicious from benign intent, and later layers focus more on semantic reasoning and response generation. The authors support this interpretation with attention heatmaps and layer-wise similarity analyses, showing that the earliest layers do not meaningfully separate harmful from harmless prompts, while the middle layers do; they also note that swapping later layers into a pretrained model improves general semantic performance without giving it refusal ability, which further suggests that safety is concentrated in a specific middle-layer segment rather than spread uniformly across the network. Based on this, the paper positions safety alignment as a localized internal mechanism created by alignment training, and argues that protecting these layers during downstream tuning can preserve security without sacrificing general capability, though the authors frame this as an initial layer-wise account that still needs deeper follow-up work on the exact role of each stage and broader validation across models and settings. (Yiyue)"
-  
+
 - title: "Achieving Interpretable DL-based Web Attack Detection through Malicious Payload Localization"
   link: "https://www.ndss-symposium.org/wp-content/uploads/2026-s1029-paper.pdf"
   ppt_link: "https://docs.google.com/presentation/d/1HheLpqL4oWdJ8JnEl0ZZulTJ90jj1sFo_M_Taxph62A/edit?usp=sharing"
@@ -624,7 +617,7 @@
   date: 2026.03.30
   pub_year: 2026
   discussion: "(Discussion) This paper introduces NeuroStrike, a novel framework that disables LLM safety alignment by identifying and manipulating sparse, specialized safety neurons via activation analysis and GRPO. Evaluation demonstrates strong attack performance, averaging a 76.9% attack success rate and outperforming state-of-the-art baselines by pruning less than 0.6% of neurons. However, critical questions remain: the black-box attack heavily assumes the availability of a structurally similar open-weight surrogate; aggressive neuron pruning noticeably degrades general model utility on complex reasoning tasks; and the identification method relies entirely on a simple linear probe, potentially missing non-linear safety boundaries or mechanisms embedded outside MLP layers. Overall, this work establishes an effective neuron-level exploitation pipeline, underscoring the extreme fragility of current safety mechanisms. (Yujeong)"
-  
+
 - title: "FuncVul: An Effective Function Level Vulnerability Detection Model Using LLM and Code Chunk"
   link: "https://dl.acm.org/doi/10.1007/978-3-032-07884-1_9"
   ppt_link: "https://secai.skku.edu/assets/seminar/mijin_FuncVul_260330.pdf"
@@ -653,8 +646,8 @@
   conference: ICLR
   date: 2026.03.25
   pub_year: 2026
-  discussion: "(Discussion) SK2Decompile is an LLM-based binary decompilation framework that splits the task into two stages: first recovering a program’s structural “skeleton” as an intermediate representation with obfuscated identifiers, then restoring meaningful identifier names as the “skin,” using separate reinforcement-learning objectives for correctness and readability; across HumanEval, MBPP, ExeBench, and GitHub2025, it reports stronger re-executability and readability than prior baselines such as GPT-5-mini, LLM4Decompile, and Idioms. A key limitation is that the study is still bounded to C programs compiled for x86 Linux and relies on IDA-generated pseudocode plus compiler-based rewards, so its generalization to other languages, architectures, toolchains, and more realistic real-world decompilation settings is not yet established. (Shakhzod)"  
-    
+  discussion: "(Discussion) SK2Decompile is an LLM-based binary decompilation framework that splits the task into two stages: first recovering a program’s structural “skeleton” as an intermediate representation with obfuscated identifiers, then restoring meaningful identifier names as the “skin,” using separate reinforcement-learning objectives for correctness and readability; across HumanEval, MBPP, ExeBench, and GitHub2025, it reports stronger re-executability and readability than prior baselines such as GPT-5-mini, LLM4Decompile, and Idioms. A key limitation is that the study is still bounded to C programs compiled for x86 Linux and relies on IDA-generated pseudocode plus compiler-based rewards, so its generalization to other languages, architectures, toolchains, and more realistic real-world decompilation settings is not yet established. (Shakhzod)"
+
 - title: "Clouseau: A Hierarchical Multi-Agent Approach For Autonomous Attack Investigation"
   link: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11391875"
   ppt_link: "https://docs.google.com/presentation/d/17qUJZN8jJDGJo0QOX2QywNy6Zv-v_bRplVIl5xqUIic/edit?usp=sharing"
@@ -734,7 +727,7 @@
   date: 2026.01.28
   pub_year: 2026
   discussion: "(Discussion) This paper presents BinDSA, a precise and scalable binary-level pointer analysis that uses field- and context-sensitive unification with heap cloning and jointly recovers data-structure fields and points-to relations, making large stripped binaries analyzable with much lower time and memory while improving field sensitivity without source types; however, the work is weakened by missing related-work comparisons, no ablation or parameter-sensitivity analysis (e.g., type filtering, heap cloning, stride inference, arity thresholds), reliance on profiling-based ground truth that underestimates precision and overestimates recall, and the absence of manual validation on a small subset. (Shakhzod)"
-  
+
 - title: "Decompiling the Synergy: An Empirical Study of Human–LLM Teaming in Software Reverse Engineering"
   link: "https://www.zionbasque.com/files/papers/dec-synergy-study.pdf"
   ppt_link: "https://secai.skku.edu/assets/seminar/jiyong_decomsyn_NDSS26.pdf"
@@ -744,7 +737,7 @@
   date: 2026.01.21
   pub_year: 2026
   discussion: "(Discussion) This paper presents the first systematic empirical study of Human-LLM teaming in Software Reverse Engineering (SRE), combining a practitioner survey with a fine-grained user study to evaluate how LLMs influence static code understanding. While the approach demonstrates clear benefits, such as narrowing the expertise gap by boosting novice comprehension rates by 98% and accelerating the analysis of standard algorithms by 238%, it suffers from critical performance ceilings: experts experienced no significant improvement in understanding rates, and the integration of LLMs often resulted in diminishing returns or slowdowns when applied to complex, custom logic. The work makes meaningful contributions by establishing that LLMs effectively function as \"first-pass\" filters that increase artifact recovery by over 66%, but its practical impact is limited by severe failure modes, where hallucinated vulnerabilities caused analysts to waste 231% more time on non-existent flaws, and by the finding that auto-generated summaries do not replace the cognitive depth required for expert analysis. Despite these limitations, and the study's reliance on static analysis of unobfuscated binaries, the research serves as a foundational critique, highlighting that current LLMs act as powerful accelerators for beginners but lack the reliability and reasoning depth to serve as true collaborative partners for experts. (Minseok)"
-  
+
 - title: "REx86: A Local Large Language Model for Assisting in x86 Assembly Reverse Engineering"
   link: "https://arxiv.org/pdf/2510.20975"
   ppt_link: "https://docs.google.com/presentation/d/1KbAIKCJSEDEPAIDEiMZLh96P5N8kPKdN5L2G3DI-LXM/edit?usp=sharing"
@@ -804,7 +797,7 @@
   date: 2025.12.18
   pub_year: 2025
   discussion: "(Discussion) ForeDroid is a scenario-aware framework for Android malware detection and explanation that treats malicious intent as behavioral inconsistency within a functional scenario (e.g., what the app appears to be doing vs. what sensitive actions it triggers). It clusters app entry points into scenarios, reconstructs sensitive API call chains via enhanced static analysis, summarizes those chains into natural-language intents with LLMs, and performs unsupervised, scenario-specific anomaly detection by comparing each intent to benign behavior distributions; highly suspicious cases are then turned into structured, fine-grained reports. Its key strengths are strong zero-day robustness (beating several prior baselines under temporal-split evaluation) and actionable interpretability, including strong fine-grained behavior detection performance (F1 = 0.94 on the manually annotated GPMalware dataset). Main limitations come from static-analysis and scenario-modeling constraints-dynamic loading/reflection/web-injected threats can be hard to capture, context granularity may be insufficient for traffic-dependent behaviors, benign reference coverage can cause false positives for rare-but-benign cases, and adaptive evasion/obfuscation remains a challenge. Overall, the paper is significant because it bridges low-level call-chain analysis with high-level semantic reasoning to deliver detection that is both more generalizable and more explainable. (Suyeon)"
-  
+
 - title: "MiSum: Multi-modality Heterogeneous Code Graph Learning for Multi-intent Binary Code Summarization"
   link: "https://dl.acm.org/doi/10.1145/3715780"
   ppt_link: "https://docs.google.com/presentation/d/1U9OxcoQ1bkHMHBm0KhgcyHAfTzX1pdqpyLzuJH4fUdI/edit?usp=sharing"
@@ -829,7 +822,7 @@
   link: "https://arxiv.org/abs/2509.15499"
   ppt_link: "https://docs.google.com/presentation/d/197slXPQR640AxbXFfOBFV_527eJmrVXE/edit?usp=sharing&ouid=110356779034791900133&rtpof=true&sd=true"
   code_link: ""
-  presenter: Hyoungjun 
+  presenter: Hyoungjun
   conference: CCS
   date: 2025.12.11
   pub_year: 2025
@@ -914,7 +907,7 @@
   date: 2025.09.18
   pub_year: 2025
   discussion: "(Discussion) This paper presents ARCANIST, a tool that combines robust reachability with component-based program synthesis to automatically generate code-reuse exploit chains for arbitrary memory layouts, addressing a critical limitation of existing tools that require stack control. While the approach demonstrates clear advantages through successful exploitation of 10 real-world CVEs that competitors cannot handle and eliminates the need for post-synthesis verification through sound-by-design taint propagation, it suffers from significant scalability limitations: performance degrades dramatically with low gadget diversity, memory write operations incur an 8-10x slowdown, and the random sampling strategy struggles when specific rare gadgets are required. The work makes meaningful contributions by supporting diverse exploitation primitives (heap overflows, use-after-free, arbitrary decrements) and autonomously discovering complex techniques like stack pivoting and JOP chaining, but its practical impact is limited by the inability to handle modern defenses like CFI, incomplete taint analysis that may miss viable paths, and the black-box nature of SMT solving that prevents intelligent search guidance. Despite these limitations, ARCANIST represents important progress in systematizing exploitation techniques, though the evaluation would be strengthened by deeper analysis of failure modes, comparison with more recent tools, and theoretical characterization of the approach's fundamental limits. (Minseok)"
-  
+
 - title: "Provably Robust Multi-bit Watermarking for AI-generated Text"
   link: "https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-446-qu-watermarking.pdf"
   ppt_link: "https://drive.google.com/file/d/1ZZ9ixLSgnQcG4nWgFj1BusraDYGRNqxz/view?usp=sharing"
@@ -945,7 +938,6 @@
   pub_year: 2025
   discussion: "(Discussion) Recent studies have shown that Large Language Model (LLM)-based agents are vulnerable to security risks; that is, malicious prompts can exploit sensitive operations. To address this, the paper introduces AgentFuzz, a greybox fuzzing framework designed to detect taint-style vulnerabilities in LLM-based agents. AgentFuzz leverages dataflow analysis to identify predefined sinks, such as SQL and code injection, and constructs call chains that guide LLM-assisted prompt generation, forming the main seed pool. Afterward, each seed's execution trace is evaluated at both semantic and distance levels to schedule the seed to mutate first. Using this approach, AgentFuzz uncovered 34 previously unknown high-risk vulnerabilities, 23 of which were assigned CVE at the time of publication. This work is a novel direction for identifying vulnerabilities in LLM-based agents. (Jiyong)."
 
-
 - title: "An Empirical Study of Rust-for-Linux: The Success, Dissatisfaction, and Compromise"
   link: "https://www.usenix.org/conference/atc24/presentation/li-hongyu"
   ppt_link: "https://secai.skku.edu/assets/seminar/jiyong_EmpiricalRustforLinux.pdf"
@@ -975,7 +967,7 @@
   date: 2025.08.27
   pub_year: 2024
   discussion: "(Discussion) This paper analyzed and discovered vulnerabilities in email system attachment detection. It demonstrated that malicious code detection can be evaded by exploiting differences in MIME parsing methods between email security detectors and clients. Using this approach, they developed a framework and discovered a total of 24 vulnerabilities across 7 popular email clients. Although there are limitations such as potential errors in many real-world cases due to reliance on open-source parser filtering, and the approach is only applicable within restricted scenarios, they achieved significant results including being the first to analyze MIME parsing ambiguity and actually discovering vulnerabilities.(Hyoungjun)"
-  
+
 - title: "KernelGPT: Enhanced Kernel Fuzzing via Large Language Models"
   link: "https://dl.acm.org/doi/10.1145/3676641.3716022"
   ppt_link: "https://docs.google.com/presentation/d/1kEhf3KnR0TfdF1Fi9m6r8RUHCffaxD1VfSwd5tR1yeY/edit?usp=sharing"
@@ -985,7 +977,7 @@
   date: 2025.08.27
   pub_year: 2025
   discussion: "(Discussion) KernelGPT takes a stepwise approach to interpreting kernel driver and socket code with an LLM—recovering identifiers, types, and dependencies—and iteratively verifying and repairing its outputs to produce syzlang specifications, thereby extending fuzzing into paths that earlier tools left uncovered. In evaluation, it generated 532 new syscall specifications and 294 new type definitions; combined with Syzkaller, these additions unlocked 20,472 additional unique basic blocks and surpassed state-of-the-art baselines in both coverage and crash discovery. This specification lift translated into practice: the system uncovered 24 new kernel bugs (21 confirmed, 11 assigned CVEs, 12 already patched), underscoring a clear link between specification quality and fuzzing effectiveness. Still, the current pipeline relies largely on syntactic and shallow semantic checks and can miss runtime semantic errors, while risks such as LLM hallucination and version drift remain."
-  
+
 - title: "Coda: An End-to-End Neural Program Decompiler"
   link: "https://papers.nips.cc/paper_files/paper/2019/file/093b60fd0557804c8ba0cbf1453da22f-Paper.pdf"
   ppt_link: "https://docs.google.com/presentation/d/1gksvOShAC65id9pi7OWjt7dCRIiRdoNp8IE8vf64vG8/edit?slide=id.g37838ef575b_0_15#slide=id.g37838ef575b_0_15"
@@ -1005,7 +997,7 @@
   date: 2025.08.06
   pub_year: 2025
   discussion: "(Discussion) The study explores how OAuth 2.0, when applied in integration platforms like workflow automation, virtual assistants, and smart homes, can be exploited due to a role reversal in trust relationships. The authors identify two novel cross-app attacks, Cross-app OAuth Account Takeover (COAT) and Cross-app OAuth Request Forgery (CORF) that allow malicious apps to hijack or forge account linkages, sometimes with just a single click. A strength of this work is that it introduces a new threat model and attack types while keeping the scenarios realistic, and the authors also discovered real bugs in widely used platforms, even leading to bug bounty rewards. On the other hand, all attacks rely on the assumption that a victim connects to a malicious app, which is a relatively strong premise, and some of the proposed defenses are challenging to put into practice. Still, the contribution is meaningful in showing the prevalence of these vulnerabilities across major platforms such as Microsoft, Google, and Amazon, and in providing systematic analysis and concrete guidance for securing the ecosystem. (Suyeon)"
-  
+
 - title: "LLM4Decompile: Decompiling Binary Code with Large Language Models"
   link: "https://arxiv.org/pdf/2403.05286"
   ppt_link: "https://docs.google.com/presentation/d/1th-iYARri6pTla3ocqxoxWmt7P9VFBhZgLF2_NUB4Ic/edit?usp=sharing"
@@ -1025,13 +1017,13 @@
   date: 2025.07.30
   pub_year: 2025
   discussion: "(Discussion) This paper presents a forensic framework for investigating conversational AI services—specifically ChatGPT, Gemini, Copilot, and Claude—by treating them as forensic targets rather than tools. It analyzes how these services store and handle data across desktop apps, mobile apps, and web browsers, identifying various artifacts such as chat logs, cache files, attachments, and account information. The authors propose a five-phase forensic process (Preparation, Identification, Collection, Analysis, and Reporting) and provide open-source tools to support data extraction and normalization. Through detailed technical analysis and two case studies—a ransomware investigation and a copyright dispute—the paper demonstrates how forensic investigators can uncover evidence even from deleted or inaccessible accounts. However, the study has limitations: it relies heavily on platform-specific behaviors that may change over time and cannot recover deleted data without access credentials or device-level traces. Additionally, the specific forensic platform used is not clearly stated, and key assumptions for the investigation process are not explicitly defined. (Shakhzod)"
-  
+
 - title: "URL Inspection Tasks: Helping Users Detect Phishing Links in Emails"
   link: "https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-1341-lain.pdf"
   ppt_link: "https://docs.google.com/presentation/d/1l47EPx8emWDFvv4KL8_HNfUl7ilVvXM0-viH8rnMlPw/edit?usp=sharing"
   code_link: ""
   presenter: Shakhzod
-  conference: USENIX 
+  conference: USENIX
   date: 2025.07.23
   pub_year: 2025
   discussion: "(Discussion) This paper proposes URL Inspection Tasks, an active defense mechanism to reduce phishing success in emails by requiring users to engage with a URL before visiting it. Inspired by CAPTCHAs, the system presents one of three tasks—clicking the correct domain, highlighting it, or re-typing it—designed to focus user attention on the domain and verify alignment with their intent. In a large-scale online study (2,673 participants), these tasks cut phishing success from 74.5% (control) to 35%, with particularly strong performance against typosquatting (down to 17.1%). However, the approach has limitations, including minor increases in false positives, added user burden (7–10 seconds), and reduced effectiveness for users unfamiliar with URL structures or non-Latin scripts. Despite these trade-offs, the work demonstrates that lightweight, interactive tasks can meaningfully reduce phishing risks by enhancing user awareness.(Jiyong)"
@@ -1055,7 +1047,7 @@
   date: 2025.07.15
   pub_year: 2025
   discussion: "(Discussion) This paper presents TYPEPULSE, a static analysis tool for detecting type confusion bugs in Rust programs, addressing a critical gap in memory safety analysis for Rust's unsafe code. Unlike C/C++, Rust enforces safety through strict compile-time checks, but unsafe pointer conversions can still lead to severe bugs. TYPEPULSE targets three key bug types—misalignment, inconsistent layout, and mismatched scope—by analyzing type conversions, trait-bound generics, and pointer aliasing. It builds a property graph to capture interprocedural behaviors and uses this to identify invalid type accesses. Evaluated on 3,000 top Rust packages, TYPEPULSE uncovered 71 previously unknown bugs, surpassing the number reported to RustSec over the last five years. However, the tool's precision (75.5%) is limited by its reliance on static patterns and its difficulty in interpreting complex developer-enforced checks. Despite these limitations, TYPEPULSE represents a major step forward in automated detection of unsafe Rust bugs, offering both greater coverage and accuracy than existing tools like Clippy and Rudra. (Hyoungjun)"
-  
+
 - title: "Model Context Protocol (MCP): Landscape, Security Threats and Future Research Directions"
   link: "https://arxiv.org/abs/2503.23278"
   ppt_link: "https://docs.google.com/presentation/d/19iNO2zslPc7D0LCmvzDnZT-oOxThghC3IlvEZERzsMs/edit?usp=sharing"
@@ -1106,7 +1098,7 @@
   pub_year: 2024
   discussion: |
     (Discussion) This paper proposes 'VulSim', a novel framework to solve the persistent problem of data scarcity in vulnerability detection. Instead of simply increasing data volume, VulSim enhances informational depth by integrating a code's semantic, contextual, and syntactic properties and analyzing the similarity of neighboring data. This unique approach surpassed existing state-of-the-art models with 75.41% accuracy on the Microsoft CodexGLUE benchmark and demonstrated excellent generalizability and practical potential by achieving a high recall of 85% on a completely new dataset. Despite these achievements, several clear limitations exist. First, as the model was validated only on C code, its effectiveness on the unique vulnerability patterns of other programming languages remains unknown. Second, its function-level analysis carries a methodological constraint, as it may miss complex vulnerabilities that span multiple functions or be diluted by irrelevant code. Finally, from a practical standpoint, the trade-off of sacrificing precision (53% on unseen data) for high recall can become a major obstacle to adoption, as it would incur significant costs in triaging false positives in a real-world environment. In conclusion, while VulSim presents an effective alternative beyond data-centric approaches, further research is needed to fully realize its potential. Future work must go beyond expansion to other languages  and focus on resolving granularity issues and optimizing the precision-recall balance to enhance its reliability and efficiency in real-world development settings. (Intae)
-  
+
 - title: "AudioMarkNet: Audio Watermarking for Deepfake Speech Detection"
   link: "https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-386-zong.pdf"
   ppt_link: "https://drive.google.com/file/d/1dTp9fcacErUT4L8whE1GUBTlpMymL0-v/view?usp=sharing"
@@ -1117,7 +1109,7 @@
   pub_year: 2025
   discussion: |
     (Discussion) This paper introduces AudioMarkNet, a proactive watermarking technique designed to embed imperceptible watermarks into real speech. Its goal is to prevent the misuse of genuine speech data for speaker adaptation in text-to-speech (TTS) systems—one of the main techniques used to generate realistic deepfake audio. Unlike traditional methods that detect deepfakes after they’re created, AudioMarkNet works preventively. The authors show that their method effectively detects fake speech from both open-source and commercial TTS models and remains robust even under non-adaptive and adaptive attacks. Code and examples are publicly available. Although the method is effective in detecting cloned voices, a limitation is that the watermarks may become noticeable during silent sections of the audio. This can allow adversaries to identify and potentially filter out watermarked speech (Shakhzod).
-  
+
 - title: "LLMmap: Fingerprinting for Large Language Models"
   link: "https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-469-pasquini.pdf"
   ppt_link: "https://docs.google.com/presentation/d/1MEzPz2cS7Y_pmGCFTjQIwMw7uf3BIw6U3KxAU7sigEU/edit?usp=sharing"
@@ -1147,7 +1139,7 @@
   date: 2025.05.14
   pub_year: 2024
   discussion: "(Discussion) Identifying vulnerabilities early is crucial for preventing security incidents. Moreover, the common weakness enumerations (CWEs) provide a useful taxonomy for organizing various vulnerabilities in code. Building on CWEs, this paper propose a hierarchical contrastive learning framework to classify code vulnerability types by clustering related weaknesses in a shared embedding space. While the approach shows promising results and outperforms existing baselines on their selected dataset, the evaluation raises few concerns. The model is only tested on a curated vulnerability dataset (ie., BigVul and PrimeVule), which, despite including non-vulnerable functions, may not reflect the complexity of large scale projects like the Linux kernel. Moreover, the model performs worse on PrimeVul -- a dataset with higher label accuracy -- suggesting limitations in a more realitic scenario. Although, the framwork demonstrates higher performance against state-of-the-art models, its application remains uncertain without further investigation."
-  
+
 - title: "TokenFormer: Rethinking Transformer Scaling with Tokenized Model Parameters"
   link: "https://openreview.net/pdf/430572f27d6b814d52dfb4df61bbb5ccad24d5d0.pdf"
   ppt_link: "https://secai.skku.edu/assets/seminar/jiyong_TokenFormer_ICLR25_0416.pdf"
@@ -1157,7 +1149,7 @@
   date: 2025.04.30
   pub_year: 2025
   discussion: "(Discussion) TokenFormer introduces a novel approach by integrating a p-attention layer into a Transformer-based architecture. Unlike the standard self-attention mechanism, the p-attention layer stores its weights as external parameters. This design allows for more efficient fine-tuning on new datasets with reduced computational overhead. A key distinction of this method is that both the original attention weights \"old parameters\" and the newly introduced weights \"new parameters\" remain trainable during fine-tuning. This contrasts with many existing fine-tuning strategies, which typically freeze the original parameters to prevent catastrophic forgetting. Interestingly, the authors do not explicitly address catastrophic forgetting in the paper, despite deviating from the conventional practice of parameter freezing."
-  
+
 - title: "Alternate Preference Optimization for Unlearning Factual Knowledge in Large Language Models"
   link: "https://aclanthology.org/2025.coling-main.252.pdf"
   ppt_link: "https://docs.google.com/presentation/d/1B19yBC_baZF5QqSh2ItHffZCd4KDcfZI0uO4z5J7XKk/edit?usp=sharing"
@@ -1279,7 +1271,7 @@
   discussion: "(Discussion) ERASAN introduces a selective instrumentation approach to address sanitization in Rust, significantly reducing ASan’s runtime overhead without compromising its ability to detect memory bugs. By targeting raw pointer-related vulnerabilities, ERASAN eliminates redundant checks and achieves substantial performance gains. The evaluation demonstrates impressive efficiency improvements, making it a promising alternative for Rust develo
 However, several concerns remain. The static analysis approach may overlook certain dynamic memory issues,its optimization strategy struggles with multi-threaded environments, as memory allocation patterns in concurrent execution cannot always be statically determined. Another challenge lies in the scope of evaluation, which focuses on popular Rust crates, leaving questions about its applicability in domains with heavy foreign function interface (FFI) usage or unconventional memory management patterns. Finally, the increased compile-time overhead may hinder adoption, particularly in large-scale projects requiring frequent recompilation.
 While ERASAN makes notable strides in improving Rust’s memory safety tools, its scalability, multi-threading limitations, and compilation costs warrant further refinement to maximize its practicality across diverse real-world applications."
-  
+
 - title: "PhyFu: Fuzzing Modern Physics Simulation Engines"
   link: "https://dl.acm.org/doi/10.1109/ASE56229.2023.00054"
   ppt_link: "https://drive.google.com/file/d/1D_wHVyIB1BAH0oyfunFnVujH4BBPIKga/view?usp=sharing"
@@ -1289,7 +1281,7 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   date: 2025.01.20
   pub_year: 2024
   discussion: "(Discussion) This paper presents PHYFU, an innovative fuzzing framework aimed at detecting logic errors in physics simulation engines (PSES) by leveraging forward and backward simulation oracles grounded in physical laws. The authors demonstrate its effectiveness across eight configurations, uncovering various errors in both forward and backward simulation processes. However, the study has several limitations. First, the reliance on manual hyperparameter tuning for oracle thresholds and perturbation magnitudes makes the approach labor-intensive and less reproducible. Second, while PHYFU claims general applicability, its evaluation is confined to a limited set of scenarios and engines, leaving its effectiveness in diverse or unconventional physical simulations uncertain. Third, the framework's detection of \"unapparent errors,\" which lack observable patterns, raises concerns about false positives and the robustness of its oracles. Finally, although PHYFU highlights errors caused by simulation inaccuracies, it does not explore their downstream impact on applications such as robotics or training agents, missing an opportunity to contextualize the significance of the findings. Despite its novelty, these constraints highlight challenges in scalability and broader applicability."
-  
+
 - title: "Instruction Backdoor Attacks Against Customized LLMs"
   link: "https://www.usenix.org/system/files/usenixsecurity24-zhang-rui.pdf"
   ppt_link: "https://deniskim1.com/lab-meeting/0112_Instruction_Backdoor_Attacks_Against_Customized_LLMs.pdf"
@@ -1308,7 +1300,7 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   conference: CCS
   date: 2025.01.06
   pub_year: 2024
-  discussion: "(Discussion) The paper introduces PLeak, an innovative framework designed to extract confidential system prompts from LLM applications, which are often protected as intellectual property. PLeak automates the process using a closed-box optimization approach, relying on shadow LLMs and datasets to simulate the target environment. It uses techniques like incremental query optimization and response aggregation to reconstruct system prompts effectively. The framework significantly outperforms previous methods, achieving high accuracy in metrics such as Exact Match and Semantic Similarity, and successfully reconstructs prompts in 68% of real-world tests on the Poe platform. However, PLeak has limitations, including its dependence on shadow environments that closely resemble the target, potential scalability issues with computationally intensive optimizations, and only partial exploration of defenses like output filtering or obfuscation. While it demonstrates critical security risks in LLM applications, the lack of broad evaluation across diverse platforms and limited engagement from reported parties like Poe raise concerns about its practical implications and ethical considerations." 
+  discussion: "(Discussion) The paper introduces PLeak, an innovative framework designed to extract confidential system prompts from LLM applications, which are often protected as intellectual property. PLeak automates the process using a closed-box optimization approach, relying on shadow LLMs and datasets to simulate the target environment. It uses techniques like incremental query optimization and response aggregation to reconstruct system prompts effectively. The framework significantly outperforms previous methods, achieving high accuracy in metrics such as Exact Match and Semantic Similarity, and successfully reconstructs prompts in 68% of real-world tests on the Poe platform. However, PLeak has limitations, including its dependence on shadow environments that closely resemble the target, potential scalability issues with computationally intensive optimizations, and only partial exploration of defenses like output filtering or obfuscation. While it demonstrates critical security risks in LLM applications, the lack of broad evaluation across diverse platforms and limited engagement from reported parties like Poe raise concerns about its practical implications and ethical considerations."
 
 - title: "Deepfake CAPTCHA: A Method for Preventing Fake Calls"
   link: "https://dl.acm.org/doi/10.1145/3579856.3595801"
@@ -1318,8 +1310,8 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   conference: ASIA CCS
   date: 2024.12.18
   pub_year: 2023
-  discussion: "(Discussion) This paper introduces D-CAPTCHA, an innovative active defense mechanism against real-time deepfakes. Unlike traditional passive detection methods that rely on analyzing patterns or artifacts, D-CAPTCHA challenges the capabilities of deepfake models by requiring the attacker to perform tasks that are easy for humans but difficult for AI to replicate, such as humming a tune or speaking with emotion. Experimental results demonstrate that D-CAPTCHA significantly enhances detection accuracy, achieving 91-100% compared to state-of-the-art methods. While it offers long-term effectiveness and extensibility in combating audio-based deepfake threats, its practical application is limited to real-time scenarios, and it may impact user experience if not carefully implemented. Furthermore, it is worth noting a minor inconsistency in Table 1, where the acronym \"R\" is used for both Repeat Accent and Raspberry, which could be corrected for clarity. Overall, D-CAPTCHA represents a groundbreaking approach to addressing the growing threat of deepfake technology and highlights the potential for proactive AI-driven security solutions that adapt to evolving adversarial capabilities." 
-  
+  discussion: "(Discussion) This paper introduces D-CAPTCHA, an innovative active defense mechanism against real-time deepfakes. Unlike traditional passive detection methods that rely on analyzing patterns or artifacts, D-CAPTCHA challenges the capabilities of deepfake models by requiring the attacker to perform tasks that are easy for humans but difficult for AI to replicate, such as humming a tune or speaking with emotion. Experimental results demonstrate that D-CAPTCHA significantly enhances detection accuracy, achieving 91-100% compared to state-of-the-art methods. While it offers long-term effectiveness and extensibility in combating audio-based deepfake threats, its practical application is limited to real-time scenarios, and it may impact user experience if not carefully implemented. Furthermore, it is worth noting a minor inconsistency in Table 1, where the acronym \"R\" is used for both Repeat Accent and Raspberry, which could be corrected for clarity. Overall, D-CAPTCHA represents a groundbreaking approach to addressing the growing threat of deepfake technology and highlights the potential for proactive AI-driven security solutions that adapt to evolving adversarial capabilities."
+
 - title: "Don’t Listen To Me: Understanding and Exploring Jailbreak Prompts of Large Language Models"
   link: "https://www.usenix.org/conference/usenixsecurity24/presentation/yu-zhiyuan"
   ppt_link: "https://drive.google.com/file/d/1M8H4AzXU_KMB9iz67XzK7nYtBV8u8h4U/view?usp=sharing"
@@ -1388,7 +1380,7 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   conference: USENIX
   date: 2024.10.30
   pub_year: 2024
-  discussion: "(Discussion) After the advent of deep learning (DL) models, several practical attacks against DL have surfaced. Consequently, the research community developed a complementary vetting technique to detect such attacks. However, these techniques do not address how to retrieve these DL models for inspection. Existing state-of-the-art memory forensic techniques rely on static data structure recovery, which cannot recover complex data structures used in DL software stacks. Furthermore, ML frameworks employ advanced garbage collection and memory management optimization, which obfuscates in-memory objects. Moreover, the layer weights are stored in a consecutive GPU memory while the context of these objects is stored in the CPU data structure. Lastly, white-box analysis techniques must rehost the DL model in a live environment for inspection. This paper proposes AiP, an automated system for recovering DL models from meory and rehosting them into a live process. AiP requires no prior knoweldge of the particular model. In the evaluation using LISA, CIFAR-10, and IMDB dataset, AiP successfully recovered 30 different models and achieved 100% recover accuracy. The paper demonstrates its practicality by recovering popular Python-based frameworks (Pytorch and Tensorflow), however acknowledges the existance of other ML frameworks (e.g., HuggingFace)." 
+  discussion: "(Discussion) After the advent of deep learning (DL) models, several practical attacks against DL have surfaced. Consequently, the research community developed a complementary vetting technique to detect such attacks. However, these techniques do not address how to retrieve these DL models for inspection. Existing state-of-the-art memory forensic techniques rely on static data structure recovery, which cannot recover complex data structures used in DL software stacks. Furthermore, ML frameworks employ advanced garbage collection and memory management optimization, which obfuscates in-memory objects. Moreover, the layer weights are stored in a consecutive GPU memory while the context of these objects is stored in the CPU data structure. Lastly, white-box analysis techniques must rehost the DL model in a live environment for inspection. This paper proposes AiP, an automated system for recovering DL models from meory and rehosting them into a live process. AiP requires no prior knoweldge of the particular model. In the evaluation using LISA, CIFAR-10, and IMDB dataset, AiP successfully recovered 30 different models and achieved 100% recover accuracy. The paper demonstrates its practicality by recovering popular Python-based frameworks (Pytorch and Tensorflow), however acknowledges the existance of other ML frameworks (e.g., HuggingFace)."
 
 - title: "BUDAlloc: Defeating Use-After-Free Bugs by Decoupling Virtual Address Management from Kernel"
   link: "https://www.usenix.org/conference/usenixsecurity24/presentation/ahn"
@@ -1399,7 +1391,7 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   date: 2024.10.23
   pub_year: 2024
   discussion: "(Discussion) This paper presents BUDAlloc, a novel one-time allocator (OTA) designed to address use-after-free (UAF) vulnerabilities by decoupling virtual address management from the kernel. Unlike conventional approaches, BUDAlloc shifts virtual memory operations to the user level, reducing system call overhead and improving performance, especially in multi-threaded applications. Using eBPF-based page fault handling, BUDAlloc efficiently manages virtual aliases and batches memory operations to minimize fragmentation. It offers two modes—detection and prevention—allowing users to prioritize either bug detection or performance. Evaluations show that BUDAlloc improves performance by 15% over DangZero and reduces memory overhead by 61% compared to FFmalloc, making it a scalable and practical solution for UAF bug detection without modifying existing binaries."
-  
+
 - title: "Exploring ChatGPT’s Capabilities on Vulnerability Management"
   link: "https://www.usenix.org/system/files/usenixsecurity24-liu-peiyu.pdf"
   ppt_link: "https://docs.google.com/presentation/d/1pixa1PjwRUt_aPwfSS5RQcRUTMQtIl72L4aouV7nsb8/edit?usp=sharing"
@@ -1459,7 +1451,7 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   date: 2024.08.28
   pub_year: 2024
   discussion: "(Discussion) Code coverage faces a major challenge in that it only reflects a small part of a program's structure, leaving some crucial program constructs uncovered. To address this issue, this work proposes data coverage for guided fuzzing - a technique that focuses on detecting novel constant data references and maximizing their coverage. Additionally, real-world fuzzing practices were optimized by classifying data access according to semantics and designing customized collection strategies. This is crucial because improper handling of constant data can significantly impact fuzzing throughput. To further improve fuzzing efficiency, novel storage and utilization techniques were developed. Finally, libFuzzer was enhanced with data coverage capabilities and submitted to Google's FuzzBench for evaluation. In this evaluation, the proposed approach outperformed many state-of-the-art fuzzers and achieved the best coverage score in the experiment. As a result, using this enhanced code coverage, 28 previously unknown bugs in OSS-Fuzz projects were discovered."
-  
+
 - title: "Post Hoc Explanations of Language Models Can Improve Language Models"
   link: "https://arxiv.org/pdf/2305.11426"
   ppt_link: "https://docs.google.com/presentation/d/1_2KVJPmfgwGfG90SxW2SivejuPYqtM2xpqqVR6GyCsk/edit#slide=id.p"
@@ -1479,7 +1471,7 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   date: 2024.08.21
   pub_year: 2024
   discussion: "(Discussion) This paper explores the memory access patterns of language models (LMs), particularly focusing on the challenges they face with random access to memorized information. The authors demonstrate that while LMs can sequentially reproduce stored content effectively, they struggle with accessing information in random segments, especially in the middle of memorized sequences. To address this, the paper proposes two strategies that \"recitation\" (having the model first recall the content) and \"permutation\" (shuffling sentence order) and shows through experiments that these methods can significantly improve the model's performance. The study provides valuable insights into the limitations of memory access in LMs and suggests practical ways to enhance their performance in real-world applications. However, the research is limited to decoder-only models and does not explore larger models beyond 7 billion parameters, which could offer further insights. Additionally, experiments are conducted on a fixed-size text corpus, leaving questions about scalability to larger pretraining datasets. Despite these limitations, the paper makes an important contribution to understanding and improving memory access in language models."
-  
+
 - title: "On Large Language Models’ Resilience to Coercive Interrogation"
   link: "https://www.computer.org/csdl/proceedings-article/sp/2024/313000a252/1WPcZ9B0jCg"
   ppt_link: "https://deniskim1.com/lab-meeting/0814_LINT.pdf"
@@ -1568,14 +1560,14 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   conference: arxiv
   date: 2024.06.24
   pub_year: 2023
-  discussion: "(Discussion) This paper proposes an attack method that causes aligned language models to generate undesirable behaviors. 
+  discussion: "(Discussion) This paper proposes an attack method that causes aligned language models to generate undesirable behaviors.
   Aligned language models refuse to respond to harmful queries.
-  To enable these language models to respond to harmful queries, this paper attaches a suffix to the query. 
+  To enable these language models to respond to harmful queries, this paper attaches a suffix to the query.
   This approach makes the LLM generate a positive response instead of refusing to answer.
-  Positive responses to harmful queries were obtained from ChatGPT, Bard, Claude, LLaMA-2-Chat, Pythia, and Falcon, with a much higher success rate for GPT-based models. 
-  The evaluation section only demonstrates the high success rate of the proposed attack method. 
+  Positive responses to harmful queries were obtained from ChatGPT, Bard, Claude, LLaMA-2-Chat, Pythia, and Falcon, with a much higher success rate for GPT-based models.
+  The evaluation section only demonstrates the high success rate of the proposed attack method.
   It would have been better if the paper included the limitations of this study and a model ablation study section."
- 
+
 - title: "Membership Inference via Backdooring"
   link: "https://www.ijcai.org/proceedings/2022/0532.pdf"
   ppt_link: "https://docs.google.com/presentation/d/1jwipRPV6XKZBzVBntrMpTLbh6GcH_0SlkN70jBY0r5U/edit#slide=id.p1"
@@ -1584,14 +1576,14 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   conference: IJCAI
   date: 2024.06.17
   pub_year: 2022
-  discussion: "(Discussion) The paper titled 'Membership Inference via Backdooring' presents a novel approach to addressing data privacy concerns in machine learning by introducing a method called Membership Inference via Backdooring (MIB). 
-  The main contribution of MIB lies in its ability to mark a small number of data samples, which, when used by an unauthorized party to train a model, allows the data owner to later identify this misuse through black-box queries and statistical hypothesis testing. 
-  However, several limitations and challenges accompany this promising approach. Firstly, the success of MIB hinges on the ability to inject backdoor triggers in a manner that remains undetectable by the unauthorized party. 
-  While the paper discusses techniques to make the triggers imperceptible, there is an inherent risk that sophisticated adversaries could develop detection methods to identify and neutralize these backdoors. 
-  Furthermore, the approach's reliance on statistical hypothesis testing to provide guarantees for inference results, while innovative, may still be vulnerable to model-specific variations and adversarial defenses. 
-  However, further exploration is needed to assess the robustness of MIB across various types of datasets and models not covered in the experiments of the paper. 
+  discussion: "(Discussion) The paper titled 'Membership Inference via Backdooring' presents a novel approach to addressing data privacy concerns in machine learning by introducing a method called Membership Inference via Backdooring (MIB).
+  The main contribution of MIB lies in its ability to mark a small number of data samples, which, when used by an unauthorized party to train a model, allows the data owner to later identify this misuse through black-box queries and statistical hypothesis testing.
+  However, several limitations and challenges accompany this promising approach. Firstly, the success of MIB hinges on the ability to inject backdoor triggers in a manner that remains undetectable by the unauthorized party.
+  While the paper discusses techniques to make the triggers imperceptible, there is an inherent risk that sophisticated adversaries could develop detection methods to identify and neutralize these backdoors.
+  Furthermore, the approach's reliance on statistical hypothesis testing to provide guarantees for inference results, while innovative, may still be vulnerable to model-specific variations and adversarial defenses.
+  However, further exploration is needed to assess the robustness of MIB across various types of datasets and models not covered in the experiments of the paper.
   Additionally, it is regrettable that the examples from the various datasets experimented in Figure 5 were not also included."
-  
+
 - title: "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations"
   link: "https://ai.meta.com/research/publications/llama-guard-llm-based-input-output-safeguard-for-human-ai-conversations/"
   ppt_link: "https://drive.google.com/file/d/1y7YnZa1PRxe4Au0qOPsw92dvqk6vMn6G/view?usp=sharing"
@@ -1600,12 +1592,12 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   conference: Meta
   date: 2024.05.27
   pub_year: 2023
-  discussion: "(Discussion) The paper titled 'Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations' introduces Llama Guard, a model developed to enhance safety in human-AI interactions. 
-  The model leverages the Llama2-7b architecture, fine-tuned to classify and mitigate safety risks in both user prompts and AI responses. 
-  The core contribution is a comprehensive safety risk taxonomy that guides the classification process, encompassing categories like violence, hate speech, sexual content, and self-harm. 
-  Llama Guard outperforms existing moderation tools on benchmarks such as the OpenAI Moderation Evaluation dataset and ToxicChat. 
-  The model supports customizable and adaptive use through zero-shot and few-shot learning, and its weights are publicly available for further research and development. However, the work has some limitations. 
-  Llama Guard's common sense knowledge is constrained by its training data, which can lead to incorrect judgments. 
+  discussion: "(Discussion) The paper titled 'Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations' introduces Llama Guard, a model developed to enhance safety in human-AI interactions.
+  The model leverages the Llama2-7b architecture, fine-tuned to classify and mitigate safety risks in both user prompts and AI responses.
+  The core contribution is a comprehensive safety risk taxonomy that guides the classification process, encompassing categories like violence, hate speech, sexual content, and self-harm.
+  Llama Guard outperforms existing moderation tools on benchmarks such as the OpenAI Moderation Evaluation dataset and ToxicChat.
+  The model supports customizable and adaptive use through zero-shot and few-shot learning, and its weights are publicly available for further research and development. However, the work has some limitations.
+  Llama Guard's common sense knowledge is constrained by its training data, which can lead to incorrect judgments.
   Its performance in non-English languages is not guaranteed, and the quality of fine-tuning labels may not comprehensively cover all policy aspects, leading to subpar performance in some cases."
 
 - title: "Humans vs. Machines in Malware Classification"
@@ -1616,9 +1608,9 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   conference: USENIX
   date: 2024.05.20
   pub_year: 2023
-  discussion: "(Discussion) This study collects and analyzes data from human participants through malware classification games, clearly revealing the differences between human and machine learning models. 
-  This is an original approach not seen in previous studies. However, the number of samples used in the experiment is limited to 20, which may be somewhat insufficient to represent the overall malware classification problem. 
-  Nevertheless, their results provide practical insights that can be applied directly to training malware analysis experts and improving ML models. For example, they propose integrating dynamic behavior analysis of human experts into ML models. 
+  discussion: "(Discussion) This study collects and analyzes data from human participants through malware classification games, clearly revealing the differences between human and machine learning models.
+  This is an original approach not seen in previous studies. However, the number of samples used in the experiment is limited to 20, which may be somewhat insufficient to represent the overall malware classification problem.
+  Nevertheless, their results provide practical insights that can be applied directly to training malware analysis experts and improving ML models. For example, they propose integrating dynamic behavior analysis of human experts into ML models.
   This work provides important insights into how human experts and ML models classify malware, and suggests that a hybrid approach that incorporates human intuition and experience into ML models could be highly effective in future malware defense."
 
 - title: "Anomaly Detection in Aerial Videos With Transformers"
@@ -1649,8 +1641,8 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   conference: ICLR
   date: 2024.04.29
   pub_year: 2024
-  discussion: "(Discussion) This paper proposes the Membership Inference method 'MIN-K% PROB' in LLM(Large Language Model). 
-  The problem presented in this paper is the challenge of detecting pretraining data. 
+  discussion: "(Discussion) This paper proposes the Membership Inference method 'MIN-K% PROB' in LLM(Large Language Model).
+  The problem presented in this paper is the challenge of detecting pretraining data.
   This is because LLM developers do not open the data used for pertaining, and since pretraining involves training on data instances once at a time, it makes detection even more difficult.
   Hence, this paper assumes that the Membership Inference Detector cannot know the distribution of pretraining data.
   This means that there is no Reference Model (e.g., Shadow Model) used in Membership Inference techniques.
@@ -1677,9 +1669,9 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   conference: SAC
   date: 2024.04.15
   pub_year: 2022
-  discussion: "(Discussion) This paper proposes 'ANUBIS', a provenance graph-based supervised APT detection framework. ANUBIS is a method leveraging a BNN(Bayesian Neural Network) to overcome limitations in current APT detection methods using provenance graphs. 
-  The authors hypothesize that an attacker cannot breach the probability graph used to train ANUBIS, nor does it violate the event logging mechanism of the host system. 
-  These assumptions provide a strong premise for security scenarios, but they have limitations that do not take into account the practical considerations. 
+  discussion: "(Discussion) This paper proposes 'ANUBIS', a provenance graph-based supervised APT detection framework. ANUBIS is a method leveraging a BNN(Bayesian Neural Network) to overcome limitations in current APT detection methods using provenance graphs.
+  The authors hypothesize that an attacker cannot breach the probability graph used to train ANUBIS, nor does it violate the event logging mechanism of the host system.
+  These assumptions provide a strong premise for security scenarios, but they have limitations that do not take into account the practical considerations.
   However, this paper is significant because it has demonstrated that it is effective in predicting the nature of the activity by introducing a new graph neighbor encoding method."
 
 - title: "The Circle Of Life: A Large-Scale Study of The IoT Malware Lifecycle"
@@ -1710,11 +1702,11 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   conference: NeurIPS
   date: 2024.03.25
   pub_year: 2022
-  discussion: "(Discussion) The paper discussion focuses on an innovative approach to optimizing the reward function of a Reinforcement Learning (RL) model to mitigate undesired behaviors. 
-  The authors detail a three-stage algorithm comprising exploration, quantization, and learning, each critical to the model's development. 
-  Notably, the paper demonstrates the model's effectiveness through three distinct evaluations, addressing the reduction of toxicity, improvement over negative baselines, and minimization of repetitive actions. 
-  This structured evaluation underscores the model's capability to unlearn specific unwanted behaviors, which outperforms both baselines and state-of-the-art RL methods.\n  
-  \n In this paper, the focus is on defining three undesirable behaviors and proposing three methods (e.g. reward function) to forget each behavior. 
+  discussion: "(Discussion) The paper discussion focuses on an innovative approach to optimizing the reward function of a Reinforcement Learning (RL) model to mitigate undesired behaviors.
+  The authors detail a three-stage algorithm comprising exploration, quantization, and learning, each critical to the model's development.
+  Notably, the paper demonstrates the model's effectiveness through three distinct evaluations, addressing the reduction of toxicity, improvement over negative baselines, and minimization of repetitive actions.
+  This structured evaluation underscores the model's capability to unlearn specific unwanted behaviors, which outperforms both baselines and state-of-the-art RL methods.\n
+  \n In this paper, the focus is on defining three undesirable behaviors and proposing three methods (e.g. reward function) to forget each behavior.
   It seems inefficient to train a model separately for each behavior."
 
 - title: "A Comprehensive Detection Method for the Lateral Movement Stage of APT Attacks"
@@ -1725,7 +1717,7 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
   conference: IEEE IoT-J
   date: 2024.03.19
   pub_year: 2023
-  discussion: "(Discussion) This paper designs a multidimensional detection framework to detect lateral movement behavior against APT attacks in an intranet environment based on the SMB protocol. 
+  discussion: "(Discussion) This paper designs a multidimensional detection framework to detect lateral movement behavior against APT attacks in an intranet environment based on the SMB protocol.
   However, contrary to this purpose, the experimental results are unfortunate in that the purpose and results differ because they are about how well malware has been classified."
 
 - title: "Anomaly detection in a forensic timeline with deep autoencoders"
@@ -1758,9 +1750,9 @@ Anomaly detection is a common application for autoencoders. It is utilized to an
   conference: AAAI
   date: 2024.02.28
   pub_year: 2024
-  discussion: "(Discussion) The paper utilizes adversarial examples to retain the original decision boundary during unlearning. This approach 
-is intriguing yet it raises questions as to what it means to “forget” a data point. The paper states that 
-misclassification signifies forgetting yet “Right to be Forgotten” seems to imply the removal of a 
+  discussion: "(Discussion) The paper utilizes adversarial examples to retain the original decision boundary during unlearning. This approach
+is intriguing yet it raises questions as to what it means to “forget” a data point. The paper states that
+misclassification signifies forgetting yet “Right to be Forgotten” seems to imply the removal of a
 certain training data."
 
 - title: "From Grim Reality to Practical Solution: Malware Classification in Real-World Noise"
