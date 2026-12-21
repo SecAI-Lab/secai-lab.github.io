@@ -1,201 +1,201 @@
 - title: "The 42nd Annual Computer Security Applications Conference (ACSAC'26)"
   images:
-    - filename: ACSAC_26/261210.jpg
+    - filename: 2026/ACSAC/261210.jpg
       date: "2026-12-10"
-    - filename: ACSAC_26/261211.jpg
+    - filename: 2026/ACSAC/261211.jpg
       date: "2026-12-11"
 
 - title: "AI Cyber Defense Contest (ACDC) 2026"
   news: "https://zdnet.co.kr/view/?no=20261202135047"
   images:
-    - filename: ACDC_2026/1일차_단체.jpg
+    - filename: 2026/ACDC/1일차_단체.jpg
       date: "2026-12-01"
-    - filename: ACDC_2026/대회중.jpg
+    - filename: 2026/ACDC/대회중.jpg
       date: "2026-12-01"
-    - filename: ACDC_2026/상_정수리.jpg
+    - filename: 2026/ACDC/상_정수리.jpg
       date: "2026-12-02"
-    - filename: ACDC_2026/수상.jpg
+    - filename: 2026/ACDC/수상.jpg
       date: "2026-12-02"
-    - filename: ACDC_2026/최종스코어.png
+    - filename: 2026/ACDC/최종스코어.png
       date: "2026-12-02"
 
 - title: "한국정보보호학회 동계학술대회 (CISC-W'26)"
   images:
-    - filename: CISC_26/CISC_학회.jpg
+    - filename: 2026/CISC/CISC_학회.jpg
       date: "2026-10-28"
-    - filename: CISC_26/CISC_강병수_발표.jpg
+    - filename: 2026/CISC/CISC_강병수_발표.jpg
       date: "2026-10-28"
-    - filename: CISC_26/CISC_권유정_발표.jpg
+    - filename: 2026/CISC/CISC_권유정_발표.jpg
       date: "2026-10-28"
-    - filename: CISC_26/CISC_백가현_발표.jpg
+    - filename: 2026/CISC/CISC_백가현_발표.jpg
       date: "2026-10-28"
-    - filename: CISC_26/CISC_오동도_단체사진.jpg
+    - filename: 2026/CISC/CISC_오동도_단체사진.jpg
       date: "2026-10-28"
 
 - title: "The 27th World Conference on Information Security Applications (WISA'26)"
   images:
-    - filename: wisa26.jpg
+    - filename: 2026/wisa26.jpg
       date: "2026-08-26"
 
 - title: "2026 AI보안 워크샵"
   images:
-    - filename: 260714.jpg
+    - filename: 2026/260714.jpg
       date: "2026-07-14"
-    - filename: 260715_1.jpg
+    - filename: 2026/260715_1.jpg
       date: "2026-07-15"
-    - filename: 260715_2.jpg
+    - filename: 2026/260715_2.jpg
       date: "2026-07-15"
-    - filename: 260715_3.jpg
+    - filename: 2026/260715_3.jpg
       date: "2026-07-15"
 
 - title: "The ACM International Conference on the Foundations of Software Engineering (FSE'26)"
   images:
-    - filename: FSE_26/260707_1.png
+    - filename: 2026/FSE/260707_1.png
       date: "2026-07-07"
-    - filename: FSE_26/260707_2.jpg
+    - filename: 2026/FSE/260707_2.jpg
       date: "2026-07-07"
 
 - title: "한국 컴퓨터 종합 학술대회 (KCC 2026)"
   images:
-    - filename: KCC_26/260625_1.jpg
+    - filename: 2026/KCC/260625_1.jpg
       date: "2026-06-25"
-    - filename: KCC_26/260624_1.jpg
+    - filename: 2026/KCC/260624_1.jpg
       date: "2026-06-24"
-    - filename: KCC_26/260624_2.jpg
+    - filename: 2026/KCC/260624_2.jpg
       date: "2026-06-24"
-    - filename: KCC_26/260625_2.jpg
+    - filename: 2026/KCC/260625_2.jpg
       date: "2026-06-25"
-    - filename: KCC_26/260625_3.jpg
+    - filename: 2026/KCC/260625_3.jpg
       date: "2026-06-25"
-    - filename: KCC_26/260626_1.jpg
+    - filename: 2026/KCC/260626_1.jpg
       date: "2026-06-26"
-    - filename: KCC_26/260626_2.jpg
+    - filename: 2026/KCC/260626_2.jpg
       date: "2026-06-26"
 
 - title: "AI시스템연구회 및 데이터 보안 & 프라이버시 연구회 공동 워크샵"
   images:
-    - filename: 260618.jpg
+    - filename: 2026/260618.jpg
       date: "2026-06-18"
 
 - title: "The Software Engineering in Practice track of ICSE (ICSE-SEIP'26)"
   images:
-    - filename: ICSE_SEIP_26/20260415_090342.jpg
+    - filename: 2026/ICSE_SEIP/20260415_090342.jpg
       date: "2026-04-16"
-    - filename: ICSE_SEIP_26/20260415_120017.jpg
+    - filename: 2026/ICSE_SEIP/20260415_120017.jpg
       date: "2026-04-16"
 
 - title: "The Network and Distributed System Security Symposium (NDSS'26)"
   images:
-    - filename: NDSS_26/20260226_090132.jpg
+    - filename: 2026/NDSS/20260226_090132.jpg
       date: "2026-02-26"
-    - filename: NDSS_26/20260226_090140.jpg
+    - filename: 2026/NDSS/20260226_090140.jpg
       date: "2026-02-26"
-    - filename: NDSS_26/20260226_101651.jpg
+    - filename: 2026/NDSS/20260226_101651.jpg
       date: "2026-02-26"
-    - filename: NDSS_26/20260226_103059.jpg
+    - filename: 2026/NDSS/20260226_103059.jpg
       date: "2026-02-26"
 
 - title: "Annual Computer Security Applications Conference (ACSAC'25)"
   images:
-    - filename: ACSAC_25/IMG_0803.jpg
+    - filename: 2025/ACSAC/IMG_0803.jpg
       date: "2025-12-12"
-    - filename: ACSAC_25/IMG_0804.jpg
+    - filename: 2025/ACSAC/IMG_0804.jpg
       date: "2025-12-12"
-    - filename: ACSAC_25/IMG_0805.jpg
+    - filename: 2025/ACSAC/IMG_0805.jpg
       date: "2025-12-12"
 
 - title: "한국정보보호학회 동계학술대회 (CISC-W'25)"
   images:
-    - filename: 2025_11_27_3.jpg
+    - filename: 2025/2025_11_27_3.jpg
       date: "2025-11-27"
 
 - title: "The Information Security Conference (ISC' 25)"
   images:
-    - filename: ISC_25/251020.jpg
+    - filename: 2025/ISC/251020.jpg
       date: "2025-10-20"
-    - filename: ISC_25/251020-1.jpg
+    - filename: 2025/ISC/251020-1.jpg
       date: "2025-10-20"
 
 - title: "The ACM Conference on Computer and Communications Security (CCS'25)"
   images:
-    - filename: CCS_25/251015.jpg
+    - filename: 2025/CCS/251015.jpg
       date: "2025-10-15"
-    - filename: CCS_25/251015-1.png
+    - filename: 2025/CCS/251015-1.png
       date: "2025-10-15"
-    - filename: CCS_25/251015-2.jpg
+    - filename: 2025/CCS/251015-2.jpg
       date: "2025-10-15"
-    - filename: CCS_25/251015-3.jpg
+    - filename: 2025/CCS/251015-3.jpg
       date: "2025-10-15"
-    - filename: CCS_25/251016.jpg
+    - filename: 2025/CCS/251016.jpg
       date: "2025-10-16"
-    - filename: CCS_25/251016-1.jpg
+    - filename: 2025/CCS/251016-1.jpg
       date: "2025-10-16"
 
 - title: "The Workshop on Software Understanding and Reverse Engineering (SURE'25)"
   images:
-    - filename: SURE_25/251013-1.jpg
+    - filename: 2025/SURE/251013-1.jpg
       date: "2025-10-13"
-    - filename: SURE_25/251013-2.jpg
+    - filename: 2025/SURE/251013-2.jpg
       date: "2025-10-13"
-    - filename: SURE_25/251013.jpg
+    - filename: 2025/SURE/251013.jpg
       date: "2025-10-13"
 
 - title: "AI시스템 연구회 워크샵"
   images:
-    - filename: 250717.jpg
+    - filename: 2025/250717.jpg
       date: "2025-07-17"
 
 - title: "2025 AI보안 워크샵"
   images:
-    - filename: 250716.jpg
+    - filename: 2025/250716.jpg
       date: "2025-07-16"
 
 - title: "한국정보보호학회 하계학술대회 (CISC-S'25)"
   images:
-    - filename: 250624.jpg
+    - filename: 2025/250624.jpg
       date: "2025-06-24"
 
 - title: "에이전틱 AI 단기 강좌"
   images:
-    - filename: 250418.JPG
+    - filename: 2025/250418.JPG
       date: "2025-04-18"
 
 - title: "International Symposium on Foundations & Practice of Security (FPS'24)"
   images:
-    - filename: 20241211.jpg
+    - filename: 2024/20241211.jpg
       date: "2024-12-11"
 
 - title: "한국정보보호학회 동계학술대회 (CISC-W'24)"
   images:
-    - filename: 241128.jpg
+    - filename: 2024/241128.jpg
       date: "2024-11-28"
 
 - title: "ACM ASIACCS 2024"
   images:
-    - filename: 240704.jpg
+    - filename: 2024/240704.jpg
       date: "2024-07-04"
 
 - title: "한국정보보호학회 하계학술대회 (CISC-S'24)"
   images:
-    - filename: 240620.png
+    - filename: 2024/240620.png
       date: "2024-06-20"
 
 - title: "The ACM Conference on Computer and Communications Security (CCS'23)"
   images:
-    - filename: 231126.jpg
+    - filename: 2023/231126.jpg
       date: "2023-11-26"
 
 - title: "융합보안대학원 해커톤 대회 (2023)"
   images:
-    - filename: 230823.jpg
+    - filename: 2023/230823.jpg
       date: "2023-08-23"
 
 - title: "한국 컴퓨터 종합 학술대회 (KCC 2023)"
   images:
-    - filename: 230617.jpg
+    - filename: 2023/230617.jpg
       date: "2023-06-17"
 
 - title: "한국정보보호학회 동계학술대회 (CISC-W'22)"
   images:
-    - filename: 221126.jpg
+    - filename: 2022/221126.jpg
       date: "2022-11-26"

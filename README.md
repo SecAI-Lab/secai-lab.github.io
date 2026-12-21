@@ -47,7 +47,7 @@ two `---` lines for Jekyll to compile it.
 | What | Where |
 | --- | --- |
 | Member photos | `assets/images/members/` (alumni in `alumni/`) |
-| Gallery photos | `assets/images/gallery/` |
+| Gallery photos | `assets/images/gallery/<year>/` (an album with several photos gets its own folder, e.g. `2026/ACDC/`) |
 | Home page slideshow | `assets/images/home/` (every image in this folder is shown) |
 | Publication thumbnails | `assets/images/pubs/` |
 | Research page figures | `assets/images/research/` |
@@ -70,8 +70,8 @@ different files, so the name written in `_data/*.yml` must match exactly.
 - **News:** add an entry at the top of `news.yml`. Use `id: 0` for the first slide on
   the home page (and change the previous `0` to `1`).
 - **Reading seminar talk:** put the slides in `assets/seminar/`, then add an entry to `seminar.yml`.
-- **Gallery album:** put the photos in a folder under `assets/images/gallery/`, then add
-  an entry at the top of `gallery.yml`.
+- **Gallery album:** put the photos in `assets/images/gallery/<year>/` (a folder such as
+  `2026/ACDC/` for several photos), then add an entry at the top of `gallery.yml`.
 - **Menu item:** add a `title` and `url` to `_data/navigation.yml`.
 - **New page:** add `pages/<name>.md` with `layout: page`, a `title` and a `permalink`;
   for its own styles add `css/pages/<name>.scss` and `page_css: [<name>]`.
@@ -111,7 +111,7 @@ where they are now.
 **`seminar.yml`**: one entry per reading seminar talk. Slides go in `assets/seminar/`.
 Leave `discussion` empty until the notes are written; the arrow is dimmed until then.
 
-**`gallery.yml`**: one entry per album; `filename` is relative to `assets/images/gallery/`.
+**`gallery.yml`**: one entry per album; `filename` is relative to `assets/images/gallery/`, e.g. `2026/ACDC/수상.jpg`.
 
 ## Page-specific styles and scripts
 
