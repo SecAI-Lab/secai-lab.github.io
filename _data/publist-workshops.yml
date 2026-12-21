@@ -1,51 +1,28 @@
-  
 - title: "On the Learnability, Robustness, and Adaptability of Deep Learning Models for Obfuscation-applied Code"
-  image: 
-  description: "Code obfuscation is a common technique to impede software analysis on purpose by concealing a program’s structure, logic, or behavior for both benign and malicious purposes. Its widespread adoption poses a significant challenge to security analysts. While deep learning has shown promise across various binary analysis tasks, the learnability and the applicability from obfuscation-applied code have received less attention to date. Prior work often overlooks code obfuscation or defers it to future research, as the complexity of obfuscation may differ significantly depending on the design and implementation differences across obfuscation tools. In this paper, we investigate how well obfuscation-applied code can be learned on a state-of-the-art model for the binary code similarity detection task. Training the model with obfuscated codes from two source-based and IR-based obfuscation tools (e.g., Tigress, Obfuscator-LLVM), we evaluate: i) learnability on obfuscated code, ii) generalizability for both obfuscated and non-obfuscated code, iii) robustness to known obfuscation techniques, and iv) adaptability to unknown obfuscation techniques. Our findings show that learning a task directly from obfuscated code is feasible, outperforming models trained on large volumes of non-obfuscated code even with a comparatively small dataset. However, achieving generalizability across obfuscated and non-obfuscated code remains challenging. Furthermore, we find that the model’s robustness and adaptability to previously (un)known obfuscations is closely tied to the inherent complexity of an obfuscation technique."
   authors: Jiyong Uhm, Yujeong Kwon, and Hyungjoon Koo
-  link: 
-    url: https://dl.acm.org/doi/10.1145/3733822.3764676
-    display: Workshop on Software Understanding and Reverse Engineering (SURE'25)
-  github: https://github.com/SecAI-Lab/bcsd_obf_sure2025
-  highlight: 0
-  news2:
+  venue: Workshop on Software Understanding and Reverse Engineering (SURE'25)
+  paper: https://dl.acm.org/doi/10.1145/3733822.3764676
+  code: https://github.com/SecAI-Lab/bcsd_obf_sure2025
+  abstract: "Code obfuscation is a common technique to impede software analysis on purpose by concealing a program’s structure, logic, or behavior for both benign and malicious purposes. Its widespread adoption poses a significant challenge to security analysts. While deep learning has shown promise across various binary analysis tasks, the learnability and the applicability from obfuscation-applied code have received less attention to date. Prior work often overlooks code obfuscation or defers it to future research, as the complexity of obfuscation may differ significantly depending on the design and implementation differences across obfuscation tools. In this paper, we investigate how well obfuscation-applied code can be learned on a state-of-the-art model for the binary code similarity detection task. Training the model with obfuscated codes from two source-based and IR-based obfuscation tools (e.g., Tigress, Obfuscator-LLVM), we evaluate: i) learnability on obfuscated code, ii) generalizability for both obfuscated and non-obfuscated code, iii) robustness to known obfuscation techniques, and iv) adaptability to unknown obfuscation techniques. Our findings show that learning a task directly from obfuscated code is feasible, outperforming models trained on large volumes of non-obfuscated code even with a comparatively small dataset. However, achieving generalizability across obfuscated and non-obfuscated code remains challenging. Furthermore, we find that the model’s robustness and adaptability to previously (un)known obfuscations is closely tied to the inherent complexity of an obfuscation technique."
 
 - title: "Evaluating Password Composition Policy and Password Meters of Popular Websites"
-  image:
-  description:
   authors: Kyungchan Lim, Joshua Hankyul Kang, Matthew Dixson, Hyungjoon Koo, and Doowon Kim
-  link:
-    url: https://secweb.work/2023.html
-    display: Workshop on Designing Security for the Web (SecWeb ’23)
-  highlight: 0
-  news2:
+  venue: Workshop on Designing Security for the Web (SecWeb ’23)
+  paper: https://secweb.work/2023.html
 
 - title: "Inference of Compiler Provenance from Malware"
-  image:
-  description:
   authors: Hohyun Jang and Hyungjoon Koo
-  link:
-    url: https://www.wisa.or.kr
-    display: Poster in the 22nd World Conference on Information Security Applications (WISA ’21)
-  highlight: 0
-  news2:
+  venue: Poster in the 22nd World Conference on Information Security Applications (WISA ’21)
+  paper: https://www.wisa.or.kr
 
 - title: "Configuration-Driven Software Debloating"
-  image:
-  description: With legitimate code becoming an attack surface due to the proliferation of code reuse attacks, software debloating is an effective mitigation that reduces the amount of instruction sequences that may be useful for an attacker, in addition to eliminating potentially exploitable bugs in the removed code. Existing debloating approaches either statically remove code that is guaranteed to not run (e.g., non-imported functions from shared libraries), or rely on profiling with realistic workloads to pinpoint and keep only the subset of code that was executed. In this work, we explore an alternative configuration-driven software debloating approach that removes feature-specific code that is exclusively needed only when certain configuration directives are specified—which are often disabled by default. Using a semi-automated approach, our technique identifies libraries solely needed for the implementation of a particular functionality and maps them to certain configuration directives. Based on this mapping, feature-specific libraries are not loaded at all if their corresponding directives are disabled. The results of our experimental evaluation with Nginx, VSFTPD, and OpenSSH show that using the default configuration in each case, configuration-driven debloating can remove 77% of the code for Nginx, 53% for VSFTPD, and 20% for OpenSSH, which represent a significant attack surface reduction.
   authors: Hyungjoon Koo, Seyedhamed Ghavamnia, and Michalis Polychronakis
-  link:
-    url: https://dl.acm.org/doi/10.1145/3301417.3312501
-    display: In the 12th European Workshop on Systems Security, 2019 (EuroSec’19)
-  highlight: 0
-  news2:
+  venue: In the 12th European Workshop on Systems Security, 2019 (EuroSec’19)
+  paper: https://dl.acm.org/doi/10.1145/3301417.3312501
+  abstract: "With legitimate code becoming an attack surface due to the proliferation of code reuse attacks, software debloating is an effective mitigation that reduces the amount of instruction sequences that may be useful for an attacker, in addition to eliminating potentially exploitable bugs in the removed code. Existing debloating approaches either statically remove code that is guaranteed to not run (e.g., non-imported functions from shared libraries), or rely on profiling with realistic workloads to pinpoint and keep only the subset of code that was executed. In this work, we explore an alternative configuration-driven software debloating approach that removes feature-specific code that is exclusively needed only when certain configuration directives are specified—which are often disabled by default. Using a semi-automated approach, our technique identifies libraries solely needed for the implementation of a particular functionality and maps them to certain configuration directives. Based on this mapping, feature-specific libraries are not loaded at all if their corresponding directives are disabled. The results of our experimental evaluation with Nginx, VSFTPD, and OpenSSH show that using the default configuration in each case, configuration-driven debloating can remove 77% of the code for Nginx, 53% for VSFTPD, and 20% for OpenSSH, which represent a significant attack surface reduction."
 
 - title: "The Politics of Routing: Investigating the Relationship between AS Connectivity and Internet Freedom"
-  image:
   authors: Rachee Singh, Hyungjoon Koo, Najmehalsadat Miramirkhani, Fahimeh Mirhaj, Leman Akoglu, and Phillipa Gill
-  description: The Internet’s importance in promoting free and open communication has led to widespread crackdowns on its use in countries around the world. In this study, we investigate the relationship between national policies around freedom of speech and Internet topology in various countries. We combine techniques from network measurement and machine learning to identify features of Internet structure at the national level that are the best indicators of a country’s level of freedom. We find that IP density and path lengths to other countries are the best indicators of a country’s freedom. We also find that our methods predict the freedom category (Free/Partly Free/Not Free) of a country with 95% accuracy.
-  link:
-    url: https://www.usenix.org/conference/foci16/workshop-program/presentation/singh#:~:text=connect%20with%20us-,The%20Politics%20of%20Routing%3A%20Investigating%20the%20Relationship,AS%20Connectivity%20and%20Internet%20Freedom&text=We%20combine%20techniques%20from%20network,a%20country's%20level%20of%20freedom
-    display: In the 6th USENIX Workshop on Free and Open Communications on the Internet, 2016 (FOCI ’16)
-  highlight: 0
-  news2:
+  venue: In the 6th USENIX Workshop on Free and Open Communications on the Internet, 2016 (FOCI ’16)
+  paper: https://www.usenix.org/conference/foci16/workshop-program/presentation/singh#:~:text=connect%20with%20us-,The%20Politics%20of%20Routing%3A%20Investigating%20the%20Relationship,AS%20Connectivity%20and%20Internet%20Freedom&text=We%20combine%20techniques%20from%20network,a%20country's%20level%20of%20freedom
+  abstract: "The Internet’s importance in promoting free and open communication has led to widespread crackdowns on its use in countries around the world. In this study, we investigate the relationship between national policies around freedom of speech and Internet topology in various countries. We combine techniques from network measurement and machine learning to identify features of Internet structure at the national level that are the best indicators of a country’s level of freedom. We find that IP density and path lengths to other countries are the best indicators of a country’s freedom. We also find that our methods predict the freedom category (Free/Partly Free/Not Free) of a country with 95% accuracy."

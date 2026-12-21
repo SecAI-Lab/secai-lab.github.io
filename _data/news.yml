@@ -1,3 +1,10 @@
+# Newest first. `id` decides what the home page carousel shows:
+#   0 = first slide (only one entry), 1 = also in the carousel, 2 = not shown (kept as a record).
+#
+#- date: Jan 05, 2027
+#  headline: "Our paper, Paper Title, has been accepted to ACSAC '27!"
+#  id: 1
+
 - date: Dec 02, 2026
   headline: "Our lab won the Special Award (NAVER Cloud CEO Award) at the AI Cyber Defense Contest (ACDC) 2026!"
   id: 0

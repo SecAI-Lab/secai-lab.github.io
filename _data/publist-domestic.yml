@@ -1,346 +1,178 @@
 - title: "Recoverability Analysis of Personally Identifiable Information in Unlearned Language Models"
-  image:
-  description:
   authors: Yujeong Kwon, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’26)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’26)
+  paper: https://www.cisc.or.kr
 
 - title: "Post-hoc Ranking of Poisoned Training Samples in LoRA-Fine-Tuned Models"
-  image:
-  description:
   authors: Byungsoo Kang, Minseok Kim, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’26)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’26)
+  paper: https://www.cisc.or.kr
 
 - title: "A Comparative Analysis of Watermarking Techniques for Large Language Model-Generated Text"
-  image:
-  description:
   authors: Gahyun Baek, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’26)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’26)
+  paper: https://www.cisc.or.kr
 
 - title: "A Study of Information Leakage Across Topologies and Languages in LLM-based Multi-Agent Systems"
-  image: 
-  description: ""
   authors: Gahyun Baek, Minseok Kim and Hyungjoon Koo
-  link:
-    url: https://www.kiise.or.kr/conference/kcc/2026/
-    display: Korea Computer Congress 한국컴퓨터종합학술대회 (2026)
-  highlight: 0
-  news2:
+  venue: Korea Computer Congress 한국컴퓨터종합학술대회 (2026)
+  paper: https://www.kiise.or.kr/conference/kcc/2026/
 
 - title: "Analysis on Rust Compiler Logic Bug in Safe Rust"
-  image: 
-  description: ""
   authors: Jiyong Uhm, Hyoungjun Jeon and Hyungjoon Koo
-  link:
-    url: https://www.kiise.or.kr/conference/kcc/2026/
-    display: Korea Computer Congress 한국컴퓨터종합학술대회 (2026)
-  highlight: 0
-  news2:
+  venue: Korea Computer Congress 한국컴퓨터종합학술대회 (2026)
+  paper: https://www.kiise.or.kr/conference/kcc/2026/
 
 - title: "Trends in Model Context Protocol (MCP) Tool Poisoning Attacks and Defenses"
-  image: 
-  description: ""
   authors: Woomin Kim, Yujeong Kwon and Hyungjoon Koo
-  link:
-    url: https://www.kiise.or.kr/conference/kcc/2026/
-    display: Korea Computer Congress 한국컴퓨터종합학술대회 (2026)
-  highlight: 0
-  news2:
+  venue: Korea Computer Congress 한국컴퓨터종합학술대회 (2026)
+  paper: https://www.kiise.or.kr/conference/kcc/2026/
 
 - title: "Security of Autonomous AI Agents: Trust Boundary-Based Attack Surface Analysis and Trends"
-  image: 
-  description: "Security threats to autonomous AI agents are evolving beyond output-level issues, such as traditional language model jailbreaks or harmful content generation, into behavioral threats that lead to system privilege abuse and host environment tampering. This study reconfigures recent agent security research and technical documentation from a trust boundary perspective, systematizing agent security threats into six distinct attack surfaces: 1) input and execution context, 2) retrieval and knowledge base, 3) external tools and function calling, 4) protocols and agent interworking, 5) privileges and runtime execution, and 6) state and long-term memory. Our analysis reveals that attacks such as indirect prompt injection, RAG-based knowledge poisoning, tool-calling misuse, confused deputy delegation, runtime execution vulnerabilities, and memory poisoning do not occur in isolation. Instead, they sequentially chain across trust boundaries, escalating into system-level compromises. Furthermore, this study demonstrates that the paradigm of agent security is shifting from mere prompt robustness to systemic controls based on least privilege and capability mediation. Finally, moving beyond single-turn text manipulation, we analyze complex threats targeting multi-turn execution flows and persistent states, and propose key future challenges: clarifying authorization delegation models, analyzing module composition-based complex attacks, dynamically evaluating multi-step execution flows, and ensuring memory integrity."
   authors: Minseok Kim and Hyungjoon Koo
-  link:
-    url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12759474
-    display: Review of KIISC (2026)
-  highlight: 0
-  news2:
+  venue: Review of KIISC (2026)
+  paper: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12759474
+  abstract: "Security threats to autonomous AI agents are evolving beyond output-level issues, such as traditional language model jailbreaks or harmful content generation, into behavioral threats that lead to system privilege abuse and host environment tampering. This study reconfigures recent agent security research and technical documentation from a trust boundary perspective, systematizing agent security threats into six distinct attack surfaces: 1) input and execution context, 2) retrieval and knowledge base, 3) external tools and function calling, 4) protocols and agent interworking, 5) privileges and runtime execution, and 6) state and long-term memory. Our analysis reveals that attacks such as indirect prompt injection, RAG-based knowledge poisoning, tool-calling misuse, confused deputy delegation, runtime execution vulnerabilities, and memory poisoning do not occur in isolation. Instead, they sequentially chain across trust boundaries, escalating into system-level compromises. Furthermore, this study demonstrates that the paradigm of agent security is shifting from mere prompt robustness to systemic controls based on least privilege and capability mediation. Finally, moving beyond single-turn text manipulation, we analyze complex threats targeting multi-turn execution flows and persistent states, and propose key future challenges: clarifying authorization delegation models, analyzing module composition-based complex attacks, dynamically evaluating multi-step execution flows, and ensuring memory integrity."
 
 - title: "Online Messenger Forensics Across Platforms: A Systematic Comparative Study"
-  image: 
-  description: "Instant messengers have become essential communication tools, widely used across varying platforms. The digital traces from user activities provide critical evidence for forensic investigations. However, differences in operating systems, storage architectures, and encryption techniques lead to variations in how data is preserved and what information can be collected from each messenger, which requires forensic investigation strategies tailored to each service. This study systematically compares 15 major messengers by examining storage locations, security mechanisms, artifact types, forensic tools, and data collection procedures. It analyzes the location and characteristics of artifacts based on platform environments, evaluating how combinations of tools and collection methods affect the scope of data recovery. By categorizing service-specific approaches and identifying technical constraints, we establish a forensic workflow adaptable to different platform environments. These findings necessitate standardized forensic procedures and the development of automated tools. Ultimately, we aim to design versatile analysis strategies applicable across a wide range of platforms and operational conditions."
   authors: Suyeon Lee, Yuldoshkhujaev Shakhzod, and Hyungjoon Koo
-  link:
-    url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12538191
-    display: Journal of The Korea Institute of information Security & Cryptology (2025)
-  highlight: 0
-  news2:
+  venue: Journal of The Korea Institute of information Security & Cryptology (2025)
+  paper: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12538191
+  abstract: "Instant messengers have become essential communication tools, widely used across varying platforms. The digital traces from user activities provide critical evidence for forensic investigations. However, differences in operating systems, storage architectures, and encryption techniques lead to variations in how data is preserved and what information can be collected from each messenger, which requires forensic investigation strategies tailored to each service. This study systematically compares 15 major messengers by examining storage locations, security mechanisms, artifact types, forensic tools, and data collection procedures. It analyzes the location and characteristics of artifacts based on platform environments, evaluating how combinations of tools and collection methods affect the scope of data recovery. By categorizing service-specific approaches and identifying technical constraints, we establish a forensic workflow adaptable to different platform environments. These findings necessitate standardized forensic procedures and the development of automated tools. Ultimately, we aim to design versatile analysis strategies applicable across a wide range of platforms and operational conditions."
 
 - title: "LLM-Based Drug Term Detection in Korean Messenger Conversations"
-  image: 
-  description: "We propose an LLM-based system that automatically detects (unknown) Korean slang and its variations referring to drugs in online conversations. Traditional approaches, such as simple keyword matching or Word2Vec-based word embedding for capturing semantic and contextual information in a vector space, have limitations in coping with continuously evolving slang and intentional word alterations. In this work, we generate linguistic variations using statistical weighting based on Term Frequency–Inverse Document Frequency (TF-IDF), constructing an LLM-based large-scale training dataset. Besides, we introduce a drug-referring slang detection system that employs a sliding-window-based contextual recognition architecture and a message-level attention learning model trained with a dual-loss function. Experimental results using the KLUE/RoBERTa and KLUE/BERT models demonstrate that the proposed system achieves an accuracy of 0.9816 and a recall of 0.9763."
   authors: Minseok Kim and Hyungjoon Koo
-  link:
-    url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12538215
-    display: Journal of The Korea Institute of information Security & Cryptology (2025)
-  github: https://github.com/DenisKimskku/korean_slang_detector
-  highlight: 0
-  news2:
+  venue: Journal of The Korea Institute of information Security & Cryptology (2025)
+  paper: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12538215
+  code: https://github.com/DenisKimskku/korean_slang_detector
+  abstract: "We propose an LLM-based system that automatically detects (unknown) Korean slang and its variations referring to drugs in online conversations. Traditional approaches, such as simple keyword matching or Word2Vec-based word embedding for capturing semantic and contextual information in a vector space, have limitations in coping with continuously evolving slang and intentional word alterations. In this work, we generate linguistic variations using statistical weighting based on Term Frequency–Inverse Document Frequency (TF-IDF), constructing an LLM-based large-scale training dataset. Besides, we introduce a drug-referring slang detection system that employs a sliding-window-based contextual recognition architecture and a message-level attention learning model trained with a dual-loss function. Experimental results using the KLUE/RoBERTa and KLUE/BERT models demonstrate that the proposed system achieves an accuracy of 0.9816 and a recall of 0.9763."
 
 - title: "A Risk Assessment Framework for Personally Identifiable Information Leakage in Generative AI Models through its Quantification"
-  image: 
-  description: "The advancement of Large Language Models has accelerated the proliferation of data-driven AI services, but also heightened the risk of privacy breaches from PII exposure. While institutions such as NIST, DHS, and HIPAA provide PII risk assessment standards, their inconsistencies hinder consistent evaluation. This study proposes an integrated framework to quantitatively assess PII risk levels by consolidating existing criteria into a three-tier classification and designing a scoring model based on PII attributes. The framework’s effectiveness is validated using real-world datasets, offering a systematic methodology for PII risk assessment in AI environments."
   authors: Intae Jeon and Hyungjoon Koo
-  link: 
-    url: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003233049
-    display: Journal of The Korea Institute of information Security & Cryptology (2025)
-  highlight: 0
-  news2:
-  
+  venue: Journal of The Korea Institute of information Security & Cryptology (2025)
+  paper: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003233049
+  abstract: "The advancement of Large Language Models has accelerated the proliferation of data-driven AI services, but also heightened the risk of privacy breaches from PII exposure. While institutions such as NIST, DHS, and HIPAA provide PII risk assessment standards, their inconsistencies hinder consistent evaluation. This study proposes an integrated framework to quantitatively assess PII risk levels by consolidating existing criteria into a three-tier classification and designing a scoring model based on PII attributes. The framework’s effectiveness is validated using real-world datasets, offering a systematic methodology for PII risk assessment in AI environments."
+
 - title: "Evolving Attack Tactics against Messaging Applications"
-  image:
-  description:
   authors: Shakhzod Yuldoshkhujaev, Suyeon Lee, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’25)
-  highlight: 0
-  news2:
-  
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’25)
+  paper: https://www.cisc.or.kr
+
 - title: "Analysis of Watermarking for AI-generated Text"
-  image:
-  description:
   authors: Giuk Kwon, Minseok Kim, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’25)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’25)
+  paper: https://www.cisc.or.kr
 
 - title: "Trends in Securing Unsafe Regions for Rust"
-  image:
-  description:
   authors: Hyungjun Jeon, Jiyong Uhm, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’25)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’25)
+  paper: https://www.cisc.or.kr
 
 - title: "Security Analysis of Agentic Communication Protocols: Model Context Protocol (MCP) and Agent-to-Agent (A2A)"
-  image:
-  description:
   authors: Yiyue Zhang, Minseok Kim, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’25)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’25)
+  paper: https://www.cisc.or.kr
 
 - title: "Investigating the Acquisition and Analysis of Digital Artifacts for Messaging Applications"
-  image:
-  description:
   authors: Suyeon Lee, Yuldoshkhujaev Shakhzod, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’25)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’25)
+  paper: https://www.cisc.or.kr
 
 - title: "Trends in LLM-assisted Attacks"
-  image:
-  description:
   authors: Mijin Jeon, Yujeong Kwon, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’25)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’25)
+  paper: https://www.cisc.or.kr
 
 - title: "Advanced Persistent Threats: Addressed and Open Research Questions"
-  image:
-  description:
   authors: Shakhzod Yuldoshkhujaev and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’24)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’24)
+  paper: https://www.cisc.or.kr
 
 - title: "Trends in Attacks and Defenses against Retrieval-Augmented Generation (RAG) Systems"
-  image:
-  description:
   authors: Minseok Kim and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’24)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’24)
+  paper: https://www.cisc.or.kr
 
 - title: "Trends in Deep-learning-based Models for Anomaly Detection in Log Records"
-  image:
-  description:
   authors: Suyeon Lee and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’24)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’24)
+  paper: https://www.cisc.or.kr
 
 - title: "RoBERTa-based Obfuscated Binary Code Similarity Detection"
-  image:
-  description:
   authors: Yujeong Kwon, Jiyong Uhm, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’24)
-  link2:
-    url: https://cisc.or.kr/bestPaper
-    display: Best Paper Award
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’24)
+  award: Best Paper Award
+  award_url: https://cisc.or.kr/bestPaper
+  paper: https://www.cisc.or.kr
 
 - title: "Dynamic Analysis of Obfuscated Code with a 64-bit SGN Packer"
-  image:
-  description:
   authors: Jiyong Uhm, Hyongjun Jeon, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’24)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’24)
+  paper: https://www.cisc.or.kr
 
 - title: "ChatPub: Retrieval Augmented Generation-based Service to Aid in Finding Relevant Policies for Korean Youth"
-  image:
-  description:
   authors: Gangsan Kim, Jinho Park, Seongbin Yang, Changmin Jeon, and Hyungjoon Koo
-  link:
-    url: http://www.kips.or.kr/ask2024
-    display: Annual Spring Conference of KIPS (ASK’24)
-  highlight: 0
-  news2:
+  venue: Annual Spring Conference of KIPS (ASK’24)
+  paper: http://www.kips.or.kr/ask2024
 
 - title: "Baseball Simulation Game Service Based on Baseball Metrics"
-  image:
-  description:
   authors: Chaewon Ko, Changwoo Shim, Hyunchang Shin, and Hyungjoon Koo
-  link:
-    url: http://www.kips.or.kr/ask2024
-    display: Annual Spring Conference of KIPS (ASK’24)
-  highlight: 0
-  news2:
+  venue: Annual Spring Conference of KIPS (ASK’24)
+  paper: http://www.kips.or.kr/ask2024
 
 - title: "Trends in Machine Unlearning via Continual Learning to Mitigate Privacy Risks"
-  image:
-  description:
   authors: Yujeong Kwon and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’23)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’23)
+  paper: https://www.cisc.or.kr
 
 - title: "Trends in Membership Inference Attacks and Defenses"
-  image:
-  description:
   authors: Nozima Murodova and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’23)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’23)
+  paper: https://www.cisc.or.kr
 
 - title: "Trends in Explainable Artificial Intelligence for Security"
-  image:
-  description:
   authors: Jiyong Uhm, Hyungjoon Jeon, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’23)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’23)
+  paper: https://www.cisc.or.kr
 
 - title: "An Unreal Engine Plugin for Text-based Runtime Animation Generation with a Motion Diffusion Model"
-  image:
-  description:
   authors: Suho Park, Jaehoon Lee, YongHyeon Jo, Haechan Je, Daniel Cha, and Hyungjoon Koo
-  link:
-    url: https://www.manuscriptlink.com/society/kips/conference/ack2023
-    display: Annual Fall Conference of KIPS (ASK ’23)
-  highlight: 0
-  news2:
+  venue: Annual Fall Conference of KIPS (ASK ’23)
+  paper: https://www.manuscriptlink.com/society/kips/conference/ack2023
 
 - title: "Kingomanager: A Personalized Information-providing Application with a Recommendation System for University Students"
-  image:
-  description:
   authors: Shingyu Kang, JunWoo Kim, ChoongHyeon Park, and Hyungjoon Koo
-  link:
-    url: http://www.kips.or.kr/ask2023
-    display: Annual Spring Conference of KIPS (ASK’23)
-  highlight: 0
-  news2:
+  venue: Annual Spring Conference of KIPS (ASK’23)
+  paper: http://www.kips.or.kr/ask2023
 
 - title: "Vulnerability Analysis of CoAP Using a Coverage-based CoAP Fuzzer"
-  image:
-  description:
   authors: Sechang Lim and Hyungjoon Koo
-  link:
-    url: http://www.kips.or.kr/ask2023
-    display: Annual Spring Conference of KIPS (ASK’23)
-  highlight: 0
-  news2:
+  venue: Annual Spring Conference of KIPS (ASK’23)
+  paper: http://www.kips.or.kr/ask2023
 
 - title: "A Recommendation System by Extracting Scholarship Information with a BERT’s Q&A Model"
-  image:
-  description:
   authors: Byeongjun Kang, Kyujin Kim, Jinah Park, Ijun Jang, Jaehyun Joo, and Hyungjoon Koo
-  link:
-    url: http://www.kips.or.kr/ask2023
-    display: Annual Spring Conference of KIPS (ASK’23)
-  highlight: 0
-  news2:
+  venue: Annual Spring Conference of KIPS (ASK’23)
+  paper: http://www.kips.or.kr/ask2023
 
-  - title: "A Study of Executable Binaries with Emerging Compilation Tools"
-  image:
-  description:
+- title: "A Study of Executable Binaries with Emerging Compilation Tools"
   authors: Hohyeon Jang and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’22)
-  link2:
-    url: https://www.manuscriptlink.com/society/kiisc/conference/ciscw2022/bestPaper
-    display: Best Paper Award
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’22)
+  award: Best Paper Award
+  award_url: https://www.manuscriptlink.com/society/kiisc/conference/ciscw2022/bestPaper
+  paper: https://www.cisc.or.kr
 
 - title: "A Study of Rarely Appeared Instructions in an Executable Binary"
-  image:
-  description:
   authors: Nozima Murodova and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’22)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’22)
+  paper: https://www.cisc.or.kr
 
 - title: "Server-client Based Reversing Tools with a Prediction Model for Function Names"
-  image:
-  description:
   authors: Seok Kim, Hyungjoon Jeon, Hyunjin Kim, and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’22)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Winter 한국정보보호학회 동계학술대회 (CISC-W ’22)
+  paper: https://www.cisc.or.kr
 
 - title: "Phishing URL Detection with Text-CNN"
-  image:
-  description:
   authors: Sechang Lim and Hyungjoon Koo
-  link:
-    url: https://www.cisc.or.kr
-    display: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’22)
-  highlight: 0
-  news2:
+  venue: Conference on Information Security and Cryptography-Summer 한국정보보호학회 하계학술대회 (CISC-S ’22)
+  paper: https://www.cisc.or.kr

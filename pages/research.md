@@ -10,9 +10,9 @@ page_css: [research]
 
 #### Research Aims
 
-<div class="container research-item">
+<div class="container research-item small-figure">
   <div>
-    <img src="{{ '/assets/images/research/' | relative_url }}r1.png" style="max-width:200px;width:auto; height:auto;">
+    <img src="{{ '/assets/images/research/' | relative_url }}r1.png" alt="Offensive and defensive security">
   </div>
   <div>
 In essence, our lab advances practical security by protecting software and data in 
@@ -28,7 +28,7 @@ necessitating additional (and adaptive) layers of defense.
 
 <div class="container research-item">
   <div>
-    <img src="{{ '/assets/images/research/' | relative_url }}r2.png" style="max-width:500px;width:auto; height:auto;">
+    <img src="{{ '/assets/images/research/' | relative_url }}r2.png" alt="AI-driven binary analysis pipeline">
   </div>
   <div>
 To achieve our objectives, we investigate the essential processes involved in 
@@ -48,7 +48,7 @@ scalable and resilient analysis of both benign and malicious software.
 
 <div class="container research-item">
   <div>
-    <img src="{{ '/assets/images/research/' | relative_url }}r3.png" style="max-width:500px;width:auto; height:auto;">
+    <img src="{{ '/assets/images/research/' | relative_url }}r3.png" alt="Securing the AI lifecycle">
   </div>
   <div>
 Another direction lies in securing AI models as the above illustration. We tackle the security challenges 

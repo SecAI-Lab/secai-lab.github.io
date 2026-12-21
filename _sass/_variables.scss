@@ -1,0 +1,22 @@
+// Shared design values. Imported by css/main.scss and css/pages/*.scss.
+
+// Two typefaces, used the same way on every page:
+// - Roboto Slab (loaded in _includes/head.html) for headings, titles and the
+//   publication buttons.
+// - Bootstrap's system font stack for everything else; <body> already uses it.
+$font-heading: "Roboto Slab", "Helvetica Neue", Helvetica, Arial, sans-serif;
+$font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans",
+  "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+// Colors
+$brand-teal: #045560;
+$navy: #2c3e50;
+$slate: #34495e;
+$blue: #2980b9;
+$text-dark: #333;
+$medium-gray: #999;
+$light-gray: #ddd;
+
+// Breakpoints
+$tablet: 768px;
+$nav-full: 1080px; // narrower screens get the hamburger menu (the full menu does not fit)

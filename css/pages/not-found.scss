@@ -1,0 +1,34 @@
+---
+---
+// 404 page (404.html)
+@import "variables";
+
+.not-found {
+  padding: 1rem 0 3rem;
+  text-align: center;
+
+  p {
+    margin-bottom: 0.75rem;
+  }
+}
+
+.not-found-code {
+  font-family: $font-heading;
+  font-size: 4rem;
+  line-height: 1;
+  color: $light-gray;
+}
+
+.not-found-home {
+  font-weight: 600;
+}
+
+.not-found-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+  margin-top: 1.5rem;
+  padding: 0;
+  list-style: none;
+}

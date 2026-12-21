@@ -1,7 +1,5 @@
-# External plugins
 plugins:
   - jekyll-sitemap
-  - jekyll-paginate-v2
 
 # Files in the repository that are not part of the website.
 exclude:
@@ -16,6 +14,8 @@ exclude:
 # Site settings
 title: SecAI Lab @ Sungkyunkwan University
 subtitle: ""
+# Shown in search results and in link previews (KakaoTalk, Slack, ...)
+description: "SecAI Lab at Sungkyunkwan University researches practical software security, AI-assisted security, and securing AI models."
 email: kevin.koo@g.skku.edu
 baseurl: "" # the subpath of your site, e.g. /blog/
 url: "https://secai.skku.edu" # the base hostname & protocol for your site

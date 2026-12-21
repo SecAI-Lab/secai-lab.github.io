@@ -8,13 +8,13 @@ page_css: [teaching]
 ---
 
 #### Fall 2026
-- [SWE3022] <a href="/pages/classes/swe3022-fall26.html">Computer Networks (Undergraudate)</a>
+- [SWE3022] [Computer Networks (Undergraduate)](/pages/classes/swe3022-fall26.html)
 - [ESW5042] Software Security Paper Writing and Presentation (소프트웨어 보안연구 논문작성; Graduate)
 
 #### Spring 2026
 
-- [DASF004] <a href="/pages/classes/dasf004-spring26-c.html">Basis and Practice in Programming (프로그래밍기초와실습; C Programming)</a>
-- [SWE3025] <a href="/pages/classes/swe3025-spring26-v2.html">Introduction to Computer Security (Undergraduate)</a>
+- [DASF004] [Basis and Practice in Programming (프로그래밍기초와실습; C Programming)](/pages/classes/dasf004-spring26-c.html)
+- [SWE3025] [Introduction to Computer Security (Undergraduate)](/pages/classes/swe3025-spring26-v2.html)
 
 #### Fall 2025
 
@@ -24,9 +24,9 @@ page_css: [teaching]
 
 - [ESW4020] Computer Security (Graduate)
 - [SWE3025] Introduction to Computer Security (Undergraduate)
-- [DFS5005] Information Security (Gradudate)
+- [DFS5005] Information Security (Graduate)
 
-##### Fall 2024
+#### Fall 2024
 
 - [SWE3058] Technical Writing and Presentation for Software Developers (소프트웨어 개발자를 위한 기술 작문 및 프리젠테이션)
 - <details markdown="0">
@@ -49,12 +49,12 @@ page_css: [teaching]
   </ul>
   </details>
 
-##### Spring 2024
+#### Spring 2024
 
 - [ESW5042] Software Security Paper Writing and Presentation (소프트웨어 보안연구 논문작성)
 - [SFC5005] Smart Factory Application Programming (스마트팩토리 응용 프로그래밍)
 
-##### Fall 2023
+#### Fall 2023
 
 - [SWE3058] Technical Writing and Presentation for Software Developers (소프트웨어 개발자를 위한 기술 작문 및 프리젠테이션)
 - <details markdown="0">
@@ -72,13 +72,13 @@ page_css: [teaching]
     <li>(Team H) Stock Price Prediction System </li>
     <li>(Team I) Emotional Diary </li>
     <li>(Team J) Web Platform Providing Information and Simulation Game of Baseball Metrics </li>
-    <li>(Team K) SwithS (Study with SKKU): Study Integration Patform for SKKU Students </li>
+    <li>(Team K) SwithS (Study with SKKU): Study Integration Platform for SKKU Students </li>
     <li>(Team L) Algoverse: A Learning Platform for Visualizing Algorithms </li>
     <li>(Team M) YogaForm: Yoga Pose Correction AI Web Service Using Pose Estimation Model </li>
   </ul>
   </details>
 
-##### Spring 2023
+#### Spring 2023
 
 - [SWE3025] Computer Security (정보보호개론)
 - <details markdown="0">
@@ -97,7 +97,7 @@ page_css: [teaching]
   </ul>
   </details>
 
-##### Fall 2022
+#### Fall 2022
 
 - [ESW4011] Software Security with AI (AI를 활용한 소프트웨어 보안)
 - <details markdown="0">
@@ -117,7 +117,7 @@ page_css: [teaching]
   </ul>
   </details>
 
-##### Spring 2022
+#### Spring 2022
 
 - [DASF004] Basis and Practice in Programming (프로그래밍기초와실습; C Programming)
 - <details markdown="0">
@@ -135,7 +135,7 @@ page_css: [teaching]
   </ul>
   </details>
 
-##### Fall 2021
+#### Fall 2021
 
 - [GEDT018] Computer Programming for Engineers (공학컴퓨터프로그래밍; C++ Programming)
 - <details markdown="0">
@@ -156,6 +156,6 @@ page_css: [teaching]
   </ul>
   </details>
 
-##### Spring 2021
+#### Spring 2021
 
 - [ES4010] Advanced Topics in System Security (시스템보안특론)

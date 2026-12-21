@@ -1,3 +1,14 @@
+{% comment %}
+  Menu items from _data/navigation.yml. The item for the page you are on
+  gets class "current" (bold, teal; styled in _sass/_layout.scss).
+{% endcomment -%}
 {% for item in site.data.navigation %}
-<li class="nav-link"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+  {% if item.url == '/' %}
+    {% assign current = false %}{% if page.url == '/' or page.url == '/index.html' %}{% assign current = true %}{% endif %}
+  {% else %}
+    {% assign prefix = item.url | append: '/' %}
+    {% assign url_head = page.url | slice: 0, prefix.size %}
+    {% assign current = false %}{% if page.url == item.url or url_head == prefix %}{% assign current = true %}{% endif %}
+  {% endif %}
+<li class="nav-link"><a href="{{ item.url | relative_url }}"{% if current %} class="current" aria-current="page"{% endif %}>{{ item.title }}</a></li>
 {% endfor %}

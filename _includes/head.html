@@ -1,51 +1,64 @@
+{% comment %}
+  <head> of every page: title, icons, fonts, styles, Google Analytics.
+  Page-specific styles come from the page's `page_css` front matter (css/pages/<name>.scss).
+{% endcomment -%}
 <head>
-	<meta charset="utf-8" />
-	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-	<title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
-	<meta
-		name="description"
-		content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}"
-	/>
-	{% if site.name %}
-	<meta name="author" content="{{ site.name }}" />
-	<meta name="copyright" content="&copy; {{ site.name }} {{ site.time | date: '%Y' }}" />
-	{% endif %}
-	<link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}" />
+  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta
+    name="description"
+    content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}"
+  />
+  {% if site.name %}
+  <meta name="author" content="{{ site.name }}" />
+  <meta name="copyright" content="&copy; {{ site.name }} {{ site.time | date: '%Y' }}" />
+  {% endif %}
+  <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}" />
 
-	<!-- Icons -->
-	<link rel="icon" type="image/x-icon" href="{{ '/assets/icons/favicon.ico' | relative_url }}" />
-	<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/icons/favicon-32x32.png' | relative_url }}" />
-	<link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/icons/favicon-16x16.png' | relative_url }}" />
-	<link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/icons/apple-touch-icon.png' | relative_url }}" />
-	<link rel="manifest" href="{{ '/assets/icons/site.webmanifest' | relative_url }}" />
-	<meta name="theme-color" content="#ffffff" />
+  <!-- Link previews (KakaoTalk, Slack, Facebook, X, ...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="{{ site.title }}" />
+  <meta property="og:title" content="{% if page.title %}{{ page.title }} | SecAI Lab{% else %}{{ site.title }}{% endif %}" />
+  <meta property="og:description" content="{{ site.description }}" />
+  <meta property="og:url" content="{{ page.url | replace:'index.html','' | absolute_url }}" />
+  <meta property="og:image" content="{{ site.cover | absolute_url }}" />
+  <meta name="twitter:card" content="summary_large_image" />
 
-	<!-- Styles. Order matters: site styles, then Bootstrap, then page-specific styles. -->
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" />
-	<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}" />
-	<link
-		rel="stylesheet"
-		href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css"
-		integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
-		crossorigin="anonymous"
-	/>
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
-	{% if page.lightbox %}
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" />
-	{% endif %}
-	{% for css_file in page.page_css %}
-	<link rel="stylesheet" href="{{ '/assets/css/pages/' | append: css_file | append: '.css' | relative_url }}" />
-	{% endfor %}
+  <!-- Icons -->
+  <link rel="icon" type="image/x-icon" href="{{ '/assets/icons/favicon.ico' | relative_url }}" />
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/icons/favicon-32x32.png' | relative_url }}" />
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/icons/favicon-16x16.png' | relative_url }}" />
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/icons/apple-touch-icon.png' | relative_url }}" />
+  <link rel="manifest" href="{{ '/assets/icons/site.webmanifest' | relative_url }}" />
+  <meta name="theme-color" content="#ffffff" />
 
-	<!-- Google tag (gtag.js) -->
-	<script async src="https://www.googletagmanager.com/gtag/js?id=G-JBYDZ519QT"></script>
-	<script>
-		window.dataLayer = window.dataLayer || [];
-		function gtag(){dataLayer.push(arguments);}
-		gtag('js', new Date());
+  <!-- Styles. Order matters: site styles, then Bootstrap, then page-specific styles. -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:300,400,700&display=swap" />
+  <link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}" />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N"
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  {% if page.lightbox %}
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" />
+  {% endif %}
+  {% for css_file in page.page_css %}
+  <link rel="stylesheet" href="{{ '/css/pages/' | append: css_file | append: '.css' | relative_url }}" />
+  {% endfor %}
 
-		gtag('config', 'G-JBYDZ519QT');
-	</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JBYDZ519QT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-JBYDZ519QT');
+  </script>
 </head>

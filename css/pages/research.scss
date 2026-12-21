@@ -1,0 +1,27 @@
+---
+---
+// Research page
+@import "variables";
+
+// The funding chart (Mermaid) uses the page's body font.
+.mermaid {
+  --mermaid-font-family: #{$font-body};
+}
+
+// Image and text side by side. Keeps Bootstrap's .container sizing.
+.research-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 40px auto;
+
+  img {
+    width: auto;
+    height: auto;
+    max-width: 500px;
+  }
+
+  &.small-figure img {
+    max-width: 200px;
+  }
+}

@@ -18,7 +18,7 @@ page_js: [seminar]
 
 <div class="year-tabs">
   {% for year in years %}
-    <button class="year-tab{% if forloop.first %} active{% endif %}" data-year="{{ year }}" onclick="selectYear('{{ year }}')">{{ year }}</button>
+    <button class="year-tab{% if forloop.first %} active{% endif %}" data-year="{{ year }}">{{ year }}</button>
   {% endfor %}
 </div>
 

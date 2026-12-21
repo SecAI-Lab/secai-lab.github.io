@@ -1,0 +1,40 @@
+---
+---
+// Teaching page
+
+// Collapsible capstone project lists
+
+details summary {
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  // Triangle that turns when the list opens
+  &::before {
+    content: "▶";
+    position: absolute;
+    left: -20px;
+    top: 4px;
+    transition: transform 0.3s ease;
+    font-size: 12px;
+  }
+}
+
+details[open] summary::before {
+  transform: rotate(90deg);
+}
+
+details ul {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 20px;
+}
+
+// No bullet for the list item that holds the collapsible list
+li:has(details) {
+  list-style: none;
+}

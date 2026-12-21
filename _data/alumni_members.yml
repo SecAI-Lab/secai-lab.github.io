@@ -1,34 +1,41 @@
-- name: Shakhzod Yuldoshkhujaev (Samsung Electronics DX)
+- name: Shakhzod Yuldoshkhujaev
+  affiliation: Samsung Electronics DX
   photo: alumni/Shakhzod.jpg
   course: Master (Combined BS and MS program)
   left: Fall 2026
 
-- name: Suyeon Lee (Hyundai Autoever)
+- name: Suyeon Lee
+  affiliation: Hyundai Autoever
   photo: alumni/suyeon2.jpg
   course: Master
   left: Spring 2026
 
-#- name: Giuk Kwon, Fall 2025 (Withdrawal)
+#- name: Giuk Kwon, Fall 2025
+#  affiliation: Withdrawal
 #  photo: alumni/giuk3.jpg
 #  course: Combined Master and Ph.D
 #  left: Fall 2025
 
-- name: Intae Jeon (Samsung Research)
+- name: Intae Jeon
+  affiliation: Samsung Research
   photo: alumni/intae2.jpg
   course: Master
   left: Fall 2025
 
-- name: Nozima Murodova (Future Open Technology Group)
+- name: Nozima Murodova
+  affiliation: Future Open Technology Group
   photo: alumni/nozima.jpg
   course: Master
   left: Fall 2024
 
-# - name: Seoyeon Cho (Visiting; M.S. at University of Michigan, Ann Arbor)
+# - name: Seoyeon Cho
+#   affiliation: Visiting; M.S. at University of Michigan, Ann Arbor
 #   photo: alumni/seoyeon.png
 #   course: Bachelor
 #   left: Spring 2024
 
-# - name: Junhyeong Jo (Visiting; SKKU)
+# - name: Junhyeong Jo
+#   affiliation: Visiting; SKKU
 #   photo: alumni/junhyoung.jpg
 #   course: Bachelor
 #   left: Spring 2024
@@ -37,22 +44,26 @@
   photo: alumni/hohyeon.jpg
   course: Master
   left: Fall 2022
-#- name: Wonyoung Cho (Discont'd; SKKU)
+#- name: Wonyoung Cho
+#  affiliation: Discont'd; SKKU
 #  photo: profile.jpg
 #  course: Master
 #  left: Fall 2021
 
-# - name: Seok Kim (Visiting; SKKU)
+# - name: Seok Kim
+#   affiliation: Visiting; SKKU
 #   photo: profile.jpg
 #   course: Bachelor
 #   left: Fall 2022
 
-#- name: Sechang Lim (Discont'd; SKKU)
+#- name: Sechang Lim
+#  affiliation: Discont'd; SKKU
 #  photo: profile.jpg
 #  course: Bachelor
 #  left: Spring 2022
 
-# - name: Suhwan Shin from SSlab@SKKU (Visiting; SKKU)
+# - name: Suhwan Shin from SSlab@SKKU
+#   affiliation: Visiting; SKKU
 #   photo: profile.jpg
 #   course: Bachelor
 #   left: Fall 2021

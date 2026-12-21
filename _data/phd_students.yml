@@ -1,12 +1,12 @@
-#- name:
-#  photo: rock.jpg
-#  info:
-#  email:
-#  number_educ:
-#  education1:
-#  education2:
-#  education3:
-#  education4:
+# Template (same fields in every *_students.yml). Photos go in assets/images/members/.
+#- name: Gildong Hong (홍길동)
+#  photo: gildong.jpg
+#  info: Ph.D. student
+#  email: gildong AT g.skku.edu
+#  research: Binary analysis
+#  github: https://github.com/...      # optional
+#  blog: https://...                   # optional
+#  joined: Spring 2027
 
 - name: Yujeong Kwon (권유정)
   photo: yujeong2.jpg

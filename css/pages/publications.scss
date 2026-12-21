@@ -1,0 +1,470 @@
+---
+---
+// Publications page
+@import "variables";
+
+$border-gray: #bdc3c7; // filter button outline
+$line: #e6eaee;        // section underline, card border
+$divider: #f0f2f4;     // between list entries
+$venue: #6b7785;
+$button-bg: #f8f9fa;
+$button-border: #d6dce1;
+$abstract-lines: 5;
+$abstract-line-height: 1.6;
+
+// Keyboard focus ring for everything clickable on this page
+%focus-ring {
+  &:focus {
+    outline: none;
+  }
+
+  &:focus-visible {
+    box-shadow: 0 0 0 3px rgba($navy, 0.25);
+  }
+}
+
+/*
+ * Search box and category filter
+ */
+.search-filter-section {
+  background: $button-bg;
+  border: 1px solid #f0f2f4;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.search-container {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto 1.5rem auto;
+
+  .bi-search {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8a96a3;
+    pointer-events: none;
+  }
+
+  .search-input {
+    width: 100%;
+    margin: 0;
+    padding: 0.7rem 1rem 0.7rem 2.6rem;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: none;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+    &:hover {
+      border-color: #aab4be;
+    }
+
+    &:focus {
+      border-color: $navy;
+      box-shadow: 0 0 0 3px rgba($navy, 0.15);
+      outline: none;
+    }
+  }
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  @extend %focus-ring;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid $border-gray;
+  background: white;
+  color: $navy;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    background: #eef2f6;
+    border-color: $navy;
+    color: $navy;
+  }
+
+  &.active,
+  &.active:hover {
+    background: $navy;
+    border-color: $navy;
+    color: white;
+  }
+}
+
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: $navy;
+  margin: 3rem 0 0.5rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid $line;
+}
+
+/*
+ * Shared pieces
+ */
+
+// Paper / arXiv / Code / Slides / Web buttons
+%pub-button {
+  @extend %focus-ring;
+  display: inline-flex;
+  align-items: center;
+  background: $button-bg;
+  color: $slate;
+  text-decoration: none;
+  border: 1px solid $button-border;
+  border-radius: 3px;
+  font-family: $font-heading;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+
+  &:visited {
+    color: $slate;
+  }
+
+  &:hover {
+    background: $navy;
+    color: #fff;
+    border-color: $navy;
+    text-decoration: none;
+    box-shadow: 0 2px 6px rgba(44, 62, 80, 0.18);
+  }
+}
+
+// Venue text is not a link, so it is not link-blue.
+%venue {
+  color: $venue;
+  font-weight: 500;
+}
+
+.award-badge {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 3px;
+  background: $navy;
+  color: white;
+  font-family: $font-heading;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  vertical-align: 0.1em;
+}
+
+/*
+ * Featured publications
+ */
+.highlighted-section {
+  margin: 3rem 0;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+// Each card spans three rows of the grid (figure + title, abstract, buttons)
+// and shares them with the card beside it, so the abstracts, "Read more" and
+// buttons of side-by-side cards line up.
+.featured-publication {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+  row-gap: 0;
+  overflow: hidden;
+  background: white;
+  border: 1px solid $line;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03);
+}
+
+// Figure and title. The figure area is as tall as the picture; when the
+// card beside this one is taller, the figure area grows and the picture stays
+// in its middle.
+.publication-top {
+  display: flex;
+  flex-direction: column;
+}
+
+.publication-figure {
+  display: flex;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 24px 0;
+
+  // Fills the width, at most 140px tall, never cropped
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 140px;
+    margin: 0;
+    object-fit: contain;
+  }
+}
+
+.publication-header {
+  padding: 1rem 1.5rem 0;
+}
+
+.publication-abstract {
+  display: flex;
+  flex-direction: column;
+  padding: 0 1.5rem;
+}
+
+.publication-title {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: $navy;
+  margin: 0 0 0.6rem;
+  line-height: 1.4;
+}
+
+.publication-authors {
+  color: $slate;
+  margin-bottom: 0.3rem;
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.publication-venue {
+  @extend %venue;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+
+  .award-badge {
+    display: block;
+    width: fit-content;
+    margin: 0.5rem 0 0;
+  }
+}
+
+// Abstract: first lines with a fade, "Read more" to expand.
+.abstract {
+  position: relative;
+  overflow: hidden;
+  max-height: #{$abstract-lines * $abstract-line-height}em;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  transition: max-height 0.35s ease;
+
+  p {
+    margin: 0;
+    color: #555;
+    line-height: $abstract-line-height;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2.4em;
+    background: linear-gradient(rgba(255, 255, 255, 0), #fff);
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+  }
+
+  &.expanded::after,
+  &.fits::after {
+    opacity: 0;
+  }
+}
+
+.abstract-toggle {
+  @extend %focus-ring;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  align-self: flex-start;
+  margin-top: 0.4rem;
+  padding: 0.2rem 0;
+  border: none;
+  border-radius: 3px;
+  background: none;
+  color: $navy;
+  font-size: 0.85rem;
+  font-weight: 600;
+
+  &:hover {
+    background: none;
+    color: $brand-teal;
+    text-decoration: underline;
+  }
+
+  .bi {
+    font-size: 0.75rem;
+    transition: transform 0.25s ease;
+  }
+
+  &[aria-expanded="true"] .bi {
+    transform: rotate(180deg);
+  }
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 0.5rem;
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.publication-link {
+  @extend %pub-button;
+  padding: 0.32rem 0.8rem;
+  font-size: 0.8rem;
+}
+
+/*
+ * Publication lists
+ */
+.year-section {
+  margin: 2.5rem 0;
+}
+
+// Title, authors and venue on the left; buttons top-right.
+.publication-entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem 1.5rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid $divider;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.entry-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.entry-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: $navy;
+  line-height: 1.4;
+}
+
+.entry-authors {
+  color: $slate;
+  margin-bottom: 0.1rem;
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+.entry-venue {
+  @extend %venue;
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
+
+.entry-links {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.4rem;
+}
+
+.entry-link {
+  @extend %pub-button;
+  padding: 0.22rem 0.65rem;
+  font-size: 0.78rem;
+}
+
+.no-results {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #7f8c8d;
+
+  .bi {
+    font-size: 2rem;
+  }
+
+  h3 {
+    margin: 0.5rem 0 0.25rem;
+    font-size: 1.25rem;
+    color: $slate;
+  }
+}
+
+/*
+ * Responsive layout
+ */
+@media (max-width: 991px) {
+  .featured-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 640px;
+    margin: 2rem auto;
+  }
+}
+
+@media (max-width: $tablet) {
+  .search-filter-section {
+    padding: 1.25rem;
+  }
+
+  .filter-btn {
+    padding: 0.5rem 0.9rem;
+    font-size: 0.85rem;
+  }
+
+  .featured-grid {
+    gap: 1.5rem;
+  }
+
+  .publication-figure {
+    padding: 16px 16px 0;
+
+    img {
+      max-height: 120px;
+    }
+  }
+
+  .publication-header {
+    padding: 1rem 1.1rem 0;
+  }
+
+  .publication-abstract {
+    padding: 0 1.1rem;
+  }
+
+  .publication-links {
+    padding: 1rem 1.1rem 1.2rem;
+  }
+
+  .publication-entry {
+    flex-direction: column;
+  }
+
+  .entry-links {
+    justify-content: flex-start;
+  }
+}

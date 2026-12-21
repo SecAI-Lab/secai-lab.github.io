@@ -1,0 +1,10 @@
+- name: Hyungjoon Koo
+  photo: koo.jpg
+  info: Associate Professor
+  email: kevin.koo@g.skku.edu
+  # One bullet per line. Markdown links are allowed.
+  education:
+    - Postdoc at [SSLab](http://gts3.org/) with [Taesoo Kim](https://taesoo.kim) in Georgia Tech
+    - Ph.D. at Hexlab with [Michalis Polychronakis](https://www3.cs.stonybrook.edu/~mikepo/) in Stony Brook University
+    - M.S. at [Digital Forensic Lab](http://forensic.korea.ac.kr/) with Sangjin Lee in Korea University
+    - "[Personal Website](https://kevinkoo001.github.io/) ([CV](https://kevinkoo001.github.io/assets/pdf/cv_koo.pdf))"

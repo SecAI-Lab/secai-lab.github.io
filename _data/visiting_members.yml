@@ -1,19 +1,23 @@
-- name: Seoyeon Cho (M.S. at University of Michigan, Ann Arbor)
+- name: Seoyeon Cho
+  affiliation: M.S. at University of Michigan, Ann Arbor
   # photo: alumni/seoyeon.png
   course: Bachelor
   left: Spring 2024
-  
-- name: Junhyeong Jo (SKKU)
+
+- name: Junhyeong Jo
+  affiliation: SKKU
   # photo: alumni/junhyoung.jpg
   course: Bachelor
   left: Spring 2024
-  
-- name: Seok Kim (SKKU)
+
+- name: Seok Kim
+  affiliation: SKKU
   # photo: profile.jpg
   course: Bachelor
   left: Fall 2022
- 
-- name: Suhwan Shin from SSlab@SKKU (SKKU)
+
+- name: Suhwan Shin from SSlab@SKKU
+  affiliation: SKKU
   # photo: profile.jpg
   course: Bachelor
   left: Fall 2021

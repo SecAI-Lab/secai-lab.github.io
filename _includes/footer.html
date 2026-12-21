@@ -1,3 +1,8 @@
+{% comment %}
+  Footer of every page, then the scripts: jQuery and Bootstrap (all pages),
+  js/main.js, and per page: Lightbox (`lightbox: true`), Mermaid (`mermaid: true`)
+  and js/pages/<name>.js (`page_js`).
+{% endcomment -%}
 <footer class="site-footer">
   <div class="wrapper">
     <div class="container-fluid">
@@ -13,10 +18,10 @@
 </footer>
 
 <!-- Scripts -->
-<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-<script src="https://unpkg.com/popper.js@1.16.1/dist/umd/popper.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
-<script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs" crossorigin="anonymous"></script>
+<!-- Bootstrap bundle includes Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+<script src="{{ '/js/main.js' | relative_url }}"></script>
 
 {% if page.lightbox %}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
@@ -25,10 +30,12 @@
 {% if page.mermaid %}
 <script type="module">
   import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
-  mermaid.initialize({ startOnLoad: true });
+  // Draw charts in the page's body font
+  const fontFamily = getComputedStyle(document.body).fontFamily;
+  mermaid.initialize({ startOnLoad: true, fontFamily, themeVariables: { fontFamily } });
 </script>
 {% endif %}
 
 {% for js_file in page.page_js %}
-<script src="{{ '/assets/js/pages/' | append: js_file | append: '.js' | relative_url }}"></script>
+<script src="{{ '/js/pages/' | append: js_file | append: '.js' | relative_url }}"></script>
 {% endfor %}

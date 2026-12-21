@@ -51,9 +51,9 @@ page_js: [gallery]
 
 <!-- Pagination Controls -->
 <div class="pagination-controls">
-  <button id="firstBtn" onclick="goToFirstPage()">&lt;&lt;</button>
-  <button id="prevBtn" onclick="changePage(-1)">&lt;</button>
+  <button id="firstBtn" title="First page">&lt;&lt;</button>
+  <button id="prevBtn" title="Previous page">&lt;</button>
   <div id="pageNumbers"></div>
-  <button id="nextBtn" onclick="changePage(1)">&gt;</button>
-  <button id="lastBtn" onclick="goToLastPage()">&gt;&gt;</button>
+  <button id="nextBtn" title="Next page">&gt;</button>
+  <button id="lastBtn" title="Last page">&gt;&gt;</button>
 </div>

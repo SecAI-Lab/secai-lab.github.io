@@ -1,362 +1,201 @@
-// Primary site layout for Centrarium Theme
-//
-// Site-wide styles only. Styles used by a single page live in
-// assets/css/pages/<page>.css and are loaded through the page's `page_css`
-// front matter.
+// Site-wide layout: header, page body, footer.
+// Styles used by a single page live in css/pages/<page>.scss and are loaded
+// through the page's `page_css` front matter.
 
-/*
-*	Variables
-*/
-$b3: 480px;
-$mobile: $b3;
-$b2: 768px;
-$tablet: $b2;
-$b1: 960px;
-$desktop: $b1;
-
-$brand-teal: rgb(4, 85, 96);
-
-/*
-*	Globals
-*/
-html,
-body {
-	margin: 0;
-	padding: 0;
-	width: 100%;
-}
-
-ol.default {
-	@extend %default-ol;
-}
-
-ul.default {
-	@extend %default-ul;
-}
-
-code {
-	background-color: #eee;
-	display: inline-block;
-	border-radius: 3px;
-	padding: 0 3px;
-}
-
-blockquote {
-	color: $medium-gray;
-	font-style: italic;
-	border-left: 2px solid $light-gray;
-	margin-left: 0;
-	padding-left: 3em;
-}
-
-table,
-th,
-td {
-	border: 1px solid black;
-	text-align: center;
-}
-
-.post-data {
-	font-size: smaller;
+@mixin clearfix {
+  &::after {
+    clear: both;
+    content: "";
+    display: table;
+  }
 }
 
 /*
-*	Header
-*/
+ * Header
+ */
 .navigation {
-	box-shadow: 0 2px 3px 0 $brand-teal;
-	padding: 0 1em;
-	margin: 0;
-	// Remove this to make header scrollable again
-	position: fixed;
-	top: 0;
-	left: 0;
-	right: 0;
-	background: white;
-	z-index: 1;
-	color: white;
+  box-shadow: 0 2px 3px 0 $brand-teal;
+  padding: 0 1em;
+  margin: 0;
+  // Fixed header; .page-content leaves room for it with margin-top.
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  z-index: 1;
+  color: white;
 
-	/*
-	*	Navigation Menu - http://refills.bourbon.io/unstyled/ (see "Navigation")
-	*/
-	// Mobile view
-	.navigation-menu-button {
-		display: block;
-		float: right;
-		margin: 0;
-		font-size: 1.5em;
-		padding-top: 0.5em;
+  .navigation-wrapper {
+    @include clearfix;
+    max-width: 70em;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+  }
 
-		@include media($tablet) {
-			display: none;
-		}
-	}
+  .logo {
+    float: left;
+    height: 4em;
 
-	// Nav menu
-	.navigation-wrapper {
-		@include outer-container(70em);
-		@include clearfix;
-		position: relative;
-	}
+    img {
+      max-height: 3.3em;
+      margin-top: 0.3em;
+      padding-right: 1em;
+    }
 
-	.logo {
-		float: left;
-		height: 4em;
+    span {
+      font-size: 1.25em;
+    }
+  }
 
-		@include media($tablet) {
-			padding-left: $em-base;
-		}
+  // Hamburger button, mobile only
+  .navigation-menu-button {
+    display: block;
+    float: right;
+    margin: 0;
+    font-size: 1.5em;
+    padding-top: 0.5em;
+  }
 
-		img {
-			max-height: 3.3em;
-			margin-top: 0.3em;
-			padding-right: 1em;
-		}
+  // Three 20x3px bars drawn in the link color
+  .menu-icon {
+    display: block;
+    position: relative;
+    width: 20px;
+    height: 3px;
+    margin: 18px 0 15px;
+    border-radius: 1px;
+    background: currentColor;
 
-		span {
-			font-size: 1.25em;
-		}
-	}
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: inherit;
+      background: inherit;
+    }
 
-	nav {
-		float: none;
-		padding: 1.25em 0;
+    &::before {
+      top: -7px;
+    }
 
-		@include media($tablet) {
-			float: right;
-			line-height: 1.5em;
-		}
-	}
+    &::after {
+      top: 7px;
+    }
+  }
 
-	ul.navigation-menu {
-		clear: both;
-		display: none;
-		margin: 0 auto;
-		overflow: visible;
-		padding: 0;
-		width: 100%;
+  nav {
+    float: none;
+    padding: 1.25em 0;
+  }
 
-		@include media($tablet) {
-			display: block;
-			margin: 0;
-			padding: 0;
-		}
+  ul.navigation-menu {
+    clear: both;
+    display: none;
+    margin: 0 auto;
+    overflow: visible;
+    padding: 0;
+    width: 100%;
 
-		&.show {
-			display: block;
-		}
-	}
+    &.show {
+      display: block;
+    }
+  }
 
-	// Nav items
-	ul li.nav-link {
-		display: block;
-		text-align: right;
-		width: 100%;
-		padding: 0.25em 0;
+  li.nav-link {
+    display: block;
+    text-align: right;
+    width: 100%;
+    padding: 0.25em 0;
 
-		@include media($tablet) {
-			background: transparent;
-			display: inline;
-			text-decoration: none;
-			width: auto;
-		}
-	}
+    a {
+      display: inline-block;
+      color: #111;
+    }
 
-	li.nav-link {
-		a {
-			display: inline-block;
-			color: #111;
+    // The page you are on
+    a.current {
+      color: $brand-teal;
+      font-weight: 600;
+    }
+  }
 
-			@include media($tablet) {
-				padding-right: 1.5em;
-			}
-		}
+  @media screen and (min-width: $nav-full) {
+    .logo {
+      padding-left: 16px;
+    }
 
-		&:last-child a {
-			@include media($tablet) {
-				padding-right: 1em;
-			}
-		}
-	}
+    .navigation-menu-button {
+      display: none;
+    }
+
+    nav {
+      float: right;
+      line-height: 1.5em;
+    }
+
+    ul.navigation-menu {
+      display: block;
+      margin: 0;
+    }
+
+    li.nav-link {
+      display: inline;
+      width: auto;
+
+      a {
+        padding-right: 1.5em;
+      }
+
+      &:last-child a {
+        padding-right: 1em;
+      }
+    }
+  }
 }
 
 /*
-*	Body
-*/
+ * Page body
+ */
 .page-content {
-	// Remove this to make header scrollable again
-	margin-top: 66px;
+  margin-top: 66px;
 
-	.wrapper {
-		@include outer-container(70em);
-		padding: 1em;
-	}
+  .wrapper {
+    @include clearfix;
+    max-width: 70em;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 1em;
+  }
 
-	.post-list {
-		padding-top: 1em !important;
-		@extend %default-ul;
-	}
+  img {
+    display: block;
+    margin: auto;
+    width: 100%;
+  }
 
-	.post-meta {
-		@include outer-container(70em);
-		color: $medium-gray;
-	}
-
-	img {
-		display: block;
-		margin: auto;
-		width: 100%;
-	}
-
-	/*
-	*	Pages
-	*/
-	.page {
-		.post-header {
-			padding: 0.5em 1em 1em 1em;
-			text-align: center;
-		}
-	}
+  .page .post-header {
+    padding: 0.5em 1em 1em 1em;
+    text-align: center;
+  }
 }
 
 /*
-*	Home (index.html)
-*/
-.site-header-container {
-	width: 100%;
-	text-align: center;
-
-	&.has-cover {
-		color: $white;
-		text-shadow: 0 2px 1px rgba(0, 0, 0, 0.67) !important;
-		background-position: 50% 60%;
-		background-size: cover;
-
-		.title {
-			font-size: modular-scale(6);
-		}
-
-		.subtitle {
-			font-size: modular-scale(1);
-		}
-	}
-
-	.scrim {
-		padding: 3em 1em;
-
-		&.has-cover {
-			background-color: rgba(0, 0, 0, 0.2);
-			padding: 3.5em 1em !important;
-
-			@include media($tablet) {
-				padding: 3.5em 1em !important;
-			}
-		}
-	}
-}
-
-.page-content .site-header-container {
-	color: $white;
-	text-shadow: 0 2px 1px rgba(0, 0, 0, 0.33);
-	background-color: $highlight-color;
-
-	.site-header {
-		.title {
-			font-size: 2.7em;
-		}
-
-		.subtitle {
-			font-style: italic;
-			font-size: modular-scale(1);
-		}
-	}
-}
-
-.carousel-item .card {
-	background-color: rgba(4, 85, 96, 0.6);
-}
-
-#newsCarousel {
-	.card-body {
-		display: flex;
-		flex-direction: column;
-		justify-content: center;
-		align-items: center;
-		text-align: center;
-	}
-
-	.card-title {
-		margin: 0;
-		max-width: 80%;
-	}
-
-	.card-text {
-		margin: 0;
-	}
-}
-
-// Gallery slides horizontally. Each slide is a fixed 400px box and the image is
-// cropped (object-fit: cover) to fill it, so slides only move sideways.
-#galleryCarousel {
-	max-width: 540px;
-	margin: 1.5em auto;
-
-	.carousel-inner {
-		border-radius: 8px;
-	}
-
-	.carousel-item {
-		float: left;
-		width: 100%;
-		margin-right: -100%;
-		height: 400px;
-		overflow: hidden;
-		backface-visibility: hidden;
-		transition: transform 0.6s ease-in-out;
-	}
-
-	.carousel-item img {
-		display: block;
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-	}
-
-	.carousel-control-prev {
-		justify-content: flex-start;
-		width: auto;
-		padding-left: 10px;
-	}
-
-	.carousel-control-next {
-		justify-content: flex-end;
-		width: auto;
-		padding-right: 10px;
-	}
-
-	.carousel-control-prev-icon,
-	.carousel-control-next-icon {
-		filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.6));
-	}
-}
-
-/*
-*	Footer
-*/
+ * Footer
+ */
 .site-footer {
-	padding: 1em 1em 2em 1em;
-	background: $brand-teal;
-	border-color: $brand-teal;
-	color: white;
+  padding: 1em 1em 2em 1em;
+  background: $brand-teal;
+  color: white;
 
-	a {
-		&:active,
-		&:focus {
-			outline: none;
-		}
-	}
-
-	.wrapper {
-		@include outer-container(68em);
-	}
+  .wrapper {
+    @include clearfix;
+    max-width: 68em;
+    margin-left: auto;
+    margin-right: auto;
+  }
 }

@@ -1,9 +1,0 @@
-/* Research page */
-
-/* Image and text side by side. Keeps Bootstrap's .container sizing. */
-.research-item {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  margin: 40px auto;
-}

@@ -1,0 +1,149 @@
+---
+---
+// Reading seminar page
+@import "variables";
+
+// Year tabs
+.year-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 25px;
+}
+
+.year-tab {
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  margin-bottom: -1px;
+  padding: 0.6rem 0.9rem;
+  color: #95a5a6;
+  font-family: $font-heading;
+  font-weight: 600;
+  font-size: 1.2rem;
+  transition: all 0.2s ease;
+
+  &:hover {
+    color: #111;
+    background: #f0f0f0;
+    font-weight: 700;
+  }
+
+  &.active {
+    color: #111;
+    border-bottom-color: #111;
+  }
+}
+
+.year-section {
+  display: none;
+
+  &.active {
+    display: block;
+  }
+}
+
+// Two columns of talks per year
+.post-list {
+  padding-top: 1em;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 40px;
+  align-items: start;
+}
+
+.post-column .post-meta:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+// One talk
+.post-meta {
+  max-width: 70em;
+  margin-left: auto;
+  margin-right: auto;
+  color: $medium-gray;
+}
+
+.post-data {
+  font-size: smaller;
+
+  .code-link,
+  .slides-link {
+    transition: opacity 0.15s ease;
+
+    &:hover {
+      opacity: 0.6;
+    }
+  }
+
+  .code-link {
+    color: black;
+  }
+
+  .slides-link {
+    color: orange;
+  }
+}
+
+.toggle-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  border-radius: 4px;
+  background: none;
+  color: #000;
+  font-weight: normal;
+  vertical-align: baseline;
+  transition: background-color 0.15s ease;
+
+  &:hover:not(:disabled) {
+    background: rgba(0, 0, 0, 0.07);
+    color: #000;
+  }
+
+  // Talk without discussion notes yet: dimmed, not clickable
+  &:disabled {
+    color: #c3c9cf;
+    cursor: default;
+    opacity: 1;
+  }
+}
+
+.toggle-icon {
+  font-size: 12px;
+  transition: transform 0.3s ease;
+}
+
+.toggle-button.active .toggle-icon {
+  transform: rotate(90deg);
+}
+
+// Discussion notes, opened with the toggle button
+.dotted-box {
+  display: none;
+  margin-top: 10px;
+  padding: 15px;
+  border: 1px dashed #ccc;
+  background: #f9f9f9;
+  line-height: 18px;
+
+  &.active {
+    display: block;
+  }
+}
+
+@media (max-width: $tablet) {
+  .post-list {
+    grid-template-columns: 1fr;
+  }
+
+  .post-column:first-child .post-meta:last-child {
+    margin-bottom: 20px;
+  }
+}

@@ -1,0 +1,106 @@
+---
+---
+// Home page (index.html)
+@import "variables";
+
+// Title banner over the cover image
+.site-header-container {
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 2px 1px rgba(0, 0, 0, 0.33);
+  background-color: #70aad0;
+
+  &.has-cover {
+    text-shadow: 0 2px 1px rgba(0, 0, 0, 0.67);
+    background-position: 50% 60%;
+    background-size: cover;
+  }
+
+  .scrim {
+    padding: 3em 1em;
+
+    &.has-cover {
+      background-color: rgba(0, 0, 0, 0.2);
+      padding: 3.5em 1em;
+    }
+  }
+
+  .title {
+    font-size: 2.7em;
+  }
+
+  .subtitle {
+    font-style: italic;
+    font-size: 1.2em;
+  }
+}
+
+// News carousel
+#newsCarousel {
+  .card {
+    background-color: rgba(4, 85, 96, 0.6);
+  }
+
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .card-title {
+    margin: 0;
+    max-width: 80%;
+  }
+
+  .card-text {
+    margin: 0;
+  }
+}
+
+// Photo slideshow. Each slide is a fixed 400px box and the image is cropped
+// (object-fit: cover) to fill it, so slides only move sideways.
+#galleryCarousel {
+  max-width: 540px;
+  margin: 1.5em auto;
+
+  .carousel-inner {
+    border-radius: 8px;
+  }
+
+  .carousel-item {
+    float: left;
+    width: 100%;
+    margin-right: -100%;
+    height: 400px;
+    overflow: hidden;
+    backface-visibility: hidden;
+    transition: transform 0.6s ease-in-out;
+  }
+
+  .carousel-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .carousel-control-prev {
+    justify-content: flex-start;
+    width: auto;
+    padding-left: 10px;
+  }
+
+  .carousel-control-next {
+    justify-content: flex-end;
+    width: auto;
+    padding-right: 10px;
+  }
+
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.6));
+  }
+}

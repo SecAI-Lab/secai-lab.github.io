@@ -79,65 +79,65 @@
 
 - title: "The Software Engineering in Practice track of ICSE (ICSE-SEIP'26)"
   images:
-    - filename: /ICSE_SEIP_26/20260415_090342.jpg
+    - filename: ICSE_SEIP_26/20260415_090342.jpg
       date: "2026-04-16"
-    - filename: /ICSE_SEIP_26/20260415_120017.jpg
+    - filename: ICSE_SEIP_26/20260415_120017.jpg
       date: "2026-04-16"
 
 - title: "The Network and Distributed System Security Symposium (NDSS'26)"
   images:
-    - filename: /NDSS_26/20260226_090132.jpg
+    - filename: NDSS_26/20260226_090132.jpg
       date: "2026-02-26"
-    - filename: /NDSS_26/20260226_090140.jpg
+    - filename: NDSS_26/20260226_090140.jpg
       date: "2026-02-26"
-    - filename: /NDSS_26/20260226_101651.jpg
+    - filename: NDSS_26/20260226_101651.jpg
       date: "2026-02-26"
-    - filename: /NDSS_26/20260226_103059.jpg
+    - filename: NDSS_26/20260226_103059.jpg
       date: "2026-02-26"
 
 - title: "Annual Computer Security Applications Conference (ACSAC'25)"
   images:
-    - filename: /ACSAC_25/IMG_0803.jpg
+    - filename: ACSAC_25/IMG_0803.jpg
       date: "2025-12-12"
-    - filename: /ACSAC_25/IMG_0804.jpg
+    - filename: ACSAC_25/IMG_0804.jpg
       date: "2025-12-12"
-    - filename: /ACSAC_25/IMG_0805.jpg
+    - filename: ACSAC_25/IMG_0805.jpg
       date: "2025-12-12"
 
 - title: "한국정보보호학회 동계학술대회 (CISC-W'25)"
   images:
-    - filename: /2025_11_27_3.jpg
+    - filename: 2025_11_27_3.jpg
       date: "2025-11-27"
 
 - title: "The Information Security Conference (ISC' 25)"
   images:
-    - filename: /ISC_25/251020.jpg
+    - filename: ISC_25/251020.jpg
       date: "2025-10-20"
-    - filename: /ISC_25/251020-1.jpg
+    - filename: ISC_25/251020-1.jpg
       date: "2025-10-20"
 
 - title: "The ACM Conference on Computer and Communications Security (CCS'25)"
   images:
-    - filename: /CCS_25/251015.jpg
+    - filename: CCS_25/251015.jpg
       date: "2025-10-15"
-    - filename: /CCS_25/251015-1.png
+    - filename: CCS_25/251015-1.png
       date: "2025-10-15"
-    - filename: /CCS_25/251015-2.jpg
+    - filename: CCS_25/251015-2.jpg
       date: "2025-10-15"
-    - filename: /CCS_25/251015-3.jpg
+    - filename: CCS_25/251015-3.jpg
       date: "2025-10-15"
-    - filename: /CCS_25/251016.jpg
+    - filename: CCS_25/251016.jpg
       date: "2025-10-16"
-    - filename: /CCS_25/251016-1.jpg
+    - filename: CCS_25/251016-1.jpg
       date: "2025-10-16"
 
 - title: "The Workshop on Software Understanding and Reverse Engineering (SURE'25)"
   images:
-    - filename: /SURE_25/251013-1.jpg
+    - filename: SURE_25/251013-1.jpg
       date: "2025-10-13"
-    - filename: /SURE_25/251013-2.jpg
+    - filename: SURE_25/251013-2.jpg
       date: "2025-10-13"
-    - filename: /SURE_25/251013.jpg
+    - filename: SURE_25/251013.jpg
       date: "2025-10-13"
 
 - title: "AI시스템 연구회 워크샵"

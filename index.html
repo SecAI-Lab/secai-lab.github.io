@@ -1,5 +1,6 @@
 ---
 layout: default
+page_css: [home]
 ---
 <div class="home">
 
@@ -15,18 +16,18 @@ layout: default
       <div class="carousel-inner">
         {% for news in site.data.news %}
           {% if news.id < 2 %}
-          <div class="carousel-item {% if news.id == 0 %} active {% endif %}">
+          <div class="carousel-item {% if news.id == 0 %}active{% endif %}">
             <div class="card">
               <div class="card-body">
                 <h5 class="card-title">{{news.headline}}</h5>
                 <p class="card-text">{{news.date}}</p>
               </div>
             </div>
-          </div>      
+          </div>
           {% endif %}
         {% endfor %}
       </div>
-    
+
     <a class="carousel-control-prev" href="#newsCarousel" role="button" data-slide="prev">
       <span class="carousel-control-prev-icon" aria-hidden="true"></span>
       <span class="sr-only">Previous</span>
@@ -40,7 +41,7 @@ layout: default
     </div>
     </div>
   </div>
-</div> 
+</div>
 
 <div class="wrapper">
 
@@ -48,20 +49,20 @@ layout: default
 <br>
 <h3>Welcome to the SecAI Lab</h3>
 <br>
-SecAI is a security research group in the Department of Computer Science and Engineering 
-at the College of Computing and Informatics, Sungkyunkwan University. 
+SecAI is a security research group in the Department of Computer Science and Engineering
+at the College of Computing and Informatics, Sungkyunkwan University.
 
-As computing devices (e.g., laptops, workstations, mobile, and IoT devices) 
-and services (e.g., cloud platforms, large language models) continue to grow rapidly, 
-securiy and privacy have become essential at all times.
+As computing devices (e.g., laptops, workstations, mobile, and IoT devices)
+and services (e.g., cloud platforms, large language models) continue to grow rapidly,
+security and privacy have become essential at all times.
 
 Accordingly, our lab focuses on <a href="research/">practical software security and emerging technologies
-that require robust security foundations</a>. In particular, we conduct research on 
-AI-assisted security and securing AI models, from which our lab name originated. 
+that require robust security foundations</a>. In particular, we conduct research on
+AI-assisted security and securing AI models, from which our lab name originated.
 
-Our research interests span a broad range of topics where deep learning can be applied, 
-including, but not limited to, executable binary analysis 
-(e.g., benign software and malware), code semantics, 
+Our research interests span a broad range of topics where deep learning can be applied,
+including, but not limited to, executable binary analysis
+(e.g., benign software and malware), code semantics,
 advanced attack detection and prevention, digital forensics, etc.
 
 <div id="galleryCarousel" class="carousel slide" data-ride="carousel">
@@ -88,15 +89,15 @@ Since 2021, the lab has been steadily growing with <a href="publications/">activ
 
 If you think you are someone who a) <em>enjoys intellectual exploration</em>;
 b) <em>desires to uncover the unknown digital world</em>; or
-c) <em>works collaboratively toward making the world more secure</em>, 
-we encourage you to apply by completing 
-<a href="https://forms.gle/1oEhs1vgo734nZe19" target=blank>the application form</a>. 
+c) <em>works collaboratively toward making the world more secure</em>,
+we encourage you to apply by completing
+<a href="https://forms.gle/1oEhs1vgo734nZe19" target="_blank">the application form</a>.
 
-After a careful review, we will contact condidates directly.
+After a careful review, we will contact candidates directly.
 Please note that applications via email may not be considered.
 
-Applicants should be motivated by a genuine interest in research. 
-Applications driven primarily by a) degree completion, b) employment postponement, 
+Applicants should be motivated by a genuine interest in research.
+Applications driven primarily by a) degree completion, b) employment postponement,
 or c) financial reasons are unlikely to be a good fit for the lab.
 </div>
 

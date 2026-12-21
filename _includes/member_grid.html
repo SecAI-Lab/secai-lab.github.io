@@ -9,16 +9,8 @@
     <div class="member-info">
       <h5>
         {{ member.name }}
-        {% if member.github %}
-          <a href="{{ member.github }}" target="_blank" class="member-link">
-            {% include icons/github.html %}
-          </a>
-        {% endif %}
-        {% if member.blog %}
-          <a href="{{ member.blog }}" target="_blank" class="member-link">
-            {% include icons/blog.html %}
-          </a>
-        {% endif %}
+        {% if member.github %}<a href="{{ member.github }}" target="_blank" class="member-link icon-link" title="GitHub">{% include icons/github.html %}</a>{% endif %}
+        {% if member.blog %}<a href="{{ member.blog }}" target="_blank" class="member-link icon-link" title="Blog">{% include icons/blog.html %}</a>{% endif %}
       </h5>
       <em><strong>Status:</strong> {{ member.info }}</em>
       <em><br><strong>Email:</strong> {{ member.email }}</em>
