@@ -1,0 +1,40 @@
+/* Teaching page: collapsible capstone project lists */
+
+details summary {
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details summary::before {
+  content: "▶";
+  position: absolute;
+  left: -20px;
+  top: 4px;
+  transition: transform 0.3s ease;
+  transform-origin: center;
+  font-size: 12px;
+}
+
+details[open] summary::before {
+  transform: rotate(90deg);
+}
+
+details ul {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 20px;
+}
+
+details ul li {
+  padding-left: 0;
+}
+
+/* Hide bullet points for list items containing details elements */
+li:has(details) {
+  list-style: none;
+}

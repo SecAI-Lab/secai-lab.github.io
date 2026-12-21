@@ -1,52 +1,11 @@
 ---
 title: "Teaching"
 layout: page
-sitemap: false
 permalink: /teaching/
 main_nav: true
 sitemap: true
+page_css: [teaching]
 ---
-
-<style>
-details summary {
-    cursor: pointer;
-    list-style: none;
-    position: relative;
-}
-
-details summary::-webkit-details-marker {
-    display: none;
-}
-
-details summary::before {
-    content: "▶";
-    position: absolute;
-    left: -20px;
-    top: 4px;
-    transition: transform 0.3s ease;
-    transform-origin: center;
-    font-size: 12px;
-}
-
-details[open] summary::before {
-    transform: rotate(90deg);
-}
-
-details ul {
-    list-style: none;
-    padding-left: 0;
-    margin-left: 20px;
-}
-
-details ul li {
-    padding-left: 0;
-}
-
-/* Hide bullet points for list items containing details elements */
-li:has(details) {
-    list-style: none;
-}
-</style>
 
 #### Fall 2026
 - [SWE3022] <a href="/pages/classes/swe3022-fall26.html">Computer Networks (Undergraudate)</a>

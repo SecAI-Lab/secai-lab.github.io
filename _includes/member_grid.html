@@ -1,0 +1,31 @@
+{% comment %}
+  Grid of member cards. Usage: {% include member_grid.html members=site.data.phd_students %}
+{% endcomment %}
+<div class="members-grid">
+{% for member in include.members %}
+  <div class="member-card">
+    <img src="{{ '/assets/images/members/' | relative_url }}{{ member.photo }}" class="img-responsive"/>
+
+    <div class="member-info">
+      <h5>
+        {{ member.name }}
+        {% if member.github %}
+          <a href="{{ member.github }}" target="_blank" class="member-link">
+            {% include icons/github.html %}
+          </a>
+        {% endif %}
+        {% if member.blog %}
+          <a href="{{ member.blog }}" target="_blank" class="member-link">
+            {% include icons/blog.html %}
+          </a>
+        {% endif %}
+      </h5>
+      <em><strong>Status:</strong> {{ member.info }}</em>
+      <em><br><strong>Email:</strong> {{ member.email }}</em>
+      <em><br><strong>Research interests:</strong> {{ member.research }}</em>
+      <em><br><strong>Joined:</strong> {{ member.joined }}</em>
+    </div>
+
+  </div>
+{% endfor %}
+</div>

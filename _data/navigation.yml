@@ -1,0 +1,19 @@
+# Top navigation menu (rendered by _includes/nav_links.html).
+- title: Home
+  url: /
+- title: Members
+  url: /members
+- title: Publications
+  url: /publications
+- title: Research
+  url: /research
+- title: Teaching
+  url: /teaching
+# - title: Activities
+#   url: /activities
+- title: Seminar
+  url: /seminar
+- title: Gallery
+  url: /gallery
+- title: Deadlines
+  url: /deadlines

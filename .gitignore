@@ -11,9 +11,6 @@ _site
 .bundle/
 vendor/
 
-Gemfile
-Gemfile.lock
-
 .claude/
 
 # Deadline pipeline run artifacts (created in CI, never committed) and the

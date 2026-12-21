@@ -1,8 +1,8 @@
 <header class="navigation" role="banner">
-  <div class="navigation-wrapper" style="max-width: 70em">
-    <a href="{{ site.baseurl }}/" class="logo">
+  <div class="navigation-wrapper">
+    <a href="{{ '/' | relative_url }}" class="logo">
       {% if site.logo %}
-      <img src="{{ site.logo | prepend: site.baseurl }}" alt="{{ site.title }}">
+      <img src="{{ site.logo | relative_url }}" alt="{{ site.title }}">
       {% else %}
       <span>{{ site.title }}</span>
       {% endif %}
@@ -12,7 +12,7 @@
     </a>
     <nav role="navigation">
       <ul id="js-navigation-menu" class="navigation-menu show">
-				{% include nav_links.html %}
+        {% include nav_links.html %}
       </ul>
     </nav>
   </div>

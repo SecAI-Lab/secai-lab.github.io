@@ -1,0 +1,15 @@
+{% comment %}
+  One row in a publication list.
+  Usage: {% include publication_entry.html publi=publi type="international" %}
+{% endcomment %}
+{% assign pub = include.publi %}
+<div class="publication-entry" data-type="{{ include.type }}">
+    <div class="entry-row">
+        <h4 class="entry-title">{{ pub.title }}</h4>
+        <div class="entry-links">
+            {% include publication_links.html publi=pub class="entry-link" %}
+        </div>
+    </div>
+    <p class="entry-authors">{{ pub.authors }}</p>
+    <p class="entry-venue">{{ pub.link.display }}{% if pub.link2.display contains "Award" %}<span class="award-badge">{{ pub.link2.display | strip }}</span>{% endif %}</p>
+</div>

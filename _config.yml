@@ -1,39 +1,26 @@
 # External plugins
-# See http://ixti.net/software/2013/01/28/using-jekyll-plugins-on-github-pages.html for making `jekyll archives` work.
 plugins:
-  # - jekyll-archives # Sorry, not GitHub pages friendly!
   - jekyll-sitemap
   - jekyll-paginate-v2
 
+# Files in the repository that are not part of the website.
 exclude:
   - "/vendor/"
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE.md
+  - local_run.sh
+  - deadlines/scripts/
 
 # Site settings
 title: SecAI Lab @ Sungkyunkwan University
 subtitle: ""
 email: kevin.koo@g.skku.edu
-# domain: ""
 baseurl: "" # the subpath of your site, e.g. /blog/
 url: "https://secai.skku.edu" # the base hostname & protocol for your site
-cover: "/assets/cover-skku.jpg"
-logo: "/assets/image.png"
+cover: "/assets/images/brand/cover-skku.jpg"
+logo: "/assets/images/brand/logo.png"
 
 # Build settings
 markdown: kramdown
-karmdown:
-  input: GFM
-  hard_wrap: false
-  html_to_native: true
-inter_post_navigation: false
-highlightjs_theme: "monokai-sublime"
-# Pagination Settings
-# https://github.com/sverrirs/jekyll-paginate-v2/blob/master/README-GENERATOR.md#site-configuration
-# pagination:
-#   enabled: true
-#   per_page: 4
-#   permalink: "/posts/page:num/"
-#   sort_reverse: true
-
-# permalink: "/:title/"
-# Archive settings (see https://github.com/jekyll/jekyll-archives/)
-

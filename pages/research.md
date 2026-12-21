@@ -4,22 +4,15 @@ layout: page
 permalink: /research/
 main_nav: true
 sitemap: true
+mermaid: true
+page_css: [research]
 ---
-
-<style>
-  .container {
-    display: flex;
-    align-items: center;   /* vertically align image and text */
-    gap: 24px;             /* space between image and text */
-    margin: 40px auto;
-  }
-</style>
 
 #### Research Aims
 
-<div class="container">
+<div class="container research-item">
   <div>
-    <img src="{{ site.url }}{{ site.baseurl }}/images/r1.png" style="max-width:200px;width:auto; height:auto;">
+    <img src="{{ '/assets/images/research/' | relative_url }}r1.png" style="max-width:200px;width:auto; height:auto;">
   </div>
   <div>
 In essence, our lab advances practical security by protecting software and data in 
@@ -33,9 +26,9 @@ necessitating additional (and adaptive) layers of defense.
   </div>
 </div>
 
-<div class="container">
+<div class="container research-item">
   <div>
-    <img src="{{ site.url }}{{ site.baseurl }}/images/r2.png" style="max-width:500px;width:auto; height:auto;">
+    <img src="{{ '/assets/images/research/' | relative_url }}r2.png" style="max-width:500px;width:auto; height:auto;">
   </div>
   <div>
 To achieve our objectives, we investigate the essential processes involved in 
@@ -53,9 +46,9 @@ scalable and resilient analysis of both benign and malicious software.
   </div>
 </div>
 
-<div class="container">
+<div class="container research-item">
   <div>
-    <img src="{{ site.url }}{{ site.baseurl }}/images/r3.png" style="max-width:500px;width:auto; height:auto;">
+    <img src="{{ '/assets/images/research/' | relative_url }}r3.png" style="max-width:500px;width:auto; height:auto;">
   </div>
   <div>
 Another direction lies in securing AI models as the above illustration. We tackle the security challenges 
@@ -98,11 +91,6 @@ Supported by IITP (Institute of Information & Communications Technology Planning
 A joint project led by [Yuseok Jeon](https://www.ysjeon.net/) at Korea University.
 
 <hr>
-
-<script type="module">
-  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
-  mermaid.initialize({ startOnLoad: true });
-</script>
 
 [9] _Proofs and Responses against Evidence Tampering in the New Digital Environment_,
 Supported by IITP (Institute of Information & Communications Technology Planning & Evaluation);
