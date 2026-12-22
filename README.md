@@ -53,7 +53,8 @@ two `---` lines for Jekyll to compile it.
 | Research page figures | `assets/images/research/` |
 | Logos and cover image | `assets/images/brand/` |
 | Favicons | `assets/icons/` |
-| Paper PDFs and conference talk slides | `assets/pub_slides/` |
+| Paper PDFs | `assets/pub_papers/` |
+| Conference talk slides | `assets/pub_slides/` |
 | Reading seminar slides | `assets/seminar/` |
 
 File names are case-sensitive on the live site: `photo.JPG` and `photo.jpg` are
@@ -89,7 +90,7 @@ line, and its fields are indented by two spaces.
   venue: In the 42nd Annual Computer Security Applications Conference, 2026 (ACSAC '26)
   award: Best Paper Award                  # optional
   award_url: https://...                   # optional
-  paper: https://...                       # optional
+  paper: https://...                       # optional (our own PDFs go in assets/pub_papers/)
   arxiv: https://arxiv.org/abs/...         # optional
   code: https://github.com/...             # optional
   slides: https://secai.skku.edu/assets/pub_slides/...pdf   # optional

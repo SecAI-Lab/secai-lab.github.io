@@ -1,7 +1,7 @@
 - title: "Localizing Vulnerabilities under Function Inlining Toward Precise Binary Patching"
   authors: Mijin Jeon, Yiyue Zhang and Hyungjoon Koo
   venue: In the 42nd Annual Computer Security Applications Conference, 2026 (ACSAC '26)
-  paper: "https://secai.skku.edu/assets/pub_slides/PinPoint_ACSAC26.pdf"
+  paper: "https://secai.skku.edu/assets/pub_papers/PinPoint_ACSAC26.pdf"
   code: https://github.com/SecAI-Lab/pinpoint
   slides: https://secai.skku.edu/assets/pub_slides/ACSAC2026.pdf
   web: https://pinpoint-inlining.vercel.app/
@@ -45,7 +45,7 @@
 - title: "Rescuing the Unpoisoned: Efficient Defense against Knowledge Corruption Attacks on RAG Systems"
   authors: Minseok Kim, Hankook Lee, and Hyungjoon Koo
   venue: In the 41st Annual Computer Security Applications Conference, 2025 (ACSAC '25)
-  paper: https://secai.skku.edu/assets/pub_slides/RAGDefender_ACSAC25.pdf
+  paper: https://secai.skku.edu/assets/pub_papers/RAGDefender_ACSAC25.pdf
   arxiv: https://arxiv.org/abs/2511.01268
   code: https://github.com/SecAI-Lab/RAGDefender
   slides: "https://secai.skku.edu/assets/pub_slides/ACSAC2025-73-Kim.pdf"
