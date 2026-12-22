@@ -1,3 +1,13 @@
+- title: "PatchIsland: Orchestration of LLM Agents for Continuous Vulnerability Repair"
+  link: "https://arxiv.org/abs/2601.17471"
+  ppt_link: "https://secai.skku.edu/assets/seminar/jiyong_PatchIsland_ACSAC26.pdf"
+  code_link: ""
+  presenter: Jiyong
+  conference: ACSAC
+  date: 2026.12.17
+  pub_year: 2026
+  discussion: ""
+
 - title: "When Reasoning Leaks Membership: Membership Inference Attack on Black-box Large Reasoning Models"
   link: "https://dl.acm.org/doi/abs/10.1145/3774904.3792588"
   ppt_link: "https://secai.skku.edu/assets/seminar/gahyun_1217.pdf"
