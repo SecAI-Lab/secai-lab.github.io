@@ -1,10 +1,15 @@
 {% comment %}
-  Grid of member cards. Usage: {% include member_grid.html members=site.data.phd_students %}
-{% endcomment %}
+  One group of students on pages/members.md: the heading and a grid of cards.
+  The heading is singular for one person ("Ph.D. Student"), plural otherwise,
+  and an empty group is left out.
+  Usage: {% include member_group.html title="Ph.D. Student" members=site.data.phd_students %}
+{% endcomment -%}
+{% if include.members.size > 0 %}
+<h3 class="member-group-title">{{ include.title }}{% if include.members.size > 1 %}s{% endif %}</h3>
 <div class="members-grid">
 {% for member in include.members %}
   <div class="member-card">
-    <img src="{{ '/assets/images/members/' | relative_url }}{{ member.photo }}" class="img-responsive"/>
+    <img src="{{ '/assets/images/members/' | relative_url }}{{ member.photo }}" alt="{{ member.name }}"/>
 
     <div class="member-info">
       <h5>
@@ -21,3 +26,4 @@
   </div>
 {% endfor %}
 </div>
+{% endif %}

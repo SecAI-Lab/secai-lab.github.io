@@ -3,16 +3,16 @@
   The arrow opens the discussion notes; it is dimmed when `discussion` is empty.
 {% endcomment -%}
 {% assign post = include.post %}
-{% assign has_code = false %}{% if post.code_link and post.code_link != "" %}{% assign has_code = true %}{% endif %}
-{% assign has_slides = false %}{% if post.ppt_link and post.ppt_link != "" %}{% assign has_slides = true %}{% endif %}
+{% assign has_code = false %}{% if post.code and post.code != "" %}{% assign has_code = true %}{% endif %}
+{% assign has_slides = false %}{% if post.slides and post.slides != "" %}{% assign has_slides = true %}{% endif %}
 {% assign has_notes = false %}{% if post.discussion and post.discussion != "" %}{% assign has_notes = true %}{% endif %}
 <section class="post-meta">
   <div class="post-data">{{ post.date | date: "%B %-d, %Y" }}, presented by {{ post.presenter }}
     {% if has_code %}
-    <a href="{{ post.code_link }}" target="_blank" class="code-link icon-link" title="Code">{% include icons/github.html %}</a>{% if has_slides %} |{% endif %}
+    <a href="{{ post.code }}" target="_blank" class="code-link icon-link" title="Code">{% include icons/github.html %}</a>{% if has_slides %} |{% endif %}
     {% endif %}
     {% if has_slides %}
-    <a href="{{ post.ppt_link }}" target="_blank" class="slides-link icon-link" title="Slides">{% include icons/file-ppt.html %}</a>
+    <a href="{{ post.slides }}" target="_blank" class="slides-link icon-link" title="Slides">{% include icons/file-ppt.html %}</a>
     {% endif %}
   </div>
   {% if has_notes %}
@@ -24,6 +24,6 @@
     <span class="toggle-icon" aria-hidden="true">▶</span>
   </button>
   {% endif %}
-  <span><a href="{{ post.link }}" target="_blank"> {{ post.title }} </a> ({{ post.conference }}, {{ post.pub_year }})</span>
+  <span><a href="{{ post.paper }}" target="_blank"> {{ post.title }} </a> ({{ post.venue }}, {{ post.pub_year }})</span>
   {% if has_notes %}<div class="dotted-box">{{ post.discussion }}</div>{% endif %}
 </section>

@@ -13,7 +13,7 @@ page_css: [members]
 {% for member in site.data.leader %}
 
 <div class="leader-container">
-  <img src="{{ member_photos }}{{ member.photo }}" class="img-responsive" />
+  <img src="{{ member_photos }}{{ member.photo }}" alt="{{ member.name }}" />
 
   <div class="leader-info">
     <h5>{{ member.name }}</h5>
@@ -27,36 +27,17 @@ page_css: [members]
 </div>
 {% endfor %}
 
-{% assign group = site.data.phd_students %}
-{% if group.size > 0 %}
-<h3 class="member-group-title">Ph.D. Student{% if group.size > 1 %}s{% endif %}</h3>
-{% include member_grid.html members=group %}
-{% endif %}
-
-{% assign group = site.data.phd_ms_students %}
-{% if group.size > 0 %}
-<h3 class="member-group-title">M.S./Ph.D. Student{% if group.size > 1 %}s{% endif %}</h3>
-{% include member_grid.html members=group %}
-{% endif %}
-
-{% assign group = site.data.ms_students %}
-{% if group.size > 0 %}
-<h3 class="member-group-title">M.S. Student{% if group.size > 1 %}s{% endif %}</h3>
-{% include member_grid.html members=group %}
-{% endif %}
-
-{% assign group = site.data.ug_students %}
-{% if group.size > 0 %}
-<h3 class="member-group-title">Undergraduate Student{% if group.size > 1 %}s{% endif %}</h3>
-{% include member_grid.html members=group %}
-{% endif %}
+{% include member_group.html title="Ph.D. Student" members=site.data.phd_students %}
+{% include member_group.html title="M.S./Ph.D. Student" members=site.data.phd_ms_students %}
+{% include member_group.html title="M.S. Student" members=site.data.ms_students %}
+{% include member_group.html title="Undergraduate Student" members=site.data.ug_students %}
 
 <h3 class="member-group-title">Alumni</h3>
 
 <div class="alumni-grid">
 {% for alumni in site.data.alumni_members %}
   <div class="alumni-card">
-    <img src="{{ member_photos }}{{ alumni.photo }}" class="img-responsive"/>
+    <img src="{{ member_photos }}{{ alumni.photo }}" alt="{{ alumni.name }}"/>
 
     <div class="alumni-info">
       <h5>{{ alumni.name }}</h5>

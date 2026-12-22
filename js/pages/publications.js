@@ -1,14 +1,6 @@
 // Publications page: search box, category filter, and expandable abstracts on
 // the featured cards.
 document.addEventListener('DOMContentLoaded', function () {
-  // The list section each filter button shows. "all" shows every section,
-  // including the featured cards.
-  const FILTER_SECTIONS = {
-    international: 'international-section',
-    domestic: 'domestic-section',
-    workshop: 'workshops-section'
-  };
-
   const searchInput = document.getElementById('search-input');
   const filterButtons = document.querySelectorAll('.filter-btn');
   const publications = document.querySelectorAll('.featured-publication, .publication-entry');
@@ -35,8 +27,10 @@ document.addEventListener('DOMContentLoaded', function () {
     const term = searchInput.value.trim().toLowerCase();
     let visibleCount = 0;
 
+    // "all" shows every section, including the featured cards; a filter shows
+    // only its own list (<filter>-section).
     sections.forEach(function (section) {
-      section.hidden = !(currentFilter === 'all' || FILTER_SECTIONS[currentFilter] === section.id);
+      section.hidden = !(currentFilter === 'all' || section.id === currentFilter + '-section');
     });
 
     publications.forEach(function (pub) {

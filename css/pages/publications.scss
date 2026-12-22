@@ -4,11 +4,10 @@
 @import "variables";
 
 $border-gray: #bdc3c7; // filter button outline
-$line: #e6eaee;        // section underline, card border
-$divider: #f0f2f4;     // between list entries
 $venue: #284b7a;
-$button-bg: #f8f9fa;
 $button-border: #d6dce1;
+$button-bg: #f8f9fa;
+$line: #e6eaee; // section underline, card border
 $abstract-lines: 5;
 $abstract-line-height: 1.6;
 
@@ -27,8 +26,8 @@ $abstract-line-height: 1.6;
  * Search box and category filter
  */
 .search-filter-section {
-  background: $button-bg;
-  border: 1px solid #f0f2f4;
+  background: $pale-gray;
+  border: 1px solid $pale-gray;
   padding: 2rem;
   border-radius: 8px;
 }
@@ -90,7 +89,7 @@ $abstract-line-height: 1.6;
   transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 
   &:hover {
-    background: #eef2f6;
+    background: $pale-gray;
     border-color: $navy;
     color: $navy;
   }
@@ -352,7 +351,7 @@ $abstract-line-height: 1.6;
   align-items: flex-start;
   gap: 0.6rem 1.5rem;
   padding: 0.9rem 0;
-  border-bottom: 1px solid $divider;
+  border-bottom: 1px solid $pale-gray;
 
   &:last-child {
     border-bottom: none;

@@ -11,7 +11,4 @@ $(function () {
       }
     });
   });
-
-  // Home page news carousel
-  $('#newsCarousel').carousel({ interval: 3000 });
 });

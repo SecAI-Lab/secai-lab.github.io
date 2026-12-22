@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // One listener for every talk's toggle button.
   document.querySelector('.year-sections').addEventListener('click', function (e) {
     const button = e.target.closest('.toggle-button');
-    if (!button) return;
+    if (!button || button.disabled) return; // dimmed arrow: talk has no notes yet
     const notes = button.parentElement.querySelector('.dotted-box');
     const open = notes.classList.toggle('active');
     button.classList.toggle('active', open);

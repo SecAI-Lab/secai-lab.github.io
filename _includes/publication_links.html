@@ -1,8 +1,8 @@
 {% comment %}
   Paper / arXiv / Code / Slides / Web buttons for one publication.
-  Usage: {% include publication_links.html publi=publi class="entry-link" %}
+  Usage: {% include publication_links.html pub=pub class="entry-link" %}
 {% endcomment %}
-{% assign pub = include.publi %}
+{% assign pub = include.pub %}
 {% if pub.paper %}<a href="{{ pub.paper }}" class="{{ include.class }}" target="_blank">Paper</a>{% endif %}
 {% if pub.arxiv %}<a href="{{ pub.arxiv }}" class="{{ include.class }}" target="_blank">arXiv</a>{% endif %}
 {% if pub.code %}<a href="{{ pub.code }}" class="{{ include.class }}" target="_blank">Code</a>{% endif %}

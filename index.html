@@ -12,7 +12,7 @@ page_css: [home]
     </header>
     <br>
     <div class="news-cards">
-      <div id="newsCarousel" class="carousel slide" data-ride="carousel">
+      <div id="newsCarousel" class="carousel slide" data-ride="carousel" data-interval="3000">
       <div class="carousel-inner">
         {% for news in site.data.news %}
           {% if news.id < 2 %}
@@ -65,7 +65,7 @@ including, but not limited to, executable binary analysis
 (e.g., benign software and malware), code semantics,
 advanced attack detection and prevention, digital forensics, etc.
 
-<div id="galleryCarousel" class="carousel slide" data-ride="carousel">
+<div id="galleryCarousel" class="carousel slide" data-ride="carousel" data-interval="5000">
   <div class="carousel-inner">
     {% assign main_images = site.static_files | where_exp: "f", "f.path contains '/assets/images/home/'" | sort: "name" %}
     {% for image in main_images %}
