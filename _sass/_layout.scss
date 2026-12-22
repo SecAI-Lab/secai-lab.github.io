@@ -23,7 +23,9 @@
   left: 0;
   right: 0;
   background: white;
-  z-index: 1;
+  // Above everything on the page (e.g. the home carousel arrows), so the open
+  // menu can always be clicked. Bootstrap's own fixed navbars use 1030.
+  z-index: 1030;
   color: white;
 
   .navigation-wrapper {
