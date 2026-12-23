@@ -15,51 +15,36 @@
   font-family: inherit; /* the site's body font */
   background: var(--dl-bg);
   color: var(--dl-text);
+  border: 1px solid var(--dl-line);
   border-radius: 12px;
   overflow: hidden;
 }
 .deadline-page .hero {
   display: flex;
   justify-content: space-between;
-  gap: 24px;
-  padding: 28px 28px 22px;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  padding: 16px 28px 0;
   background: var(--dl-card);
-  border-bottom: 1px solid var(--dl-line);
 }
 .deadline-page .eyebrow {
-  margin: 0 0 8px;
+  margin: 0;
   color: var(--dl-accent);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: .02em;
 }
-.deadline-page h1 { margin: 0; font-size: 2rem; font-weight: 400; line-height: 1.25; }
 .deadline-page .subtitle { margin: 10px 0 0; color: var(--dl-muted); }
-.deadline-page .clock {
-  min-width: 150px;
-  align-self: flex-start;
-  padding: 10px 14px;
-  border: 1px solid var(--dl-line);
-  border-radius: 10px;
-  background: #fafbff;
-  text-align: right;
-}
-.deadline-page .clock span, .deadline-page .clock strong { display: block; }
-.deadline-page .clock span { color: var(--dl-muted); font-size: 13px; }
-.deadline-page .clock strong { font-size: 14px; }
+.deadline-page .clock { margin: 0; color: var(--dl-muted); font-size: 13px; }
 .deadline-page .controls {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding: 16px 28px;
-  background: var(--dl-card);
-  border-bottom: 1px solid var(--dl-line);
-}
-.deadline-page .controls-row {
   display: flex;
   flex-wrap: wrap;
   gap: 12px 18px;
   align-items: center;
+  padding: 16px 28px;
+  background: var(--dl-card);
+  border-bottom: 1px solid var(--dl-line);
 }
 .deadline-page label { display: inline-flex; align-items: center; margin: 0; color: var(--dl-muted); font-size: 14px; }
 .deadline-page input, .deadline-page select {
@@ -84,7 +69,7 @@
   color: var(--dl-muted);
   font-size: 14px;
 }
-.deadline-page .deadline-root { padding: 4px 28px 40px; }
+.deadline-page .deadline-root { padding: 4px 28px 10px; }
 .deadline-page .year-block { margin-top: 22px; }
 .deadline-page .year-title { margin: 0 0 12px; font-size: 1.6rem; font-weight: 400; }
 .deadline-page .category-block {
@@ -152,16 +137,14 @@
 .deadline-page .days .soon { color: var(--dl-soon); }
 .deadline-page .days .urgent { color: var(--dl-danger); }
 .deadline-page footer {
-  padding: 18px 28px 26px;
+  padding: 12px 28px;
   color: var(--dl-muted);
   font-size: 13px;
   border-top: 1px solid var(--dl-line);
 }
+.deadline-page footer p { margin: 0; }
 @media (max-width: 820px) {
   .deadline-page .hero, .deadline-page .controls { padding-left: 20px; padding-right: 20px; }
-  .deadline-page .hero { display: block; }
-  .deadline-page .clock { margin-top: 14px; text-align: left; }
-  .deadline-page h1 { font-size: 1.6rem; }
   .deadline-page input[type="search"] { width: 170px; }
   .deadline-page .status { margin-left: 20px; margin-right: 20px; }
   .deadline-page .deadline-root { padding-left: 20px; padding-right: 20px; }

@@ -4,30 +4,19 @@ layout: page
 sitemap: true
 permalink: /deadlines/
 main_nav: true
-hide_title: true
 ---
 
 <div class="deadline-page">
   <header class="hero">
-    <div>
-      <p class="eyebrow">system / software / security / ai</p>
-      <h1>Conference Deadline Tracker</h1>
-    </div>
-    <div class="clock">
-      <span id="todayLabel">-</span>
-      <strong>Asia/Seoul</strong>
-    </div>
+    <p class="eyebrow">system / software / security / ai</p>
+    <p class="clock"><span id="todayLabel">-</span> (Asia/Seoul)</p>
   </header>
 
   <section class="controls" aria-label="filters">
-    <div class="controls-row">
-      <label>Search <input id="searchInput" type="search" placeholder="S&P, CCS, USENIX..." /></label>
-      <label>Year <select id="yearFilter"><option value="all">All</option></select></label>
-      <label>Category <select id="categoryFilter"><option value="all">All</option></select></label>
-    </div>
-    <div class="controls-row">
-      <label><input id="futureOnly" type="checkbox" checked /> Upcoming only</label>
-    </div>
+    <label>Search <input id="searchInput" type="search" placeholder="S&P, CCS, USENIX..." /></label>
+    <label>Year <select id="yearFilter"><option value="all">All</option></select></label>
+    <label>Category <select id="categoryFilter"><option value="all">All</option></select></label>
+    <label><input id="futureOnly" type="checkbox" checked /> Upcoming only</label>
   </section>
 
   <section class="status" id="statusBox">Loading data...</section>

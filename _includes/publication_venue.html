@@ -1,5 +1,5 @@
 {% comment %}
-  Venue line of a publication, with the award badge when `award` is set.
+  Venue line of a publication, with the award badge below it when `award` is set.
   Used by pages/publications.md and _includes/publication_entry.html.
 {% endcomment -%}
 {{ include.pub.venue }}{% if include.pub.award %} <span class="award-badge">{{ include.pub.award }}</span>{% endif %}
