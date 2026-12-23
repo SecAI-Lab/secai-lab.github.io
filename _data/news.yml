@@ -4,10 +4,13 @@
 #- date: Jan 05, 2027
 #  headline: "Our paper, Paper Title, has been accepted to ACSAC '27!"
 #  id: 1
+- date: Dec 23, 2026
+  headline: "Our lab won the Minister of Science and ICT Award at the AI Red Team Challenge 2026!"
+  id: 0
 
 - date: Dec 02, 2026
   headline: "Our lab won the Special Award (NAVER Cloud CEO Award) at the AI Cyber Defense Contest (ACDC) 2026!"
-  id: 0
+  id: 1
 
 - date: Nov 05, 2026
   headline: "Our lab advanced to the finals at AI Cyber Defense Contest (ACDC) 2026!"
@@ -27,7 +30,7 @@
 
 - date: Aug 10, 2026
   headline: "Byungsoo Kang joined our lab, welcome!"
-  id: 1
+  id: 2
 
 - date: Jan 5, 2026
   headline: "Woomin Kim and Gahyun Baek joined our lab, welcome!"
