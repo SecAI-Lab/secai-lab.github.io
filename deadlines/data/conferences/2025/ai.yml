@@ -17,6 +17,60 @@
   start: 2025-02-27
   end: 2025-03-02
 
+- title: "ACL"
+  year: 2025
+  id: acl25
+  full_name: "Annual Meeting of the Association for Computational Linguistics"
+  type: conference
+  link: https://2025.aclweb.org/
+  deadline: "2025-02-15 23:59"
+  timezone: UTC-12
+  place: "Vienna, Austria (Hybrid)"
+  date: "July 28-30, 2025"
+  start: 2025-07-28
+  end: 2025-07-30
+
+- title: "EMNLP"
+  year: 2025
+  id: emnlp25
+  full_name: "Conference on Empirical Methods in Natural Language Processing"
+  type: conference
+  link: https://2025.emnlp.org/
+  deadline: "2025-05-19 23:59"
+  timezone: UTC-12
+  place: "Suzhou, China (Hybrid)"
+  date: "November 5-7, 2025"
+  start: 2025-11-05
+  end: 2025-11-07
+
+- title: "ICLR"
+  year: 2025
+  id: iclr25
+  full_name: "International Conference on Learning Representations"
+  type: conference
+  link: https://iclr.cc/Conferences/2025
+  abstract_deadline: "2024-09-27 23:59"
+  deadline: "2024-10-01 23:59"
+  timezone: UTC-12
+  place: "Singapore"
+  date: "April 24-26, 2025"
+  start: 2025-04-24
+  end: 2025-04-26
+
+- title: "ICML"
+  year: 2025
+  id: icml25
+  full_name: "International Conference on Machine Learning"
+  type: conference
+  link: https://icml.cc/Conferences/2025
+  abstract_deadline: "2025-01-23 23:59"
+  deadline: "2025-01-30 23:59"
+  timezone: UTC-12
+  place: "Vancouver Convention Center, Vancouver, Canada"
+  date: "July 13-19, 2025"
+  start: 2025-07-13
+  end: 2025-07-19
+
 - title: "IJCAI"
   year: 2025
   id: ijcai25
@@ -31,6 +85,31 @@
   date: "August 19-22, 2025"
   start: 2025-08-19
   end: 2025-08-22
+
+- title: "NAACL"
+  year: 2025
+  id: naacl25
+  full_name: "Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics"
+  type: conference
+  link: https://2025.naacl.org/
+  deadline: "2024-10-15 23:59"
+  timezone: UTC-12
+  place: "Albuquerque, New Mexico, USA (Hybrid)"
+  date: "April 30-May 2, 2025"
+  start: 2025-04-30
+  end: 2025-05-02
+
+- title: "NeurIPS"
+  year: 2025
+  id: neurips25
+  full_name: "Conference on Neural Information Processing Systems"
+  type: conference
+  link: https://neurips.cc/Conferences/2025
+  abstract_deadline: "2025-05-11 23:59"
+  deadline: "2025-05-15 23:59"
+  timezone: AoE
+  place: "San Diego Convention Center, USA; Mexico City, Mexico"
+  date: "December 3-5 (San Diego and Mexico City), 2025"
 
 - title: "WWW"
   year: 2025

@@ -91,7 +91,11 @@ HEADER = (
 DEADLINE_RE = re.compile(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$")
 TIMEZONE_RE = re.compile(r"^(AoE|PST|PDT|UTC([+-]\d{1,2})?|[A-Za-z]+(/[A-Za-z0-9_+\-]+)+)$")
 # ccfddl timeline entries that are not paper-submission cycles (pre-2024 legacy).
-SKIP_COMMENT_RE = re.compile(r"abstract|registration|notification|camera[ -]?ready|workshop", re.I)
+# "commitment" is the ACL Rolling Review step where already-reviewed papers are
+# committed to a venue (ACL/EMNLP/NAACL): rendering it as a paper cycle would
+# advertise a deadline nobody can submit a new paper to.
+SKIP_COMMENT_RE = re.compile(
+    r"abstract|registration|notification|camera[ -]?ready|workshop|commitment", re.I)
 FIELD_ORDER = ["title", "year", "id", "full_name", "type", "tier", "link",
                "abstract_deadline", "deadline", "timezone", "place", "date",
                "start", "end", "note"]

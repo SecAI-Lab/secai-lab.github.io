@@ -17,6 +17,62 @@
   start: 2026-01-20
   end: 2026-01-27
 
+- title: "ACL"
+  year: 2026
+  id: acl26
+  full_name: "Annual Meeting of the Association for Computational Linguistics"
+  type: conference
+  link: https://2026.aclweb.org/
+  deadline:
+    - "2025-10-06 23:59"
+    - "2026-01-05 23:59"
+  timezone: UTC-12
+  place: "San Diego, California, United States (Hybrid)"
+  date: "July 5-7, 2026"
+  start: 2026-07-05
+  end: 2026-07-07
+
+- title: "EMNLP"
+  year: 2026
+  id: emnlp26
+  full_name: "Conference on Empirical Methods in Natural Language Processing"
+  type: conference
+  link: https://2026.emnlp.org/
+  deadline: "2026-05-25 23:59"
+  timezone: UTC-12
+  place: "Budapest, Hungary (Hybrid)"
+  date: "October 25-27, 2026"
+  start: 2026-10-25
+  end: 2026-10-27
+
+- title: "ICLR"
+  year: 2026
+  id: iclr26
+  full_name: "International Conference on Learning Representations"
+  type: conference
+  link: https://iclr.cc/Conferences/2026
+  abstract_deadline: "2025-09-19 23:59"
+  deadline: "2025-09-24 23:59"
+  timezone: AoE
+  place: "Rio de Janeiro, Brazil"
+  date: "April 23-25, 2026"
+  start: 2026-04-23
+  end: 2026-04-25
+
+- title: "ICML"
+  year: 2026
+  id: icml26
+  full_name: "International Conference on Machine Learning"
+  type: conference
+  link: https://icml.cc/Conferences/2026
+  abstract_deadline: "2026-01-24 11:59"
+  deadline: "2026-01-29 11:59"
+  timezone: UTC+0
+  place: "Seoul, Korea"
+  date: "July 6-11, 2026"
+  start: 2026-07-06
+  end: 2026-07-11
+
 - title: "IJCAI"
   year: 2026
   id: ijcai26
@@ -32,6 +88,18 @@
   start: 2026-08-18
   end: 2026-08-21
   note: "Joint with ECAI 2026."
+
+- title: "NeurIPS"
+  year: 2026
+  id: neurips26
+  full_name: "Conference on Neural Information Processing Systems"
+  type: conference
+  link: https://neurips.cc/Conferences/2026
+  abstract_deadline: "2026-05-05 11:59"
+  deadline: "2026-05-07 11:59"
+  timezone: UTC+0
+  place: "Sydney, Australia; Atlanta, USA; Paris, France"
+  date: "December 8-10 (Sydney), December 9-11 (Atlanta and Paris), 2026"
 
 - title: "WWW"
   year: 2026

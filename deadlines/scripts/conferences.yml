@@ -177,6 +177,73 @@ conferences:
       # ccfddl files WWW under MX (interdisciplinary).
       ccfddl: "MX/www.yml"
 
+  # ML venues: direct submission with a mandatory abstract deadline.
+  - key: "ICML"
+    category: ai
+    type: conference
+    slug: icml
+    full_name: "International Conference on Machine Learning"
+    tier: null
+    aliases: ["ICML"]
+    sources:
+      ccfddl: "AI/icml.yml"
+
+  - key: "ICLR"
+    category: ai
+    type: conference
+    slug: iclr
+    full_name: "International Conference on Learning Representations"
+    tier: null
+    aliases: ["ICLR"]
+    sources:
+      ccfddl: "AI/iclr.yml"
+
+  - key: "NeurIPS"
+    category: ai
+    type: conference
+    slug: neurips
+    full_name: "Conference on Neural Information Processing Systems"
+    tier: null
+    aliases: ["NeurIPS", "NIPS"]
+    sources:
+      # Upstream file kept its pre-2018 name; we select by file path.
+      ccfddl: "AI/nips.yml"
+
+  # NLP venues submit through ACL Rolling Review (ARR). The paper deadline is
+  # the ARR submission cycle a venue accepts; the later "commitment" date is
+  # for papers that already hold ARR reviews and is not a paper deadline
+  # (update_deadlines.py skips it, see SKIP_COMMENT_RE).
+  - key: "ACL"
+    category: ai
+    type: conference
+    slug: acl
+    full_name: "Annual Meeting of the Association for Computational Linguistics"
+    tier: null
+    aliases: ["ACL"]
+    sources:
+      ccfddl: "AI/acl.yml"
+
+  - key: "EMNLP"
+    category: ai
+    type: conference
+    slug: emnlp
+    full_name: "Conference on Empirical Methods in Natural Language Processing"
+    tier: null
+    aliases: ["EMNLP"]
+    sources:
+      ccfddl: "AI/emnlp.yml"
+
+  - key: "NAACL"
+    category: ai
+    type: conference
+    slug: naacl
+    full_name: "Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics"
+    tier: null
+    aliases: ["NAACL"]
+    sources:
+      # Not held every year (no 2023 or 2026 edition).
+      ccfddl: "AI/naacl.yml"
+
   # ---------------- security ----------------
   - key: "S&P"
     category: security

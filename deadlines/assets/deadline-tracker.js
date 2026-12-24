@@ -37,6 +37,12 @@ const TARGETS = [
   { key: 'IJCAI', category: 'ai', aliases: ['IJCAI', 'IJCAI-ECAI'] },
   { key: 'AAAI', category: 'ai', aliases: ['AAAI'] },
   { key: 'WWW', category: 'ai', aliases: ['WWW', 'The Web Conference', 'World Wide Web'] },
+  { key: 'ICML', category: 'ai', aliases: ['ICML'] },
+  { key: 'ICLR', category: 'ai', aliases: ['ICLR'] },
+  { key: 'NeurIPS', category: 'ai', aliases: ['NeurIPS', 'NIPS'] },
+  { key: 'ACL', category: 'ai', aliases: ['ACL'] },
+  { key: 'EMNLP', category: 'ai', aliases: ['EMNLP'] },
+  { key: 'NAACL', category: 'ai', aliases: ['NAACL'] },
 
   { key: 'S&P', category: 'security', aliases: ['S&P', 'S&P (Oakland)', 'Oakland', 'IEEE Symposium on Security and Privacy'] },
   { key: 'CCS', category: 'security', aliases: ['CCS', 'Computer and Communications Security'] },
@@ -69,7 +75,7 @@ function groupBy(items, keyFn) {
   return m;
 }
 
-const CATEGORY_LABELS = { system: 'System', software: 'SE', security: 'Security', ai: 'AI / Web' };
+const CATEGORY_LABELS = { system: 'System', software: 'SE', security: 'Security', ai: 'AI / NLP / Web' };
 
 function cleanName(value) {
   return String(value || '').replace(/\s+/g, ' ').trim();

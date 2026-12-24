@@ -219,6 +219,29 @@ class UpstreamDeadlineParsing(unittest.TestCase):
         }]}]
         self.assertEqual(U.convert_ccfddl(doc, "X"), {})
 
+    def test_arr_commitment_entry_is_not_a_paper_cycle(self):
+        # The real ccfddl shape for ACL/EMNLP/NAACL: the ARR submission cycles
+        # are followed by a "commitment" date for papers that already hold
+        # reviews. Counting it would publish a second paper deadline that no
+        # new paper can be submitted to.
+        year = U.TODAY.year
+        doc = [{"confs": [{
+            "year": year,
+            "timezone": "UTC-12",
+            "timeline": [
+                {"deadline": f"{year - 1}-10-06 23:59:59",
+                 "comment": "ARR October cycle"},
+                {"deadline": f"{year}-01-05 23:59:59",
+                 "comment": "ARR January cycle"},
+                {"deadline": f"{year}-03-14 23:59:59",
+                 "comment": "ARR commitment; reviewed papers only"},
+            ],
+        }]}]
+        out = U.convert_ccfddl(doc, "ACL")
+        self.assertEqual(out[year]["deadlines"],
+                         [f"{year - 1}-10-06 23:59", f"{year}-01-05 23:59"])
+        self.assertEqual(out[year]["abstracts"], [None, None])
+
     def test_invalid_explicit_timezone_is_not_silently_replaced_with_aoe(self):
         with self.assertRaisesRegex(RuntimeError, "invalid ccfddl timezone"):
             U.map_ccfddl_tz("UTC+99")

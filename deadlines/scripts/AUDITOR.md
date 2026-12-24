@@ -152,6 +152,13 @@ For a multi-cycle deadline, make the binding explicit on every evidence item:
 Copy each row separately. Do not use one large quote containing both dates and
 do not reuse the first-cycle quote for the second cycle.
 
+ACL, EMNLP and NAACL take submissions through ACL Rolling Review (ARR). Their
+`deadline` is the ARR submission deadline the venue's own page names for that
+edition (several values only when the venue accepts several ARR cycles). The
+later **commitment** deadline is for papers that already hold ARR reviews: it
+is not a paper deadline and not a second cycle, so never record it. Quote the
+venue's page, not `aclrollingreview.org`, which is not a trusted host here.
+
 ## Deleting a field
 
 Some CFPs have no abstract deadline while upstream trackers invent one. To

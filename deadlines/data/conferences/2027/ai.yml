@@ -17,6 +17,47 @@
   start: 2027-02-16
   end: 2027-02-23
 
+- title: "ACL"
+  year: 2027
+  id: acl27
+  full_name: "Annual Meeting of the Association for Computational Linguistics"
+  type: conference
+  link: https://2027.aclweb.org/
+  deadline: "2027-01-04 23:59"
+  timezone: UTC-12
+  place: "Kyoto, Japan"
+  date: "August 20-22, 2027"
+  start: 2027-08-20
+  end: 2027-08-22
+
+- title: "ICLR"
+  year: 2027
+  id: iclr27
+  full_name: "International Conference on Learning Representations"
+  type: conference
+  link: https://iclr.cc/Conferences/2027
+  abstract_deadline: "2026-09-18 23:59"
+  deadline: "2026-09-25 23:59"
+  timezone: AoE
+  place: "San Francisco, CA, USA"
+  date: "April 26-28, 2027"
+  start: 2027-04-26
+  end: 2027-04-28
+
+- title: "ICML"
+  year: 2027
+  id: icml27
+  full_name: "International Conference on Machine Learning"
+  type: conference
+  link: https://icml.cc/Conferences/2027
+  abstract_deadline: "2027-01-14 23:59"
+  deadline: "2027-01-22 23:59"
+  timezone: AoE
+  place: "Riocentro, Rio de Janeiro, Brazil"
+  date: "August 2-4, 2027"
+  start: 2027-08-02
+  end: 2027-08-04
+
 - title: "IJCAI"
   year: 2027
   id: ijcai27
@@ -32,6 +73,19 @@
   start: 2027-08-07
   end: 2027-08-13
   note: "Official IJCAI page says IJCAI-2027 host will be announced at the preceding conference; CFP, dates, place, and deadlines are not announced yet."
+
+- title: "NAACL"
+  year: 2027
+  id: naacl27
+  full_name: "Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics"
+  type: conference
+  link: https://2027.naacl.org/
+  deadline: "2026-10-12 23:59"
+  timezone: UTC-12
+  place: "San Francisco, California, USA"
+  date: "June 1-5, 2027"
+  start: 2027-06-01
+  end: 2027-06-05
 
 - title: "WWW"
   year: 2027

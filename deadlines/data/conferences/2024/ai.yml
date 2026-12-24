@@ -21,6 +21,59 @@
   start: 2024-02-22
   end: 2024-02-25
 
+- title: "ACL"
+  year: 2024
+  id: acl24
+  full_name: "Annual Meeting of the Association for Computational Linguistics"
+  type: conference
+  link: https://2024.aclweb.org/
+  deadline: "2024-02-15 23:59"
+  timezone: UTC-12
+  place: "Bangkok, Thailand"
+  date: "August 12-14, 2024"
+  start: 2024-08-12
+  end: 2024-08-14
+
+- title: "EMNLP"
+  year: 2024
+  id: emnlp24
+  full_name: "Conference on Empirical Methods in Natural Language Processing"
+  type: conference
+  link: https://2024.emnlp.org
+  deadline: "2024-06-15 23:59"
+  timezone: UTC-12
+  place: "Miami, Florida, USA (Hybrid)"
+  date: "November 12-14, 2024"
+  start: 2024-11-12
+  end: 2024-11-14
+
+- title: "ICLR"
+  year: 2024
+  id: iclr24
+  full_name: "International Conference on Learning Representations"
+  type: conference
+  link: https://iclr.cc/Conferences/2024
+  abstract_deadline: "2023-09-23 23:59"
+  deadline: "2023-09-28 23:59"
+  timezone: UTC-12
+  place: "Vienna, Austria"
+  date: "May 07-10, 2024"
+  start: 2024-05-07
+  end: 2024-05-10
+
+- title: "ICML"
+  year: 2024
+  id: icml24
+  full_name: "International Conference on Machine Learning"
+  type: conference
+  link: https://icml.cc/Conferences/2024
+  deadline: "2024-02-01 23:59"
+  timezone: UTC-12
+  place: "Messe Wien Exhibition Congress Center, Vienna, Austria"
+  date: "July 21-27, 2024"
+  start: 2024-07-21
+  end: 2024-07-27
+
 - title: "IJCAI"
   year: 2024
   id: ijcai24
@@ -35,6 +88,33 @@
   date: "August 6-9, 2024"
   start: 2024-08-06
   end: 2024-08-09
+
+- title: "NAACL"
+  year: 2024
+  id: naacl24
+  full_name: "Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics"
+  type: conference
+  link: https://2024.naacl.org/
+  deadline: "2023-12-15 23:59"
+  timezone: UTC-12
+  place: "Mexico City, Mexico (Hybrid)"
+  date: "June 17-19, 2024"
+  start: 2024-06-17
+  end: 2024-06-19
+
+- title: "NeurIPS"
+  year: 2024
+  id: neurips24
+  full_name: "Conference on Neural Information Processing Systems"
+  type: conference
+  link: https://neurips.cc/Conferences/2024
+  abstract_deadline: "2024-05-15 20:00"
+  deadline: "2024-05-22 20:00"
+  timezone: UTC+0
+  place: "Vancouver, Canada"
+  date: "December 11-13, 2024"
+  start: 2024-12-11
+  end: 2024-12-13
 
 - title: "WWW"
   year: 2024
