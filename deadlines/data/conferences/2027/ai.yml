@@ -30,6 +30,19 @@
   start: 2027-08-20
   end: 2027-08-22
 
+- title: "EMNLP"
+  year: 2027
+  id: emnlp27
+  full_name: "Conference on Empirical Methods in Natural Language Processing"
+  type: conference
+  link: https://2027.emnlp.org/
+  deadline: "2027-04-05 23:59"
+  timezone: UTC-12
+  place: "Barceló Maya Riviera, Mexico"
+  date: "November 2-7, 2027"
+  start: 2027-11-02
+  end: 2027-11-07
+
 - title: "ICLR"
   year: 2027
   id: iclr27
