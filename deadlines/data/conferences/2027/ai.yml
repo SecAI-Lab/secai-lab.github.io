@@ -53,9 +53,9 @@
   deadline: "2026-09-25 23:59"
   timezone: AoE
   place: "San Francisco, CA, USA"
-  date: "April 26-28, 2027"
+  date: "April 26-30, 2027"
   start: 2027-04-26
-  end: 2027-04-28
+  end: 2027-04-30
 
 - title: "ICML"
   year: 2027

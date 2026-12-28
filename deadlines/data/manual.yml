@@ -119,9 +119,12 @@
   start: 2026-07-05
   end: 2026-07-09
 
-# Official EuroSys 2027 dates are April 19-23, 2027; upstream ends one day
-# late.
-# Verified 2026-08-07 against https://2027.eurosys.org/
+# The official site's venue/date header states the conference runs April 19
+# to 22, 2027, one day earlier than the record's stored end date of April
+# 23.
+# Verified 2026-12-28 against https://2027.eurosys.org/
+# "Rabat, Morocco April 19—22, 2027"
+# Earlier: Verified 2026-08-07 against https://2027.eurosys.org/
 - title: "EuroSys"
   year: 2027
   abstract_deadline:
@@ -131,7 +134,7 @@
     - "2026-05-14 23:59"
     - "2026-09-24 23:59"
   timezone: UTC-12
-  date: "April 19-23, 2027"
+  date: "April 19-22, 2027"
   start: 2027-04-19
   end: 2027-04-23
 
@@ -503,3 +506,42 @@
     - "2026-04-23 23:59"
     - "2026-09-17 23:59"
   timezone: America/New_York
+
+# Stored conference date (April 23-25, 2026) conflicts with the official
+# site, which states April 23rd-27th, 2026.
+# Verified 2026-12-28 against https://iclr.cc/Conferences/2026
+# "Rio de Janeiro, Brazil April 23rd - 27th, 2026"
+- title: "ICLR"
+  year: 2026
+  date: "April 23-27, 2026"
+
+# Stored conference date (April 26-28, 2027) conflicts with the official
+# site, which states April 26-30, 2027; place is reconfirmed from the same
+# quote. Abstract/paper deadlines and timezone already in the record are
+# left untouched this round: their quotes did not ground to the proposed
+# value from this fetch.
+# Verified 2026-12-28 against https://iclr.cc/Conferences/2027
+# "Moscone Center, San Francisco CA USA April 26-30, 2027"
+- title: "ICLR"
+  year: 2027
+  place: "San Francisco, CA, USA"
+  date: "April 26-30, 2027"
+
+# The prior attempt quoted the Dates page's abbreviated '26 table, which
+# does not ground against a full-year date value. The official Call for
+# Papers page states the same abstract and full-paper deadlines in full-year
+# AoE wording, which is quotable. The stored record instead pre-converts
+# these to UTC+0 clock times one day/half-day later (2026-05-07 11:59 and
+# 2026-05-05 11:59, timezone UTC+0), numerically equivalent but not matching
+# the CFP's own stated timezone and local time; correcting to the quoted AoE
+# values. Place and date are omitted this run: no single page quote grounds
+# the stored compound three-venue place/date strings.
+# Verified 2026-12-28 against
+# https://neurips.cc/Conferences/2026/CallForPapers
+# "Full paper submission deadline, including all supplementary materials:
+# May 6, 2026 AOE"
+- title: "NeurIPS"
+  year: 2026
+  abstract_deadline: "2026-05-04 23:59"
+  deadline: "2026-05-06 23:59"
+  timezone: AoE

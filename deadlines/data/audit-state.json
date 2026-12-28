@@ -17,6 +17,20 @@
         }
       }
     },
+    "EMNLP\t2026": {
+      "claims": {
+        "fields:date": {
+          "fingerprint": "sha256:e0fcd1c8b6e773a9cdb452130b528efbb518d29847c64f819dcd07ab921a9cff",
+          "action": "upsert_manual",
+          "fields": [
+            "date"
+          ],
+          "first_seen": "2026-12-28",
+          "last_seen": "2026-12-28",
+          "verified_runs": 1
+        }
+      }
+    },
     "IJCAI\t2026": {
       "claims": {
         "fields:abstract_deadline,date,deadline,timezone": {
@@ -43,26 +57,31 @@
           "verified_runs": 1
         }
       }
-    },
-    "WWW\t2026": {
-      "claims": {
-        "fields:date,place": {
-          "fingerprint": "sha256:f72bbb2b5e042922ef6e0f954a2d16ded7241e68227d2bdd86ed17c4104aa5ce",
-          "action": "upsert_manual",
-          "fields": [
-            "date",
-            "place"
-          ],
-          "first_seen": "2026-11-02",
-          "last_seen": "2026-11-02",
-          "verified_runs": 1
-        }
-      }
     }
   },
   "retry": {
+    "ACL\t2026": {
+      "last_seen": "2026-12-28",
+      "reason": "citation",
+      "fields": [
+        "date",
+        "timezone"
+      ],
+      "whole_record": false
+    },
+    "ACL\t2027": {
+      "last_seen": "2026-12-28",
+      "reason": "citation",
+      "fields": [
+        "date",
+        "deadline",
+        "place",
+        "timezone"
+      ],
+      "whole_record": false
+    },
     "ACNS\t2026": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "citation",
       "fields": [
         "date",
@@ -73,17 +92,17 @@
       "whole_record": false
     },
     "ACSAC\t2026": {
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-28",
       "reason": "unverifiable",
       "fields": [
         "link",
         "note",
         "timezone"
       ],
-      "whole_record": false
+      "whole_record": true
     },
     "ACSAC\t2027": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "unverifiable",
       "fields": [],
       "whole_record": true
@@ -98,7 +117,7 @@
       "whole_record": false
     },
     "ASIACCS\t2026": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "citation",
       "fields": [
         "date",
@@ -109,8 +128,8 @@
       "whole_record": false
     },
     "ATC\t2026": {
-      "last_seen": "2026-12-21",
-      "reason": "unverifiable",
+      "last_seen": "2026-12-28",
+      "reason": "citation",
       "fields": [
         "date",
         "deadline",
@@ -121,7 +140,7 @@
       "whole_record": true
     },
     "ATC\t2027": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "citation",
       "fields": [
         "date",
@@ -131,32 +150,57 @@
       ],
       "whole_record": true
     },
-    "CCS\t2027": {
-      "last_seen": "2026-12-21",
-      "reason": "unverifiable",
+    "CCS\t2026": {
+      "last_seen": "2026-12-28",
+      "reason": "citation",
       "fields": [
-        "note"
-      ],
-      "whole_record": true
-    },
-    "CODASPY\t2026": {
-      "last_seen": "2026-11-30",
-      "reason": "unverifiable",
-      "fields": [
+        "abstract_deadline",
+        "deadline",
         "timezone"
       ],
       "whole_record": false
     },
-    "DIMVA\t2026": {
-      "last_seen": "2026-11-30",
+    "CCS\t2027": {
+      "last_seen": "2026-12-28",
       "reason": "citation",
       "fields": [
+        "date",
+        "note",
+        "place",
+        "timezone"
+      ],
+      "whole_record": true
+    },
+    "CODASPY\t2026": {
+      "last_seen": "2026-12-28",
+      "reason": "citation",
+      "fields": [
+        "date",
+        "place",
+        "timezone"
+      ],
+      "whole_record": false
+    },
+    "CODASPY\t2027": {
+      "last_seen": "2026-12-28",
+      "reason": "citation",
+      "fields": [
+        "date",
+        "place"
+      ],
+      "whole_record": false
+    },
+    "DIMVA\t2026": {
+      "last_seen": "2026-12-28",
+      "reason": "citation",
+      "fields": [
+        "date",
         "link"
       ],
       "whole_record": false
     },
     "DSN\t2026": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "citation",
       "fields": [
         "abstract_deadline",
@@ -167,8 +211,25 @@
       ],
       "whole_record": false
     },
+    "EMNLP\t2026": {
+      "last_seen": "2026-12-28",
+      "reason": "corroboration",
+      "fields": [
+        "date"
+      ],
+      "whole_record": false
+    },
+    "EMNLP\t2027": {
+      "last_seen": "2026-12-28",
+      "reason": "citation",
+      "fields": [
+        "date",
+        "deadline"
+      ],
+      "whole_record": false
+    },
     "ESORICS\t2026": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "citation",
       "fields": [
         "date",
@@ -203,8 +264,7 @@
       "fields": [
         "abstract_deadline",
         "date",
-        "deadline",
-        "timezone"
+        "deadline"
       ],
       "whole_record": false
     },
@@ -219,8 +279,8 @@
       "whole_record": false
     },
     "FSE\t2026": {
-      "last_seen": "2026-12-21",
-      "reason": "unverifiable",
+      "last_seen": "2026-12-28",
+      "reason": "citation",
       "fields": [
         "abstract_deadline",
         "deadline",
@@ -253,13 +313,13 @@
       "whole_record": false
     },
     "IFIP-Sec\t2026": {
-      "last_seen": "2026-12-21",
-      "reason": "citation",
+      "last_seen": "2026-12-28",
+      "reason": "unverifiable",
       "fields": [
         "date",
         "link"
       ],
-      "whole_record": false
+      "whole_record": true
     },
     "IFIP-Sec\t2027": {
       "last_seen": "2026-11-09",
@@ -270,7 +330,7 @@
       "whole_record": false
     },
     "IJCAI\t2026": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "citation",
       "fields": [
         "abstract_deadline",
@@ -282,7 +342,7 @@
       "whole_record": false
     },
     "IJCAI\t2027": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "citation",
       "fields": [
         "abstract_deadline",
@@ -290,6 +350,16 @@
         "deadline",
         "note",
         "place",
+        "timezone"
+      ],
+      "whole_record": false
+    },
+    "NAACL\t2027": {
+      "last_seen": "2026-12-28",
+      "reason": "citation",
+      "fields": [
+        "date",
+        "deadline",
         "timezone"
       ],
       "whole_record": false
@@ -319,27 +389,35 @@
       ],
       "whole_record": false
     },
-    "OSDI\t2026": {
-      "last_seen": "2026-11-30",
-      "reason": "citation",
-      "fields": [
-        "abstract_deadline",
-        "deadline"
-      ],
-      "whole_record": false
+    "NeurIPS\t2027": {
+      "last_seen": "2026-12-28",
+      "reason": "unverifiable",
+      "fields": [],
+      "whole_record": true
     },
-    "OSDI\t2027": {
-      "last_seen": "2026-11-30",
+    "OSDI\t2026": {
+      "last_seen": "2026-12-28",
       "reason": "citation",
       "fields": [
         "abstract_deadline",
         "deadline",
-        "note"
+        "timezone"
+      ],
+      "whole_record": false
+    },
+    "OSDI\t2027": {
+      "last_seen": "2026-12-28",
+      "reason": "citation",
+      "fields": [
+        "abstract_deadline",
+        "deadline",
+        "note",
+        "timezone"
       ],
       "whole_record": false
     },
     "RAID\t2027": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "unverifiable",
       "fields": [
         "link",
@@ -357,30 +435,40 @@
       "whole_record": false
     },
     "SAC\t2026": {
-      "last_seen": "2026-11-30",
-      "reason": "unverifiable",
+      "last_seen": "2026-12-28",
+      "reason": "citation",
       "fields": [
+        "date",
         "deadline",
+        "place",
         "timezone"
       ],
       "whole_record": false
     },
     "SAC\t2027": {
-      "last_seen": "2026-11-30",
-      "reason": "unverifiable",
+      "last_seen": "2026-12-28",
+      "reason": "citation",
       "fields": [
-        "note"
+        "date",
+        "deadline",
+        "note",
+        "place",
+        "timezone"
       ],
       "whole_record": false
     },
     "SOSP\t2026": {
-      "last_seen": "2026-12-21",
-      "reason": "unverifiable",
-      "fields": [],
+      "last_seen": "2026-12-28",
+      "reason": "citation",
+      "fields": [
+        "abstract_deadline",
+        "deadline",
+        "timezone"
+      ],
       "whole_record": true
     },
     "SOSP\t2027": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "unverifiable",
       "fields": [
         "date",
@@ -405,8 +493,18 @@
       ],
       "whole_record": false
     },
+    "USENIX Security\t2027": {
+      "last_seen": "2026-12-28",
+      "reason": "citation",
+      "fields": [
+        "abstract_deadline",
+        "deadline",
+        "timezone"
+      ],
+      "whole_record": false
+    },
     "WWW\t2026": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "citation",
       "fields": [
         "abstract_deadline",
@@ -418,7 +516,7 @@
       "whole_record": false
     },
     "WWW\t2027": {
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "reason": "citation",
       "fields": [
         "abstract_deadline",

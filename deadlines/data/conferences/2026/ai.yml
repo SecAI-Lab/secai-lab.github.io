@@ -55,9 +55,9 @@
   deadline: "2025-09-24 23:59"
   timezone: AoE
   place: "Rio de Janeiro, Brazil"
-  date: "April 23-25, 2026"
+  date: "April 23-27, 2026"
   start: 2026-04-23
-  end: 2026-04-25
+  end: 2026-04-27
 
 - title: "ICML"
   year: 2026
@@ -95,9 +95,9 @@
   full_name: "Conference on Neural Information Processing Systems"
   type: conference
   link: https://neurips.cc/Conferences/2026
-  abstract_deadline: "2026-05-05 11:59"
-  deadline: "2026-05-07 11:59"
-  timezone: UTC+0
+  abstract_deadline: "2026-05-04 23:59"
+  deadline: "2026-05-06 23:59"
+  timezone: AoE
   place: "Sydney, Australia; Atlanta, USA; Paris, France"
   date: "December 8-10 (Sydney), December 9-11 (Atlanta and Paris), 2026"
 
