@@ -723,7 +723,7 @@
 
 - title: "BinQuery: A Novel Framework for Natural Language-Based Binary Code Retrieval"
   paper: "https://dl.acm.org/doi/pdf/10.1145/3728927"
-  slides: "https://docs.google.com/presentation/d/1Po6EfytV2fb1zdZnMjVK3xqgGIV8k5ZjH2o4TZ8f-D4/edit?usp=sharing"
+  slides: "https://secai.skku.edu/assets/seminar/mijin_BinQuery_260225.pdf"
   code: "https://github.com/BinQueryGroup/OpenBinQuery"
   presenter: Mijin
   venue: ISSTA
@@ -803,7 +803,7 @@
 
 - title: "BLens: Contrastive Captioning of Binary Functions using Ensemble Embedding"
   paper: "https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-271-benoit.pdf"
-  slides: "https://docs.google.com/presentation/d/1P9b6-2fTKX99UtpIriTUNj3O7oX0InGzlFMYIi7YLrI/edit?usp=sharing"
+  slides: "https://secai.skku.edu/assets/seminar/mijin_BLens_260107.pdf"
   code: ""
   presenter: Mijin
   venue: USENIX
@@ -863,7 +863,7 @@
 
 - title: "Bin2Summary: Beyond Function Name Prediction in Stripped Binaries with Functionality-Specific Code Embeddings"
   paper: "https://dl.acm.org/doi/pdf/10.1145/3643729"
-  slides: "https://docs.google.com/presentation/d/1SwdgnvqW2cislp9G1CYCaRNWnjy3SXY6OGh6UzuhwuQ/edit?usp=sharing"
+  slides: "https://secai.skku.edu/assets/seminar/mijin_Bin2Sum_251204.pdf"
   code: ""
   presenter: Mijin
   venue: FSE
@@ -943,7 +943,7 @@
 
 - title: "LLMxCPG: Context-Aware Vulnerability Detection Through Code Property Graph-Guided Large Language Models"
   paper: "https://www.usenix.org/system/files/usenixsecurity25-lekssays.pdf"
-  slides: "https://docs.google.com/presentation/d/1EH_xp1UmX92oobvfd0_H14LVDpqZoWaYuZ2bVFDeVuk/edit?usp=sharing"
+  slides: "https://secai.skku.edu/assets/seminar/mijin_LLMxCPG_250911.pdf"
   code: "https://zenodo.org/records/15614095"
   presenter: Mijin
   venue: USENIX
@@ -1023,7 +1023,7 @@
 
 - title: "LLM4Decompile: Decompiling Binary Code with Large Language Models"
   paper: "https://arxiv.org/pdf/2403.05286"
-  slides: "https://docs.google.com/presentation/d/1th-iYARri6pTla3ocqxoxWmt7P9VFBhZgLF2_NUB4Ic/edit?usp=sharing"
+  slides: "https://secai.skku.edu/assets/seminar/mijin_LLM4Decompile_250730.pdf"
   code: "https://github.com/albertan017/LLM4Decompile"
   presenter: Mijin
   venue: EMNLP
@@ -1113,7 +1113,7 @@
 
 - title: "VulSim: Leveraging Similarity of Multi-Dimensional Neighbor Embeddings for Vulnerability Detection"
   paper: "https://www.usenix.org/system/files/usenixsecurity24-shimmi.pdf"
-  slides: "https://docs.google.com/presentation/d/1sy7zUyKygvrbG8RPILe4USYTvPu7y2TvpYGOT8vx5Yo/edit?usp=sharing"
+  slides: "https://secai.skku.edu/assets/seminar/mijin_VulSim_250630.pdf"
   code: "https://github.com/SamihaShimmi/VulSim"
   presenter: Mijin
   venue: USENIX
@@ -1205,7 +1205,7 @@
 
 - title: "LeakLess: Selective Data Protection against Memory Leakage Attacks for Serverless Platforms"
   paper: "https://www.ndss-symposium.org/ndss-paper/leakless-selective-data-protection-against-memory-leakage-attacks-for-serverless-platforms/"
-  slides: "https://docs.google.com/presentation/d/158GvRwMMuF0oOp8kIeE01tKN7wp6k-yc7naYZ24Xmgs/edit?usp=sharing"
+  slides: "https://secai.skku.edu/assets/seminar/mijin_LeakLess_250319.pdf"
   code: "https://github.com/mrostamipoor/LeakLess"
   presenter: Mijin
   venue: NDSS
@@ -1317,7 +1317,7 @@ While ERASAN makes notable strides in improving Rust’s memory safety tools, it
 
 - title: "PLeak: Prompt Leaking Attacks against Large Language Model Applications"
   paper: "https://dl.acm.org/doi/10.1145/3658644.3670370"
-  slides: "https://drive.google.com/file/d/1EogyVyPwVQGH2sHCZfZhUrEF3qJYZhTI/view?usp=sharing"
+  slides: "https://secai.skku.edu/assets/seminar/mijin_PLeak_250106.pdf"
   code: "https://github.com/BHui97/PLeak"
   presenter: Mijin
   venue: CCS
