@@ -1,3 +1,12 @@
+- title: "2026 인공지능 안전주간 AI 레드팀 챌린지 (AI Red Team Challenge 2026)"
+  images:
+    - filename: 2026/RedTeam/단체.jpg
+      date: "2026-12-22"
+    - filename: 2026/RedTeam/수상_1.jpg
+      date: "2026-12-23"
+    - filename: 2026/RedTeam/수상_2.jpg
+      date: "2026-12-23"
+
 - title: "The 42nd Annual Computer Security Applications Conference (ACSAC'26)"
   images:
     - filename: 2026/ACSAC/261210.jpg
